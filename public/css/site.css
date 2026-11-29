@@ -328,3 +328,10 @@ li.todo{list-style:none;margin:6px 0}
   .hero-photo-real{flex-basis:100%}
   .hero-photo-real img{max-height:220px;min-height:180px}
 }
+
+/* Guide status badges (first-hand, toured, researched) */
+.guide-status{margin:14px 0 0;max-width:42rem;font-size:15.5px;line-height:1.45;color:var(--navy)}
+.guide-status .gs-badge{display:inline-block;font-weight:700;font-size:12.5px;letter-spacing:.03em;text-transform:uppercase;border-radius:999px;padding:3px 10px;margin-right:8px;vertical-align:2px}
+.gs-stay{background:var(--yellow-soft);color:var(--navy)}
+.gs-tour{background:#E8DFD0;color:var(--navy)}
+.gs-research{background:#EEF2F6;color:var(--navy)}
