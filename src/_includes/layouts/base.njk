@@ -49,7 +49,7 @@
 <link rel="stylesheet" href="/css/site.css">
 {% if not noindex %}<script type="application/ld+json">{{ {
   site: site, url: page.url, title: title, description: metaDesc, section: section,
-  resort: resort, ship: ship, guide: guide, author: author, isArticle: isArticle, faq: faq, checked: checked,
+  resort: resort, ship: ship, guide: guide, author: author, isArticle: isArticle, isAbout: isAbout, faq: faq, checked: checked,
   isPost: ("/blog/posts/" in page.inputPath), date: (page.date | isoDate),
   updated: (updated | isoDate if updated else undefined), category: category, keywords: keywords,
   about: about, sources: sources, tldr: tldr, image: (ogImage or image or heroSrc or shareImage), photo: photo, photos: photos, heroSrc: heroSrc,
@@ -74,6 +74,7 @@
       <a href="/cruises/"{% if section == "cruises" %} aria-current="page"{% endif %}>Disney Cruise Line</a>
       <a href="/planning/"{% if section == "planning" %} aria-current="page"{% endif %}>Planning</a>
       <a href="/blog/"{% if section == "blog" %} aria-current="page"{% endif %}>Blog</a>
+      <a href="/about/"{% if section == "about" %} aria-current="page"{% endif %}>About</a>
       <a class="btn btn-red" href="/#start">Start here</a>
     </nav>
     <div class="header-icons">
@@ -99,7 +100,7 @@
         <a href="/universal-orlando/">Universal Orlando</a>
         <a href="/cruises/">Disney Cruise Line</a>
         <a href="/blog/">Blog</a>
-        <a href="/about/how-we-research/">About</a>
+        <a href="/about/"{% if section == "about" %} aria-current="page"{% endif %}>About</a>
         <a href="/about/photo-credits/">Photo credits</a>
         <a href="#">Contact</a>
         <a href="#">Privacy policy</a>

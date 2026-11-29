@@ -105,5 +105,7 @@ Each resort guide covers who the hotel suits, rooms, pools, dining, getting to t
 
 ## Optional
 
+- [About](https://once-upon-a-park-day.pages.dev/about/)
+- [How we research our guides](https://once-upon-a-park-day.pages.dev/about/how-we-research/)
 - [All resort hotels by category](https://once-upon-a-park-day.pages.dev/resorts/)
 - [Sitemap](https://once-upon-a-park-day.pages.dev/sitemap.xml)

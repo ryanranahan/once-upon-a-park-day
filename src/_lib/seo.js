@@ -137,11 +137,15 @@ export function jsonLd(d) {
 
   const g = d.guide || {};
   const author = clean(g.author || d.author);
-  const person = author
+  const person = (author || d.isAbout || d.isArticle || d.isPost)
     ? {
         "@type": "Person",
-        name: author,
-        url: site.url + "/about/how-we-research/",
+        "@id": site.url + "/about/#person",
+        name: "Ryan Ranahan",
+        url: site.url + "/about/",
+        jobTitle: "Travel writer and photographer",
+        affiliation: { "@type": "Organization", name: "Ryan Ranahan Creative Studio", url: "https://ryanranahan.com" },
+        sameAs: ["https://www.linkedin.com/in/ryanranahan", "https://ryanranahan.com"],
         ...(clean(g.experience) ? { description: g.experience } : {}),
       }
     : null;
@@ -201,7 +205,7 @@ export function jsonLd(d) {
       "@id": pageUrl + "#article",
       headline: d.title,
       description: d.description,
-      author: { "@type": "Person", name: "Ryan", url: site.url + "/about/how-we-research/" },
+      author: person || { "@type": "Person", "@id": site.url + "/about/#person", name: "Ryan Ranahan", url: site.url + "/about/" },
       publisher: org,
       isPartOf: { "@id": siteId },
       mainEntityOfPage: pageUrl,
@@ -239,6 +243,20 @@ export function jsonLd(d) {
       ...(d.sources && d.sources.length ? { citation: d.sources.map((s) => ({ "@type": "CreativeWork", name: s.title, url: s.url })) } : {}),
       ...(d.tldr ? { abstract: d.tldr } : {}),
     };
+  } else if (d.isAbout) {
+    pageName = d.title || "About";
+    main = {
+      "@type": "AboutPage",
+      "@id": pageUrl,
+      url: pageUrl,
+      name: d.title || "About",
+      description: d.description,
+      isPartOf: { "@id": siteId },
+      inLanguage: "en-US",
+      mainEntity: { "@id": person["@id"] },
+      about: { "@id": person["@id"] },
+    };
+    graph.push(person);
   } else if (items.length) {
     main = {
       "@type": "CollectionPage",
@@ -254,7 +272,7 @@ export function jsonLd(d) {
     };
   }
 
-  if (!main || main["@type"] !== "CollectionPage") {
+  if (!main || (main["@type"] !== "CollectionPage" && main["@type"] !== "AboutPage")) {
     graph.push({
       "@type": "WebPage",
       "@id": pageUrl,

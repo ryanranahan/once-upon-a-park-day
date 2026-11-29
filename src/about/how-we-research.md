@@ -4,8 +4,9 @@ title: "How we research our guides"
 short: How we research
 eyebrow: About
 lead: "Where the facts on this site come from, how we mark what we've seen ourselves, and how we keep it current."
-crumbs: [["Home", "/"]]
+crumbs: [["Home", "/"], ["About", "/about/"]]
 permalink: /about/how-we-research/
+section: about
 description: "How Once Upon A Park Day researches its Disney and Universal resort, cruise and planning guides, and how to tell first-hand notes from researched facts."
 faq:
   - q: "Who writes Once Upon A Park Day?"
