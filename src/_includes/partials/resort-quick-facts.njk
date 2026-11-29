@@ -17,7 +17,7 @@
       <img src="{{ resort.photos.hero.src }}" alt="{{ resort.photos.hero.alt }}" width="800" height="533">
     </figure>
     {% else %}
-    <div class="placeholder hero-photo">[YOUR PHOTO OF {{ resort.short | upper }}]</div>
+    <div class="placeholder hero-photo"><em class="coming-soon">Coming soon</em><!-- [YOUR PHOTO OF {{ resort.short | upper }}] --></div>
     {% endif %}
   </div>
 </section>
@@ -43,6 +43,6 @@
       <ul>{% for n in nearby %}<li><a href="/resorts/{{ n.slug }}/">{{ n.short }}</a> <small>{{ n.tier }}</small></li>{% endfor %}</ul>
     </div>
     {% endif %}
-    <div class="placeholder" style="min-height:250px">[AD SPACE]</div>
+    <div class="placeholder" style="min-height:250px"><em class="coming-soon">Coming soon</em><!-- [AD SPACE] --></div>
   </aside>
 </div>

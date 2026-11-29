@@ -8,7 +8,7 @@ section: blog
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/blog/">Blog</a></nav>
       <p class="eyebrow">{{ category or "Blog" }}</p>
       <h1>{{ title }}</h1>
-      <p class="byline">By {{ author or "[YOUR NAME]" }} · <time datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time></p>
+      <p class="byline">By {% if author %}{{ author }}{% else %}<em class="coming-soon">Coming soon</em><!-- [YOUR NAME] -->{% endif %} · <time datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time></p>
     </div>
   </div>
 </section>
@@ -23,6 +23,6 @@ section: blog
       <p>Every Walt Disney World resort hotel, explained in plain English.</p>
       <a class="btn btn-red" href="/resorts/">Browse resorts</a>
     </div>
-    <div class="placeholder" style="min-height:250px">[AD SPACE]</div>
+    <div class="placeholder" style="min-height:250px"><em class="coming-soon">Coming soon</em><!-- [AD SPACE] --></div>
   </aside>
 </div>

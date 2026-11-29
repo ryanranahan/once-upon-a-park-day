@@ -335,3 +335,9 @@ li.todo{list-style:none;margin:6px 0}
 .gs-stay{background:var(--yellow-soft);color:var(--navy)}
 .gs-tour{background:#E8DFD0;color:var(--navy)}
 .gs-research{background:#EEF2F6;color:var(--navy)}
+
+
+/* Muted placeholder for notes, photos, and details still to come */
+.coming-soon{font-style:italic;font-weight:500;color:var(--muted)}
+.page-hero .coming-soon,.hero .coming-soon{color:#D9DEE8;opacity:.9}
+.page-hero .guide-status{color:#D9DEE8}
