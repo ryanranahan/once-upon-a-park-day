@@ -634,10 +634,10 @@
     "overview": "Disney Treasure is the Wish's sister ship, themed to adventure and exploration. It sails week-long Caribbean trips from Port Canaveral, which makes it the pick for families who want a full week at sea.",
     "adults": [
       "Palo Steakhouse and Enchanté, adults-only dining (extra cost)",
-      "Adults-only lounges, including a Haunted Mansion-themed bar [VERIFY]",
+      "Adults-only lounges, including a Haunted Mansion-themed bar",
       "Senses Spa"
     ],
-    "pools": "The AquaMouse is back with a new show, \"Curse of the Golden Egg.\" There are family pools, splash areas for little ones, and an adults-only pool. [VERIFY POOL NAMES]",
+    "pools": "The AquaMouse is back with a new show, \"Curse of the Golden Egg.\" There are family pools, splash areas for little ones, and an adults-only pool.",
     "shows": [
       "The Tale of Moana",
       "Beauty and the Beast",
@@ -713,7 +713,7 @@
       "Edge (ages 11 to 14)",
       "Vibe (ages 14 to 17)"
     ],
-    "staterooms": "[VERIFY]",
+    "staterooms": "",
     "guests": "about 2,500 at two per room, up to about 4,000",
     "decks": "15",
     "maiden": "November 2025",
@@ -724,10 +724,10 @@
       "A Doctor Strange-inspired adults-only lounge",
       "Senses Spa"
     ],
-    "pools": "The AquaMouse runs a new show, \"Sing A Silly Song.\" There are family pools, splash areas for little ones, and an adults-only pool. [VERIFY POOL NAMES]",
+    "pools": "The AquaMouse runs a new show, \"Sing A Silly Song.\" There are family pools, splash areas for little ones, and an adults-only pool.",
     "shows": [
-      "Hercules [VERIFY TITLE]",
-      "Disney Seas the Adventure [VERIFY]"
+      "Hercules",
+      "Disney Seas the Adventure"
     ],
     "pros": [
       "One of Disney's newest ships",
@@ -779,15 +779,15 @@
       "Animator's Table",
       "Enchanted Summer",
       "Hollywood Spotlight Club",
-      "Navigator's Club [VERIFY]"
+      "Navigator's Club"
     ],
     "adult": [
-      "Palo Trattoria [VERIFY AGE POLICY]"
+      "Palo Trattoria"
     ],
     "kids": [
-      "Kids clubs [VERIFY NAMES AND AGES]"
+      "Kids clubs"
     ],
-    "staterooms": "about 2,100 [VERIFY]",
+    "staterooms": "about 2,100",
     "guests": "about 4,200 at two per room, up to about 6,700",
     "decks": "19",
     "maiden": "March 2026",
@@ -795,7 +795,7 @@
     "overview": "Disney Adventure is Disney's biggest ship by far, and the first based in Asia. It sails short trips from Singapore and is built like a floating theme park, with seven themed areas, including Marvel Landing, Toy Story Place, San Fransokyo Street and Wayfinder Bay.",
     "adults": [
       "Palo Trattoria (extra cost)",
-      "A spa, lounges and a concierge lounge [VERIFY NAMES]"
+      "A spa, lounges and a concierge lounge"
     ],
     "pools": "Toy Story Place has Woody and Jessie's Wild Slides, and Marvel Landing has the Ironcycle Test Run, Disney's first roller coaster at sea, plus Pym Quantum Racers and Groot Galaxy Spin.",
     "shows": [
@@ -844,22 +844,16 @@
   {
     "slug": "disney-believe",
     "name": "Disney Believe",
-    "cls": "[VERIFY]",
+    "cls": "",
     "year": 2027,
-    "size": "[VERIFY]",
+    "size": "",
     "sailed": false,
     "summary": "Disney's next ship, scheduled to sail its maiden voyage in December 2027 from Fort Lauderdale.",
-    "water": "[VERIFY]",
-    "rotation": [
-      "[VERIFY]"
-    ],
-    "adult": [
-      "[VERIFY]"
-    ],
-    "kids": [
-      "[VERIFY]"
-    ],
-    "maiden": "December 18, 2027 [VERIFY]",
+    "water": "",
+    "rotation": [],
+    "adult": [],
+    "kids": [],
+    "maiden": "December 18, 2027",
     "homePorts": "Fort Lauderdale",
     "overview": "Disney Believe is the newest ship joining the fleet. It's scheduled to begin sailing from Fort Lauderdale in December 2027. We'll fill in the ship details as Disney shares them.",
     "itineraries": [

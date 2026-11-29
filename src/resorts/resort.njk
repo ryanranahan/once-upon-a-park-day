@@ -48,7 +48,7 @@ eleventyComputed:
         <dt>Category</dt><dd><a href="/resorts/#{{ tier.slug }}">{{ resort.tier }}</a></dd>
         <dt>Area</dt><dd>{{ resort.area }}</dd>
         <dt>Getting around</dt><dd>{{ resort.transport | first }}</dd>
-        <dt>Best for</dt>{% if g.bestFor %}<dd>{{ g.bestFor }}</dd>{% else %}<dd class="todo">[BEST FOR]</dd>{% endif %}
+        <dt>Best for</dt>{% if g.bestFor %}<dd>{{ g.bestFor }}</dd>{% else %}<dd><em class="coming-soon">Coming soon</em><!-- [BEST FOR] --></dd>{% endif %}
         <dt>Facts last checked</dt><dd>{{ g.checked or site.factsChecked }}</dd>
       </dl>
     </div>

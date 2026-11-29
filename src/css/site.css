@@ -367,3 +367,9 @@ ul.benefits li{margin:8px 0}
 .prose .post-photo img,.guide .post-photo img{width:100%;height:auto;border-radius:16px}
 .prose .post-photo figcaption,.guide .post-photo figcaption{color:var(--muted);font-size:15px;margin-top:8px;max-width:44rem}
 .credits{padding-top:40px;padding-bottom:64px}
+
+
+/* Muted placeholder for notes, photos, and details still to come */
+.coming-soon{font-style:italic;font-weight:500;color:var(--muted)}
+.page-hero .coming-soon,.hero .coming-soon{color:#D9DEE8;opacity:.9}
+.page-hero .guide-status{color:#D9DEE8}
