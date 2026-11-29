@@ -17,7 +17,7 @@ description: Every Disney Cruise Line ship explained for first-time cruisers, wi
 <div class="wrap">
   <section class="section" id="ships">
     <h2>The fleet</h2>
-    {% for grp in [["Magic class", "Magic class"], ["Dream class", "Dream class"], ["Wish class", "Wish class"], ["Global class", "Global class"], ["", "Coming soon"]] %}{% set cls = grp[0] %}
+    {% for grp in [["Magic class", "Magic class"], ["Dream class", "Dream class"], ["Wish class", "Wish class"], ["Global class", "Global class"]] %}{% set cls = grp[0] %}
     <h3 class="class-head">{{ grp[1] }}</h3>
     <div class="grid-3 ship-grid">
       {% for s in ships %}{% if s.cls == cls %}
@@ -42,12 +42,11 @@ description: Every Disney Cruise Line ship explained for first-time cruisers, wi
         <tbody>
           <tr><th scope="row">Class</th>{% for s in ships %}<td>{{ s.cls | replace(" class", "") }}</td>{% endfor %}</tr>
           <tr><th scope="row">Entered service</th>{% for s in ships %}<td>{{ s.year }}</td>{% endfor %}</tr>
-          <tr><th scope="row">Home port (2027)</th>{% for s in ships %}<td>{{ s.homePorts }}</td>{% endfor %}</tr>
+          <tr><th scope="row">Home ports</th>{% for s in ships %}<td>{{ s.homePorts }}</td>{% endfor %}</tr>
           <tr><th scope="row">Size</th>{% for s in ships %}<td>{{ s.size | replace(" gross tons", " GT") }}</td>{% endfor %}</tr>
           <tr><th scope="row">Water ride</th>{% for s in ships %}<td>{{ s.water }}</td>{% endfor %}</tr>
           <tr><th scope="row">Main dining rotation</th>{% for s in ships %}<td>{{ s.rotation | join("<br>") | safe }}</td>{% endfor %}</tr>
           <tr><th scope="row">Adult-only dining</th>{% for s in ships %}<td>{{ s.adult | join("<br>") | safe }}</td>{% endfor %}</tr>
-          <!-- Home ports row was all [VERIFY]; omitted until facts are confirmed. -->
           <tr><th scope="row">Best for</th><td colspan="{{ ships.length }}"><em class="coming-soon">Coming soon</em><!-- [BEST FOR] (per ship) --></td></tr>
         </tbody>
       </table>

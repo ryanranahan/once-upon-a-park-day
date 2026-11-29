@@ -4,7 +4,7 @@
     "name": "Disney Magic",
     "cls": "Magic class",
     "year": 1998,
-    "size": "about 83,000 gross tons",
+    "size": "about 84,000 gross tons",
     "sailed": true,
     "summary": "Disney's original ship, with a classic Art Deco look and a cozier size than the newer ships.",
     "water": "AquaDunk drop slide",
@@ -30,10 +30,10 @@
       "alt": "The Disney Magic docked at Castaway Cay, Disney's private island in the Bahamas, seen across turquoise water from the rocky shoreline"
     },
     "staterooms": "about 875",
-    "guests": "about 1,750 at two per room, up to about 2,700",
+    "guests": "about 1,750 at two per room, up to 2,713",
     "decks": "11",
-    "maiden": "July 1998",
-    "homePorts": "Galveston, San Diego and Vancouver (Alaska) in 2027 and 2028",
+    "maiden": "July 30, 1998",
+    "homePorts": "Galveston, San Diego, and Vancouver for Alaska, through 2028",
     "overview": "Disney Magic is where Disney Cruise Line began, and it still has the classic ocean-liner look. It's smaller than the newer ships, which makes it easy to find your way around, and in 2027 and 2028 it covers more ground than any other ship in the fleet: the Caribbean from Galveston, Mexico from San Diego, Alaska, and the Panama Canal.",
     "adults": [
       "Palo, adults-only Italian dining (extra cost)",
@@ -80,8 +80,7 @@
         "highlights": [
           "A full transit of the Panama Canal"
         ],
-        "take": "A once-in-a-lifetime kind of trip. Two weeks at sea with Disney service, and a day going through the locks that you'll talk about for years.",
-        "verify": true
+        "take": "A once-in-a-lifetime kind of trip. Two weeks at sea with Disney service, and a day going through the locks that you'll talk about for years."
       },
       {
         "when": "May to September 2027",
@@ -105,12 +104,12 @@
         "take": "Short Baja trips are a perfect first cruise from the West Coast, and the longer Mexican Riviera sailings add some of Mexico's prettiest beach towns."
       },
       {
-        "when": "November 4, 2027",
+        "when": "Fall 2027",
         "port": "San Diego to Galveston",
         "length": "14 nights",
         "route": "Panama Canal",
         "highlights": [
-          "Disney's first visit to Fuerte Amador, Panama"
+          "Disney's first visit to Fuerte Amador (Panama City), Panama"
         ],
         "take": "The eastbound crossing adds a brand-new port for Disney, which makes it a fun one for repeat cruisers who want something new."
       },
@@ -127,7 +126,7 @@
         "take": "Getting both of Disney's Bahamian island stops on one trip from Texas is a real treat, and the holiday sailings bring a lot of extra sparkle."
       },
       {
-        "when": "March 26, 2028",
+        "when": "Spring 2028",
         "port": "Galveston to San Diego",
         "length": "14 nights",
         "route": "Panama Canal",
@@ -135,19 +134,9 @@
           "Disney's first visit to Colón, Panama"
         ],
         "take": "Another brand-new Disney port, and a springtime way to see the canal."
-      },
-      {
-        "when": "April 2028",
-        "port": "San Diego to Vancouver",
-        "length": "5 to 7 nights, then a 4-night coastal sailing",
-        "route": "Baja, the Mexican Riviera and the Pacific Coast",
-        "highlights": [
-          "A Pacific Coast repositioning sailing to Vancouver on April 21"
-        ],
-        "take": "Repositioning trips are often good value, and the Pacific Coast run is a relaxing way to see the West Coast.",
-        "verify": true
       }
-    ]
+    ],
+    "checked": "November 29, 2026"
   },
   {
     "slug": "disney-wonder",
@@ -173,9 +162,9 @@
       "Vibe (ages 14 to 17)"
     ],
     "staterooms": "about 875",
-    "guests": "up to about 2,700",
+    "guests": "about 1,750 at two per room, up to 2,713",
     "decks": "11",
-    "maiden": "August 1999",
+    "maiden": "August 15, 1999",
     "homePorts": "San Diego, plus Vancouver for Alaska in summer 2027",
     "overview": "Disney Wonder is the Magic's twin, with an Art Nouveau look and the same easy-to-navigate size. It's Disney's West Coast ship, sailing from San Diego to Baja and the Mexican Riviera, with Alaska in the summer.",
     "adults": [
@@ -220,10 +209,9 @@
         "length": "7 nights",
         "route": "Alaska",
         "highlights": [
-          "A 4-night Pacific Coast sailing from San Diego on May 6 and back on September 20"
+          "A 4-night Pacific Coast sailing from San Diego to Vancouver on May 6, 2027"
         ],
-        "take": "Alaska and the Wonder are a classic pairing: a week of glaciers, wildlife and whale-watching, with Disney's kids clubs for the days at sea.",
-        "verify": true
+        "take": "Alaska and the Wonder are a classic pairing: a week of glaciers, wildlife and whale-watching, with Disney's kids clubs for the days at sea."
       },
       {
         "when": "Fall 2027 and spring 2028",
@@ -234,19 +222,9 @@
           "Ensenada, Cabo San Lucas, Puerto Vallarta, Mazatlán and Catalina Island"
         ],
         "take": "The longer Mexican Riviera trips are the sweet spot: warm water, colorful towns, and enough sea days to enjoy the ship."
-      },
-      {
-        "when": "May 4, 2028",
-        "port": "San Diego to Vancouver",
-        "length": "4 nights",
-        "route": "Pacific Coast",
-        "highlights": [
-          "A coastal repositioning sailing"
-        ],
-        "take": "A short, scenic trip up the coast, and often a good value.",
-        "verify": true
       }
-    ]
+    ],
+    "checked": "November 29, 2026"
   },
   {
     "slug": "disney-dream",
@@ -280,9 +258,9 @@
       "alt": "The Disney Dream anchored off a tropical beach, with snorkelers in turquoise water in the foreground"
     },
     "staterooms": "1,250",
-    "guests": "about 2,500 at two per room, up to about 4,000",
+    "guests": "about 2,500 at two per room, up to 4,000",
     "decks": "14 guest decks",
-    "maiden": "January 2011",
+    "maiden": "January 26, 2011",
     "homePorts": "Fort Lauderdale, then Port Canaveral from late April to mid-November 2027, then Fort Lauderdale again",
     "overview": "Disney Dream was the first of Disney's bigger ships. It introduced the AquaDuck water coaster and the virtual portholes in inside staterooms, and it specializes in short Bahamian cruises, which makes it one of the best first-cruise ships in the fleet.",
     "adults": [
@@ -342,19 +320,9 @@
           "Very Merrytime holiday sailings in November and December"
         ],
         "take": "Two days at Castaway Cay on one trip is a dream for beach lovers, and the holiday sailings are a festive way to end the year."
-      },
-      {
-        "when": "April 21, 2028",
-        "port": "Fort Lauderdale, Florida",
-        "length": "5 nights",
-        "route": "Western Caribbean",
-        "highlights": [
-          "A longer sailing with Western Caribbean ports"
-        ],
-        "take": "A nice change of pace from the Bahamas, with a little more time at sea.",
-        "verify": true
       }
-    ]
+    ],
+    "checked": "November 29, 2026"
   },
   {
     "slug": "disney-fantasy",
@@ -381,10 +349,10 @@
       "Vibe (ages 14 to 17)"
     ],
     "staterooms": "1,250",
-    "guests": "about 2,500 at two per room, up to about 4,000",
+    "guests": "about 2,500 at two per room, up to 4,000",
     "decks": "14 guest decks",
-    "maiden": "March 2012",
-    "homePorts": "Port Canaveral, then San Juan and Fort Lauderdale from December 2027",
+    "maiden": "March 31, 2012",
+    "homePorts": "Port Canaveral, then San Juan and Fort Lauderdale from fall 2027",
     "overview": "Disney Fantasy is the Dream's sister ship, with the same AquaDuck and virtual portholes, but it's set up for longer trips. It's known for the Caribbean, and it had a dry dock in fall 2025 that added a new concierge tower suite and updated the spa and concierge lounge.",
     "adults": [
       "Palo and Remy, adults-only dining (extra cost)",
@@ -418,11 +386,9 @@
         "length": "4 to 7 nights",
         "route": "The Bahamas and the Caribbean",
         "highlights": [
-          "Castaway Cay",
-          "A 10-night Southern Caribbean sailing on July 11, 2027"
+          "Castaway Cay"
         ],
-        "take": "The Fantasy's longer trips are great for a real vacation at sea, with time to enjoy both the ship and the islands.",
-        "verify": true
+        "take": "The Fantasy's longer trips are great for a real vacation at sea, with time to enjoy both the ship and the islands."
       },
       {
         "when": "September to November 2027",
@@ -435,12 +401,12 @@
         "take": "Close to Orlando and just long enough to relax. A great add-on to a Walt Disney World trip."
       },
       {
-        "when": "Early to mid-December 2027",
+        "when": "December 2027",
         "port": "San Juan, Puerto Rico",
         "length": "5 to 7 nights",
         "route": "Southern and Eastern Caribbean",
         "highlights": [
-          "A 7-night Southern Caribbean Very Merrytime sailing on December 3"
+          "Two sailings from San Juan"
         ],
         "take": "Starting in San Juan puts the Southern Caribbean within reach, with islands you can't easily get to on a short Florida cruise."
       },
@@ -450,22 +416,22 @@
         "length": "4 to 7 nights",
         "route": "The Bahamas and Eastern Caribbean",
         "highlights": [
-          "Disney's first-ever Bermuda cruise: 8 nights, visiting both Castaway Cay and Lookout Cay (March 18, 2028)"
+          "Disney's first Bermuda cruise: 8 nights from Fort Lauderdale, visiting both Castaway Cay and Lookout Cay at Lighthouse Point"
         ],
         "take": "The Bermuda sailing is a true first for Disney, with pink-sand beaches plus both Bahamian island stops. A great one for repeat cruisers."
       },
       {
-        "when": "Late April to May 2028",
-        "port": "San Juan, then back to Port Canaveral",
-        "length": "6 and 7 nights",
+        "when": "Spring 2028",
+        "port": "San Juan, Puerto Rico",
+        "length": "5 to 7 nights",
         "route": "Southern and Eastern Caribbean",
         "highlights": [
-          "Moves to San Juan on April 23, then returns to Port Canaveral on May 13"
+          "More sailings from San Juan in spring 2028"
         ],
-        "take": "These one-way sailings are a fun way to see more of the Caribbean in one trip.",
-        "verify": true
+        "take": "These one-way sailings are a fun way to see more of the Caribbean in one trip."
       }
-    ]
+    ],
+    "checked": "November 29, 2026"
   },
   {
     "slug": "disney-wish",
@@ -492,10 +458,10 @@
       "Vibe (ages 14 to 17)",
       "The Hideaway, a late-night space for ages 18 to 20"
     ],
-    "staterooms": "about 1,250",
-    "guests": "about 2,500 at two per room, up to about 4,000",
+    "staterooms": "1,254",
+    "guests": "about 2,500 at two per room, up to 4,000",
     "decks": "15",
-    "maiden": "July 2022",
+    "maiden": "July 14, 2022",
     "homePorts": "Port Canaveral, with Europe in summer 2027 and New York in fall 2027",
     "overview": "Disney Wish was the first of Disney's newest generation of ships. It brought the AquaMouse, the first Disney attraction at sea, and a fresh mix of themed dining, and in 2027 it heads to Europe and New York for the first time.",
     "adults": [
@@ -535,34 +501,32 @@
         "take": "One of Disney's newest ships on its shortest trips: a perfect first Disney cruise and easy to pair with a park visit."
       },
       {
-        "when": "April 25, 2027",
-        "port": "Port Canaveral to Barcelona",
-        "length": "13 nights",
+        "when": "Spring 2027",
+        "port": "Port Canaveral to Europe",
+        "length": "Transatlantic",
         "route": "Transatlantic",
         "highlights": [
-          "The Wish's first crossing to Europe"
+          "The Wish's first crossing to Europe, ahead of its inaugural Europe season"
         ],
-        "take": "Lots of sea days with every Disney comfort. A dream for anyone who loves the ship itself.",
-        "verify": true
+        "take": "Lots of sea days with every Disney comfort. A dream for anyone who loves the ship itself."
       },
       {
         "when": "May to early September 2027",
-        "port": "Barcelona, Civitavecchia (Rome) and Southampton",
+        "port": "Europe",
         "length": "7 nights and up",
-        "route": "Mediterranean, Greek Isles, Norwegian Fjords, British Isles and Northern Europe",
+        "route": "Inaugural Europe season",
         "highlights": [
-          "The Wish's inaugural Europe season"
+          "The Wish's first season sailing in Europe"
         ],
-        "take": "Europe on Disney's newest-style ship means big sightseeing days in port and a familiar, family-friendly home base at night.",
-        "verify": true
+        "take": "Europe on Disney's newest-style ship means big sightseeing days in port and a familiar, family-friendly home base at night."
       },
       {
-        "when": "September 17, 2027",
-        "port": "Southampton to New York",
-        "length": "12 nights",
+        "when": "Late September 2027",
+        "port": "Europe to New York",
+        "length": "Transatlantic",
         "route": "Transatlantic",
         "highlights": [
-          "Stops in Scotland, Iceland and Canada"
+          "Arrives in New York in late September 2027"
         ],
         "take": "A northern crossing with real variety in its ports, which is rare for a transatlantic trip."
       },
@@ -572,20 +536,21 @@
         "length": "4 to 7 nights",
         "route": "Bermuda, New England and Atlantic Canada",
         "highlights": [
-          "Seven sailings, five of them to Bermuda",
-          "Three Bermuda sailings add an extra day in port",
-          "Most October sailings are Halloween on the High Seas"
+          "Seven sailings, four to seven nights",
+          "Five sailings to Bermuda, three with an extra day in port",
+          "New England and Atlantic Canada, including Boston, St. John, New Brunswick, and Halifax, Nova Scotia"
         ],
         "take": "Disney's first New York season since 2023. Fall foliage, Bermuda beaches and Halloween at sea make this a fantastic pick for families in the Northeast."
       },
       {
         "when": "November 2027",
-        "port": "San Juan, Puerto Rico",
+        "port": "New York to San Juan, then Port Canaveral",
         "length": "4 to 7 nights",
-        "route": "Southern and Eastern Caribbean",
+        "route": "Bermuda, Southern Caribbean, then both Disney islands",
         "highlights": [
-          "A 7-night Southern Caribbean sailing on November 5",
-          "A 4-night sailing from San Juan to Port Canaveral on November 12, stopping at Lookout Cay and Castaway Cay"
+          "A 5-night sailing from New York to San Juan with a stop in Bermuda",
+          "A 7-night Southern Caribbean sailing from San Juan, with stops in Aruba, St. Maarten, Bonaire and Dominica",
+          "A 4-night sailing from San Juan to Port Canaveral, stopping at both Castaway Cay and Lookout Cay at Lighthouse Point"
         ],
         "take": "Southern Caribbean islands on the Wish are a rare combination, so this short window is worth a look."
       },
@@ -595,12 +560,12 @@
         "length": "3 and 4 nights",
         "route": "The Bahamas",
         "highlights": [
-          "Castaway Cay and Lookout Cay at Lighthouse Point",
-          "Very Merrytime holiday sailings in November and December"
+          "Castaway Cay and Lookout Cay at Lighthouse Point"
         ],
         "take": "Back to the classic short Bahamian trips, now with holiday sailings. Easy to fit around a Walt Disney World visit."
       }
-    ]
+    ],
+    "checked": "November 29, 2026"
   },
   {
     "slug": "disney-treasure",
@@ -626,18 +591,18 @@
       "Edge (ages 11 to 14)",
       "Vibe (ages 14 to 17)"
     ],
-    "staterooms": "1,250",
-    "guests": "about 2,500 at two per room, up to about 4,000",
+    "staterooms": "1,246",
+    "guests": "about 2,500 at two per room, up to 4,000",
     "decks": "15",
-    "maiden": "December 2024",
+    "maiden": "December 21, 2024",
     "homePorts": "Port Canaveral",
     "overview": "Disney Treasure is the Wish's sister ship, themed to adventure and exploration. It sails week-long Caribbean trips from Port Canaveral, which makes it the pick for families who want a full week at sea.",
     "adults": [
       "Palo Steakhouse and Enchanté, adults-only dining (extra cost)",
-      "Adults-only lounges, including a Haunted Mansion-themed bar",
+      "Adults-only lounges, including the Haunted Mansion Parlor",
       "Senses Spa"
     ],
-    "pools": "The AquaMouse is back with a new show, \"Curse of the Golden Egg.\" There are family pools, splash areas for little ones, and an adults-only pool.",
+    "pools": "The AquaMouse is back with a new show, \"Curse of the Golden Egg.\" There is a Toy Story Splash Zone for little ones, family pools, and the adults-only Quiet Cove pool.",
     "shows": [
       "The Tale of Moana",
       "Beauty and the Beast",
@@ -687,7 +652,8 @@
         ],
         "take": "One extra night means one extra island, and more time to enjoy the ship."
       }
-    ]
+    ],
+    "checked": "November 29, 2026"
   },
   {
     "slug": "disney-destiny",
@@ -713,21 +679,22 @@
       "Edge (ages 11 to 14)",
       "Vibe (ages 14 to 17)"
     ],
-    "staterooms": "",
-    "guests": "about 2,500 at two per room, up to about 4,000",
+    "staterooms": "1,246",
+    "guests": "about 2,500 at two per room, up to 4,000",
     "decks": "15",
-    "maiden": "November 2025",
+    "maiden": "November 20, 2025",
     "homePorts": "Fort Lauderdale, then Port Canaveral from late November 2027",
-    "overview": "Disney Destiny is the third Wish-class ship, themed to Disney heroes and villains. It debuted in November 2025 from Fort Lauderdale, and it moves to Port Canaveral in late 2027 for its first regular season there.",
+    "overview": "Disney Destiny is the third Wish-class ship, themed to Disney heroes and villains. It debuted on November 20, 2025, from Fort Lauderdale, and it moves to Port Canaveral in late 2027 for its first regular season there.",
     "adults": [
       "Palo Steakhouse and Enchanté, adults-only dining (extra cost)",
       "A Doctor Strange-inspired adults-only lounge",
       "Senses Spa"
     ],
-    "pools": "The AquaMouse runs a new show, \"Sing A Silly Song.\" There are family pools, splash areas for little ones, and an adults-only pool.",
+    "pools": "The AquaMouse runs a new show, \"Sing a Silly Song.\" There are family pools, splash areas for little ones, and an adults-only pool.",
     "shows": [
-      "Hercules",
-      "Disney Seas the Adventure"
+      "Disney Hercules",
+      "Disney Seas the Adventure",
+      "Frozen: A Musical Spectacular"
     ],
     "pros": [
       "One of Disney's newest ships",
@@ -764,7 +731,8 @@
         ],
         "take": "Close to Orlando and a full range of trip lengths, so it's easy to build a parks-plus-cruise vacation."
       }
-    ]
+    ],
+    "checked": "November 29, 2026"
   },
   {
     "slug": "disney-adventure",
@@ -782,19 +750,23 @@
       "Navigator's Club"
     ],
     "adult": [
-      "Palo Trattoria"
+      "Palo Trattoria",
+      "Mike & Sulley's Flavors of Asia"
     ],
     "kids": [
-      "Kids clubs"
+      "It's a Small World Nursery (6 months to 3 years)",
+      "Oceaneer Club (ages 3 to 10)",
+      "Edge (ages 11 to 14)",
+      "Vibe (ages 14 to 17)"
     ],
-    "staterooms": "about 2,100",
+    "staterooms": "2,111",
     "guests": "about 4,200 at two per room, up to about 6,700",
     "decks": "19",
-    "maiden": "March 2026",
+    "maiden": "March 10, 2026",
     "homePorts": "Singapore, year-round",
     "overview": "Disney Adventure is Disney's biggest ship by far, and the first based in Asia. It sails short trips from Singapore and is built like a floating theme park, with seven themed areas, including Marvel Landing, Toy Story Place, San Fransokyo Street and Wayfinder Bay.",
     "adults": [
-      "Palo Trattoria (extra cost)",
+      "Palo Trattoria and Mike & Sulley's Flavors of Asia (extra cost; minimum age restrictions apply)",
       "A spa, lounges and a concierge lounge"
     ],
     "pools": "Toy Story Place has Woody and Jessie's Wild Slides, and Marvel Landing has the Ironcycle Test Run, Disney's first roller coaster at sea, plus Pym Quantum Racers and Groot Galaxy Spin.",
@@ -839,34 +811,41 @@
         ],
         "take": "Short and packed with things to do, so it's easy to pair with a few days exploring Singapore."
       }
-    ]
+    ],
+    "checked": "November 29, 2026"
   },
   {
     "slug": "disney-believe",
     "name": "Disney Believe",
-    "cls": "",
+    "cls": "Wish class",
     "year": 2027,
-    "size": "",
+    "size": "about 144,000 gross tons",
     "sailed": false,
-    "summary": "Disney's next ship, scheduled to sail its maiden voyage in December 2027 from Fort Lauderdale.",
-    "water": "",
-    "rotation": [],
-    "adult": [],
+    "summary": "Disney's next Wish-class ship, scheduled to sail its maiden voyage on December 18, 2027, from Fort Lauderdale.",
+    "water": "AquaMouse water ride",
+    "rotation": [
+      "Oaken's Table: A Frozen Family Feast",
+      "Worlds of Marvel",
+      "1923"
+    ],
+    "adult": [
+      "Palo Steakhouse",
+      "Enchanté"
+    ],
     "kids": [],
     "maiden": "December 18, 2027",
     "homePorts": "Fort Lauderdale",
-    "overview": "Disney Believe is the newest ship joining the fleet. It's scheduled to begin sailing from Fort Lauderdale in December 2027. We'll fill in the ship details as Disney shares them.",
+    "overview": "Disney Believe is the fourth Wish-class ship, scheduled to sail its maiden voyage from Port Everglades in Fort Lauderdale on December 18, 2027. It's about the same size as the Wish, Treasure and Destiny, and will offer four- and five-night sailings to the Bahamas and the Western Caribbean, with stops at Castaway Cay, Lookout Cay at Lighthouse Point, or both.",
     "itineraries": [
       {
-        "when": "December 2027",
+        "when": "December 18, 2027",
         "port": "Fort Lauderdale, Florida",
         "length": "5 nights",
-        "route": "Maiden voyage",
+        "route": "The Bahamas",
         "highlights": [
-          "The ship's first-ever sailing"
+          "Nassau, plus both Castaway Cay and Lookout Cay at Lighthouse Point"
         ],
-        "take": "Maiden voyages have a special energy, and you'll be among the very first to explore the ship.",
-        "verify": true
+        "take": "Maiden voyages have a special energy, and you'll be among the very first to explore the ship."
       },
       {
         "when": "January to May 2028",
@@ -874,11 +853,26 @@
         "length": "4 and 5 nights",
         "route": "The Bahamas and Western Caribbean",
         "highlights": [
-          "Alternating Bahamian and Western Caribbean sailings"
+          "4- and 5-night Bahamian sailings and 5-night Western Caribbean sailings",
+          "Every itinerary stops at Castaway Cay, Lookout Cay at Lighthouse Point, or both"
         ],
-        "take": "A brand-new ship on short trips, so it's an easy way to try the newest thing at sea.",
-        "verify": true
+        "take": "A brand-new ship on short trips, so it's an easy way to try the newest thing at sea."
       }
-    ]
+    ],
+    "staterooms": "1,246",
+    "guests": "about 2,500 at two per room, up to 4,000",
+    "decks": "15",
+    "adults": [
+      "Palo Steakhouse and Enchanté, adults-only dining (extra cost)",
+      "The Rose, a lounge for a drink before or after dinner",
+      "Quiet Cove, an adults-only infinity pool, and Senses Spa"
+    ],
+    "pools": "The AquaMouse water ride will be on the upper decks, along with themed districts that include water features, casual dining and places to relax.",
+    "shows": [
+      "Disney Encanto",
+      "Tangled: The Musical",
+      "Disney Seas the Adventure"
+    ],
+    "checked": "November 29, 2026"
   }
 ]

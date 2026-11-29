@@ -67,17 +67,17 @@ eleventyComputed:
     <h2 id="dining">Dining</h2>
     <h3>Main dining rotation</h3>
     <p>Most nights you rotate between the main restaurants, and your servers move with you.</p>
-    <ul class="ticks">{% for r in ship.rotation %}{% if r %}<li>{{ r }}</li>{% endif %}{% endfor %}</ul>
+    {% if ship.rotation and ship.rotation.length %}<ul class="ticks">{% for r in ship.rotation %}{% if r %}<li>{{ r }}</li>{% endif %}{% endfor %}</ul>{% endif %}
     <p><em class="coming-soon">Coming soon</em><!-- [WHAT EACH ONE IS LIKE, AND YOUR FAVORITE] --></p>
     <h3>Adult-only dining</h3>
-    <ul class="ticks">{% for r in ship.adult %}{% if r %}<li>{{ r }}</li>{% endif %}{% endfor %}</ul>
+    {% if ship.adult and ship.adult.length %}<ul class="ticks">{% for r in ship.adult %}{% if r %}<li>{{ r }}</li>{% endif %}{% endfor %}</ul>{% endif %}
     <p><em class="coming-soon">Coming soon</em><!-- [IS IT WORTH THE EXTRA COST? CHECK CURRENT PRICES BEFORE MENTIONING THEM.] --></p>
     <h3>Quick-service and snacks</h3>
     <p><em class="coming-soon">Coming soon</em><!-- [POOL DECK FOOD, COFFEE, ROOM SERVICE TIPS] --></p>
 
     <h2 id="kids-teens-adults">Kids, teens and adults</h2>
     <h3>Kids and teens</h3>
-    <ul class="ticks">{% for k in ship.kids %}{% if k %}<li>{{ k }}</li>{% endif %}{% endfor %}</ul>
+    {% if ship.kids and ship.kids.length %}<ul class="ticks">{% for k in ship.kids %}{% if k %}<li>{{ k }}</li>{% endif %}{% endfor %}</ul>{% endif %}
     {% if ship.sailed %}<p><em class="coming-soon">Coming soon</em><!-- [WHAT YOUR KIDS THOUGHT, IF YOU SAILED WITH KIDS] --></p>{% endif %}
     <h3>Adults</h3>
     {% if ship.adults %}<ul class="ticks">{% for a in ship.adults %}<li>{{ a }}</li>{% endfor %}</ul>{% else %}<p><em class="coming-soon">Coming soon</em><!-- [ADULT-ONLY POOL, LOUNGES, SPA, AND QUIET SPOTS] --></p>{% endif %}
