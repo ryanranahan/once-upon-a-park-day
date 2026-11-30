@@ -373,3 +373,13 @@ ul.benefits li{margin:8px 0}
 .coming-soon{font-style:italic;font-weight:500;color:var(--muted)}
 .page-hero .coming-soon,.hero .coming-soon{color:#D9DEE8;opacity:.9}
 .page-hero .guide-status{color:#D9DEE8}
+
+/* About page */
+.about-portrait{flex:0 0 240px;width:240px;height:240px;border-radius:999px;background:rgba(246,236,211,.16);border-color:rgba(201,162,74,.55);align-self:center}
+.about-body{padding-top:40px;padding-bottom:72px}
+.about-body .about-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.about-body .about-cta .btn{color:var(--navy);text-decoration:none}
+.about-body .about-cta .btn-red{color:var(--navy)}
+@media (max-width:820px){
+  .about-portrait{flex-basis:160px;width:160px;height:160px;margin:8px auto 0}
+}
