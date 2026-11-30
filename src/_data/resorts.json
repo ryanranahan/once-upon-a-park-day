@@ -10,7 +10,37 @@
       "Buses to all four parks and Disney Springs"
     ],
     "dvc": false,
-    "host": null
+    "host": null,
+    "fullGuide": "/resorts/all-star-movies-resort/",
+    "author": "Ryan",
+    "lastVerified": "Nov 2026",
+    "quickFacts": [
+      {
+        "label": "Category and price",
+        "value": "Value resort in the Animal Kingdom area. In 2026 a Standard Room ran about $153 to $311 a night at full price, tax included. Preferred rooms ran about $194 to $359, depending on the dates. Tax at the All-Star resorts is 13.5%."
+      },
+      {
+        "label": "Getting to the parks",
+        "value": "Buses to all four theme parks, the water parks and Disney Springs. There is no Skyliner, monorail or boat from this resort."
+      },
+      {
+        "label": "Room size",
+        "value": "Standard and Preferred rooms are the same layout, about 260 sq ft, and sleep up to 4 adults. Most have 1 queen bed and 1 queen-size table bed; some have a king instead. Preferred rooms are closer to Cinema Hall."
+      },
+      {
+        "label": "Best for",
+        "value": "Families watching the nightly rate who can live with a food court and a bus. A weaker pick if you want a sit-down restaurant, or if construction noise through January 2027 would bother you."
+      },
+      {
+        "label": "Food",
+        "value": "World Premiere Food Court and Silver Screen Spirits Pool Bar. No table-service restaurant on site."
+      },
+      {
+        "label": "Pools",
+        "value": "Fantasia Pool is the main pool, with a kiddie pool nearby. Duck Pond Pool is the second pool, officially listed at 105,438 gallons."
+      }
+    ],
+    "heads": "Official pages say guest rooms at All-Star Movies are under planned refurbishment through January 2027. Guests may see or hear construction and may need to use alternate paths. The resort remains open."
   },
   {
     "slug": "all-star-music",
@@ -23,7 +53,36 @@
       "Buses to all four parks and Disney Springs"
     ],
     "dvc": false,
-    "host": null
+    "host": null,
+    "fullGuide": "/resorts/all-star-music-resort/",
+    "author": "Ryan",
+    "lastVerified": "Nov 2026",
+    "quickFacts": [
+      {
+        "label": "Category and price",
+        "value": "Value resort in the Animal Kingdom area. In 2026 a Standard Room ran about $152 to $311 a night at full price, tax included. Preferred rooms ran about $199 to $364. Family Suites ran about $375 to $731, depending on the dates. Tax at the All-Star resorts is 13.5%."
+      },
+      {
+        "label": "Getting to the parks",
+        "value": "Buses to all four theme parks, the water parks and Disney Springs. There is no Skyliner, monorail or boat from this resort."
+      },
+      {
+        "label": "Room size",
+        "value": "Standard and Preferred rooms sleep 4, about 260 sq ft, with 1 queen bed and 1 queen-size table bed. Family Suites sleep 6, about 520 sq ft, with 1 queen bed and 2 queen-size pull-down beds, plus a second bathroom and a kitchenette."
+      },
+      {
+        "label": "Best for",
+        "value": "Families of five or six who want a Value-rate suite, and smaller parties who want All-Star pricing. A weaker pick if you want a sit-down restaurant at the hotel."
+      },
+      {
+        "label": "Food",
+        "value": "Intermission Food Court and Singing Spirits Pool Bar. No table-service restaurant on site."
+      },
+      {
+        "label": "Pools",
+        "value": "Calypso Pool is the main pool, officially listed at 251,418 gallons, with a kiddie pool behind Melody Hall. Piano Pool is the quieter leisure pool, listed at 106,036 gallons."
+      }
+    ]
   },
   {
     "slug": "all-star-sports",
@@ -36,7 +95,36 @@
       "Buses to all four parks and Disney Springs"
     ],
     "dvc": false,
-    "host": null
+    "host": null,
+    "fullGuide": "/resorts/all-star-sports-resort/",
+    "author": "Ryan",
+    "lastVerified": "Nov 2026",
+    "quickFacts": [
+      {
+        "label": "Category and price",
+        "value": "Value resort in the Animal Kingdom area. In 2026 a Standard Room ran about $149 to $311 a night at full price, tax included. Preferred rooms ran about $187 to $354, depending on the dates. Tax at the All-Star resorts is 13.5%."
+      },
+      {
+        "label": "Getting to the parks",
+        "value": "Buses to all four theme parks, the water parks and Disney Springs. There is no Skyliner, monorail or boat from this resort."
+      },
+      {
+        "label": "Room size",
+        "value": "Standard and Preferred rooms are the same layout, about 260 sq ft, and sleep up to 4 adults, with 1 queen bed and 1 queen-size table bed. Preferred rooms are closer to Stadium Hall. There are no family suites at this resort."
+      },
+      {
+        "label": "Best for",
+        "value": "Families watching the nightly rate who can live with a food court and a bus. A weaker pick if you need to sleep five or six in one room, or if you want a sit-down restaurant at the hotel."
+      },
+      {
+        "label": "Food",
+        "value": "End Zone Food Court and Grandstand Spirits Pool Bar. No table-service restaurant on site."
+      },
+      {
+        "label": "Pools",
+        "value": "Surfboard Bay Pool is the main pool, officially listed at 242,471 gallons, with a kiddie pool behind Stadium Hall. Grand Slam Pool is the second pool."
+      }
+    ]
   },
   {
     "slug": "pop-century",
@@ -50,7 +138,43 @@
       "Buses to Magic Kingdom, Animal Kingdom, and Disney Springs"
     ],
     "dvc": false,
-    "host": null
+    "host": null,
+    "fullGuide": "/resorts/pop-century-resort/",
+    "author": "Ryan",
+    "lastVerified": "Nov 2026",
+    "quickFacts": [
+      {
+        "label": "Category and price",
+        "value": "Value resort in the Wide World of Sports area. In 2026 a Standard Room ran about $213 to $404 a night at full price, tax included, depending on dates."
+      },
+      {
+        "label": "Getting to the parks",
+        "value": "Skyliner gondola to EPCOT and Hollywood Studios, with a quick change at the Caribbean Beach hub. Buses to Magic Kingdom, Animal Kingdom, Disney Springs and the water parks."
+      },
+      {
+        "label": "Room size",
+        "value": "About 260 sq ft, sleeping up to 4 adults. Every room is the same: 1 queen bed plus a queen pull-down bed that folds into a table, or 1 king. The four room categories only change location and view."
+      },
+      {
+        "label": "Best for",
+        "value": "Budget-minded families with young kids who want easy EPCOT and Hollywood Studios days. Tight for four adults, and not the pick if the pool or resort dining is the point of your trip."
+      },
+      {
+        "label": "Food",
+        "value": "Everything POP food court for breakfast, lunch and dinner, plus Petals Pool Bar. There's no table-service restaurant on site."
+      },
+      {
+        "label": "Pools",
+        "value": "Three pools: the flower-shaped Hippy Dippy Pool with a kiddie splash area, plus the smaller Bowling and Computer pools. No hot tubs."
+      }
+    ],
+    "heads": "The Skyliner is closed Jan 24–30, 2027 (buses fill in), and on EPCOT Extended Evening Hours nights the Skyliner route to Pop Century stops running early.",
+    "photos": {
+      "hero": {
+        "src": "/images/resorts/pop-century/hero.webp",
+        "alt": "The giant Duncan Imperial yo-yo icon in front of a guest-room building at Disney's Pop Century Resort, with Hourglass Lake visible at right."
+      }
+    }
   },
   {
     "slug": "art-of-animation",
@@ -64,7 +188,47 @@
       "Buses to Magic Kingdom, Animal Kingdom, and Disney Springs"
     ],
     "dvc": false,
-    "host": null
+    "host": null,
+    "fullGuide": "/resorts/art-of-animation-resort/",
+    "author": "Ryan",
+    "lastVerified": "Nov 2026",
+    "quickFacts": [
+      {
+        "label": "Category and price",
+        "value": "Value resort in the Wide World of Sports area, next to Pop Century. In 2026 a Little Mermaid Standard Room ran about $251 to $443 a night at full price, tax included. Family Suites ran about $519 to $992, depending on the theme and dates."
+      },
+      {
+        "label": "Getting to the parks",
+        "value": "Skyliner gondola to EPCOT and Hollywood Studios, with a change at the Caribbean Beach hub. The station is on the Generation Gap Bridge and is shared with Pop Century. Buses to Magic Kingdom, Animal Kingdom, Disney Springs and the water parks leave from Animation Hall."
+      },
+      {
+        "label": "Room size",
+        "value": "Little Mermaid rooms are about 277 sq ft and sleep up to 4 adults, with 1 king bed or 2 queen beds. Family Suites in the Cars, Finding Nemo and Lion King sections are about 565 sq ft, sleep up to 6, and have two bathrooms, a kitchenette, a queen bed, a double sleeper sofa and a double pull-down bed."
+      },
+      {
+        "label": "Best for",
+        "value": "Families of five or six who want suite space and two bathrooms at a Value price, especially if EPCOT and Hollywood Studios are high on the list. The Little Mermaid rooms suit smaller parties on a tighter budget, but they are a longer walk from the lobby."
+      },
+      {
+        "label": "Food",
+        "value": "Landscape of Flavors is the food court in Animation Hall, open for breakfast, lunch and dinner. The Drop Off pool bar sits by the Big Blue Pool. There's no table-service restaurant on site; Everything POP at Pop Century is a walk across the bridge."
+      },
+      {
+        "label": "Pools",
+        "value": "Three pools: the Big Blue Pool in the Finding Nemo courtyard, which Disney calls the largest hotel pool at Walt Disney World, plus the Cozy Cone Pool in the Cars courtyard and the Flippin' Fins Pool in the Little Mermaid courtyard."
+      }
+    ],
+    "heads": "The Skyliner is closed Jan 24–30, 2027 (buses fill in), and on EPCOT Extended Evening Hours nights the Skyliner route to Art of Animation stops running early.",
+    "photos": {
+      "hero": {
+        "src": "/images/resorts/art-of-animation/hero.webp",
+        "alt": "Desert-colored guest buildings in the Cars courtyard at Disney's Art of Animation Resort, beside the Ornament Valley sign."
+      },
+      "pool": {
+        "src": "/images/resorts/art-of-animation/pool.webp",
+        "alt": "The Big Blue Pool in the Finding Nemo courtyard at Disney's Art of Animation Resort, with the blue-and-white guest buildings beyond the fence."
+      }
+    }
   },
   {
     "slug": "caribbean-beach",
@@ -78,7 +242,37 @@
       "Buses to Magic Kingdom, Animal Kingdom, and Disney Springs"
     ],
     "dvc": false,
-    "host": null
+    "host": null,
+    "fullGuide": "/resorts/caribbean-beach-resort/",
+    "author": "Ryan",
+    "lastVerified": "Nov 2026",
+    "quickFacts": [
+      {
+        "label": "Category and price",
+        "value": "Moderate resort with a Skyliner station on property. In 2026 a Standard Location room ran about $310 to $523 a night at full price, tax included. Preferred Location rooms ran about $396 to $627, and King rooms ran about $374 to $590, depending on the dates."
+      },
+      {
+        "label": "Getting to the parks",
+        "value": "Skyliner gondolas to EPCOT, Hollywood Studios, and Pop Century / Art of Animation. Buses to Magic Kingdom, Animal Kingdom, the water parks and Disney Springs. Official pages say the Skyliner is closed January 24–30, 2027, and January 24–February 2, 2028, with buses filling in."
+      },
+      {
+        "label": "Room size",
+        "value": "Standard and Preferred rooms sleep 4, about 300 sq ft, with 2 queen beds. Some rooms also have a child-size pull-down bed. King rooms sleep 2. Preferred rooms are closer to Centertown."
+      },
+      {
+        "label": "Best for",
+        "value": "Anyone who wants the Skyliner at a Moderate rate, and families who can live with a spread-out village layout. A weaker pick if Magic Kingdom is your main park, or if you don't want to walk."
+      },
+      {
+        "label": "Food",
+        "value": "Centertown Market and Spyglass Grill are quick service. Sebastian's Bistro is table service. Banana Cabana is the pool bar at Fuentes del Morro."
+      },
+      {
+        "label": "Pools",
+        "value": "Fuentes del Morro Pool is the main pool, with two slides (including one 102 feet long) and a 12-person spa. There are also 5 leisure pools, one in each village."
+      }
+    ],
+    "heads": "Official pages say the Skyliner will be closed for routine refurbishment January 24 through 30, 2027, and January 24 through February 2, 2028. Complimentary bus service will be available."
   },
   {
     "slug": "coronado-springs",
@@ -91,7 +285,37 @@
       "Buses to all four parks and Disney Springs"
     ],
     "dvc": false,
-    "host": null
+    "host": null,
+    "fullGuide": "/resorts/coronado-springs-resort/",
+    "author": "Ryan",
+    "lastVerified": "Nov 2026",
+    "quickFacts": [
+      {
+        "label": "Category and price",
+        "value": "Moderate resort with village rooms and Gran Destino Tower. In 2026 a Village Standard Location room ran about $294 to $470 a night at full price, tax included. Preferred village rooms ran about $426 to $573. Tower Resort View rooms ran about $376 to $670, depending on the dates."
+      },
+      {
+        "label": "Getting to the parks",
+        "value": "Buses to all four theme parks, the water parks and Disney Springs. There is no Skyliner, monorail or boat from this resort."
+      },
+      {
+        "label": "Room size",
+        "value": "Village rooms with 2 queens sleep 4, about 314 sq ft. King rooms sleep 2. Tower rooms are a separate product, with Resort View, Water View and Club Access categories. Suites are also offered. Tower room sizes are not confirmed."
+      },
+      {
+        "label": "Best for",
+        "value": "Families who want Moderate pricing and more dining than a typical Moderate, or guests who want a Tower or club room. A weaker pick if you want the Skyliner or a compact layout, or if convention-center construction through late 2027 would bother you."
+      },
+      {
+        "label": "Food",
+        "value": "Toledo – Tapas, Steak & Seafood in the Tower, plus Maya Grill, Rix Sports Bar & Grill, Three Bridges Bar & Grill and Café Rix."
+      },
+      {
+        "label": "Pools",
+        "value": "The Lost City of Cibola Pool at the Dig Site is the main pool, with a 123-foot slide and a 22-person hot tub. There are also 3 leisure pools in the Casitas, Ranchos and Cabanas."
+      }
+    ],
+    "heads": "Official pages say the convention center is under planned refurbishment from August 10, 2026, through late September 2027. The El Centro Corridor and surrounding areas have related work. Guests may see or hear construction."
   },
   {
     "slug": "port-orleans-french-quarter",
@@ -105,7 +329,37 @@
       "Boat to Disney Springs"
     ],
     "dvc": false,
-    "host": null
+    "host": null,
+    "fullGuide": "/resorts/port-orleans-french-quarter-resort/",
+    "author": "Ryan",
+    "lastVerified": "Nov 2026",
+    "quickFacts": [
+      {
+        "label": "Category and price",
+        "value": "A compact Moderate resort next to Port Orleans Riverside. In 2026 a Standard Location room ran about $322 to $483 a night at full price, tax included. Preferred Location rooms ran about $356 to $557, and King rooms ran about $375 to $578, depending on the dates."
+      },
+      {
+        "label": "Getting to the parks",
+        "value": "Sassagoula River Cruise boat to Disney Springs and to Port Orleans Riverside. Buses to all four theme parks and the water parks."
+      },
+      {
+        "label": "Room size",
+        "value": "Standard and Preferred rooms sleep 4, about 314 sq ft, with 2 queen beds. King rooms sleep 2. Preferred rooms are closer to the lobby, the food court and the boat dock."
+      },
+      {
+        "label": "Best for",
+        "value": "People who want a smaller Moderate with a boat to Disney Springs. A weaker pick if you need a fifth (child) sleeper or a Royal Guest Room — those are on the Riverside side."
+      },
+      {
+        "label": "Food",
+        "value": "Sassagoula Floatworks and Food Factory is the food court. Scat Cat's Club – Café is scheduled to reopen in December 2026; the Lounge is scheduled to reopen in January 2027."
+      },
+      {
+        "label": "Pools",
+        "value": "Doubloon Lagoon is the main pool, with the 51-foot Scales sea-serpent slide. Guests can also use Ol' Man Island at Port Orleans Riverside."
+      }
+    ],
+    "heads": "Official pages say Scat Cat's Club – Café and Scat Cat's Club – Lounge closed for refurbishment beginning October 6, 2026. The café is expected to reopen in December 2026, and the lounge in January 2027."
   },
   {
     "slug": "port-orleans-riverside",
@@ -119,7 +373,37 @@
       "Boat to Disney Springs"
     ],
     "dvc": false,
-    "host": null
+    "host": null,
+    "fullGuide": "/resorts/port-orleans-riverside-resort/",
+    "author": "Ryan",
+    "lastVerified": "Nov 2026",
+    "quickFacts": [
+      {
+        "label": "Category and price",
+        "value": "A larger Moderate resort next to Port Orleans French Quarter. In 2026 a Standard Location room ran about $322 to $483 a night at full price, tax included. 5th Sleeper rooms ran about $361 to $541. Preferred rooms ran about $414 to $613, and Royal Guest Rooms ran about $408 to $579, depending on the dates."
+      },
+      {
+        "label": "Getting to the parks",
+        "value": "Sassagoula River Cruise boat to Disney Springs and to Port Orleans French Quarter. Buses to all four theme parks and the water parks."
+      },
+      {
+        "label": "Room size",
+        "value": "Most rooms sleep 4, about 314 sq ft, with 2 queen beds. Alligator Bayou 5th Sleeper rooms add a child-size pull-down bed (still listed as sleeping 4 adults). Royal Guest Rooms are a more themed category in Magnolia Bend. King rooms sleep 2."
+      },
+      {
+        "label": "Best for",
+        "value": "Families who want two queens, maybe a child-size pull-down bed, a table-service restaurant and a boat to Disney Springs. A weaker pick if you want a compact layout, or if construction through mid-2027 would bother you."
+      },
+      {
+        "label": "Food",
+        "value": "Riverside Mill Food Court and Boatwright's Dining Hall, plus Muddy Rivers at the main pool."
+      },
+      {
+        "label": "Pools",
+        "value": "Ol' Man Island is the main pool, with a 95-foot slide, a kiddie pool and a whirlpool spa. There are also 5 leisure pools. Guests can use Doubloon Lagoon at French Quarter too."
+      }
+    ],
+    "heads": "Official pages say guest rooms and select public areas are under refurbishment through mid-2027. Guests may see or hear daytime construction, and alternate paths of travel may be in place."
   },
   {
     "slug": "animal-kingdom-lodge",
@@ -132,7 +416,43 @@
       "Buses to all four parks and Disney Springs"
     ],
     "dvc": false,
-    "host": null
+    "host": null,
+    "fullGuide": "/resorts/animal-kingdom-lodge-resort/",
+    "author": "Ryan",
+    "lastVerified": "Nov 2026",
+    "quickFacts": [
+      {
+        "label": "Category and price",
+        "value": "Deluxe resort in the Animal Kingdom area. This guide covers the hotel rooms at Jambo House. In 2026 a Resort View room ran about $508 to $915 a night at full price, tax included. Savanna View rooms ran about $731 to $1,227, depending on the dates."
+      },
+      {
+        "label": "Getting to the parks",
+        "value": "Buses to all four theme parks, Disney Springs and the water parks. There is no monorail, boat or Skyliner from here."
+      },
+      {
+        "label": "Room size",
+        "value": "Standard hotel rooms are about 344 sq ft and sleep up to 4 adults with 2 queen beds, or up to 2 adults with 1 king bed. Views are Resort (rooftop or parking), Water (the pool) or Savanna. Club Level rooms look over the savanna and include lounge access."
+      },
+      {
+        "label": "Best for",
+        "value": "Anyone who wants to watch giraffes and zebras from a balcony, and families who like having Boma and Jiko on site. It is a bus-only resort, so it is a weaker pick if a short ride to Magic Kingdom is the main goal."
+      },
+      {
+        "label": "Food",
+        "value": "Boma is the buffet for breakfast and dinner. Jiko is the table-service dinner restaurant. The Mara is the quick-service spot, open for breakfast, lunch and dinner. Sanaa, another table-service restaurant, is a short walk away at Kidani Village."
+      },
+      {
+        "label": "Pools",
+        "value": "Uzima Springs Pool at Jambo House is the main pool, at 234,980 gallons, with a 67-foot slide, zero-depth entry and a view of Uzima Savanna. Guests can also use Samawati Springs Pool at Kidani Village, which has a 128-foot slide and the Uwanja Camp splash area."
+      }
+    ],
+    "heads": "Jambo House guest rooms are under renovation from May 2026 through January 2027. Disney says you may see or hear construction, and that most amenities remain available.",
+    "photos": {
+      "hero": {
+        "src": "/images/resorts/animal-kingdom-lodge/hero.webp",
+        "alt": "A giraffe walks the savanna in front of the guest-room balconies at Disney's Animal Kingdom Lodge."
+      }
+    }
   },
   {
     "slug": "beach-club",
@@ -146,7 +466,37 @@
       "Buses to Magic Kingdom, Animal Kingdom, and Disney Springs"
     ],
     "dvc": false,
-    "host": null
+    "host": null,
+    "fullGuide": "/resorts/beach-club-resort/",
+    "author": "Ryan",
+    "lastVerified": "Nov 2026",
+    "quickFacts": [
+      {
+        "label": "Category and price",
+        "value": "Deluxe resort in the EPCOT area, sharing grounds and Stormalong Bay with Yacht Club. In 2026 a Resort View room ran about $650 to $1,162 a night at full price, tax included. Water View rooms ran about $772 to $1,231, and Deluxe Rooms ran about $836 to $1,318, depending on the dates."
+      },
+      {
+        "label": "Getting to the parks",
+        "value": "Walking path and Friendship boats to EPCOT and Hollywood Studios. The EPCOT Skyliner station is a walk through the International Gateway. Buses to Magic Kingdom, Animal Kingdom, the water parks and Disney Springs."
+      },
+      {
+        "label": "Room size",
+        "value": "Resort View and Water View rooms sleep up to 5, about 400 sq ft. Deluxe Rooms sleep 6 and are larger than a standard room. Club Level rooms include lounge access. Confirm the bed setup if you need a day bed."
+      },
+      {
+        "label": "Best for",
+        "value": "Anyone who wants to walk or boat to EPCOT or Hollywood Studios, and families of five who will use Stormalong Bay. A weaker pick if Magic Kingdom is your main park, or if exterior work through late 2027 would bother you."
+      },
+      {
+        "label": "Food",
+        "value": "Cape May Cafe and Beaches & Cream Soda Shop at Beach Club, plus Ale & Compass, Yachtsman Steakhouse and The Market at Ale & Compass at Yacht Club next door."
+      },
+      {
+        "label": "Pools",
+        "value": "Stormalong Bay is the shared main pool. There are also 3 leisure pools, including one at Beach Club Villas."
+      }
+    ],
+    "heads": "Official pages say Beach Club will have visible exterior maintenance through late 2027, which may impact some views and, at times, require alternate paths during daytime hours. The Skyliner is also closed January 24–30, 2027, and January 24–February 2, 2028, with buses filling in."
   },
   {
     "slug": "boardwalk-inn",
@@ -160,7 +510,43 @@
       "Buses to Magic Kingdom, Animal Kingdom, and Disney Springs"
     ],
     "dvc": false,
-    "host": null
+    "host": null,
+    "fullGuide": "/resorts/boardwalk-inn-resort/",
+    "author": "Ryan",
+    "lastVerified": "Nov 2026",
+    "quickFacts": [
+      {
+        "label": "Category and price",
+        "value": "Deluxe resort in the EPCOT area. This guide covers the hotel rooms at BoardWalk Inn. In 2026 a Resort View room ran about $686 to $1,185 a night at full price, tax included. Water View rooms ran about $820 to $1,267, depending on the dates."
+      },
+      {
+        "label": "Getting to the parks",
+        "value": "Walking paths and Friendship boats go to EPCOT and Hollywood Studios. Buses serve Magic Kingdom, Animal Kingdom, the water parks and Disney Springs."
+      },
+      {
+        "label": "Room size",
+        "value": "Standard rooms are often listed around 434 sq ft. Many sleep up to 5 adults, though the bed setup varies: some rooms have 2 queen beds and a day bed, and others have 2 queens or a king, with or without a day bed. Views are Resort or Water. Club Level rooms include lounge access."
+      },
+      {
+        "label": "Best for",
+        "value": "Anyone who wants to walk or take a boat to EPCOT or Hollywood Studios, and people who like having the BoardWalk shops and restaurants outside the door. It is a weaker pick if you need a guaranteed 5-person bed setup, because not every standard room includes a day bed."
+      },
+      {
+        "label": "Food",
+        "value": "BoardWalk Deli is the quick-service spot. Trattoria al Forno serves breakfast and dinner. Flying Fish is the Signature dinner restaurant. The Cake Bake Shop and other BoardWalk restaurants are a short walk from the hotel."
+      },
+      {
+        "label": "Pools",
+        "value": "Luna Park Pool is the main pool, at 184,217 gallons, with a 200-foot slide, a kiddie pool and a whirlpool spa. There are also two quieter leisure pools, often called the Inn Pool and the Villas Pool. Official pages say Luna Park Pool, the Luna Park Crazy Play Area and Leaping Horse Libations will close January 11 through April 2027 for maintenance."
+      }
+    ],
+    "heads": "Official Disney pages say the Luna Park Pool, the Luna Park Crazy Play Area and Leaping Horse Libations will be closed for routine maintenance from January 11, 2027, through April 2027. The Inn Pool and the Villas Pool are planned to stay open, and guests may see or hear work during the day.",
+    "photos": {
+      "hero": {
+        "src": "/images/resorts/boardwalk-inn/hero.webp",
+        "alt": "The Crest O' The Wave building at Disney's BoardWalk Inn at night, with lit guest-room balconies under a wave-shaped roofline."
+      }
+    }
   },
   {
     "slug": "contemporary",
@@ -175,7 +561,43 @@
       "Buses to Hollywood Studios, Animal Kingdom, and Disney Springs"
     ],
     "dvc": false,
-    "host": null
+    "host": null,
+    "fullGuide": "/resorts/contemporary-resort/",
+    "author": "Ryan",
+    "lastVerified": "Nov 2026",
+    "quickFacts": [
+      {
+        "label": "Category and price",
+        "value": "Deluxe resort in the Magic Kingdom area. This guide covers the hotel rooms in the Main Tower and Garden Wing. In 2026 a Garden Wing Resort View room ran about $638 to $1,137 a night at full price, tax included. Main Tower Theme Park View rooms ran about $960 to $1,518, depending on the dates."
+      },
+      {
+        "label": "Getting to the parks",
+        "value": "A walking path and the resort monorail both go to Magic Kingdom. The monorail also goes to EPCOT after a transfer at the Transportation and Ticket Center. Boats connect this resort with Wilderness Lodge and Fort Wilderness. Buses serve Hollywood Studios, Animal Kingdom, the water parks and Disney Springs."
+      },
+      {
+        "label": "Room size",
+        "value": "Standard rooms are often listed around 400 to 437 sq ft and typically sleep up to 5 adults with 2 queen beds and a day bed. Garden Wing rooms sit next to the Main Tower. Main Tower rooms have Water View or Theme Park View. Club Level rooms include lounge access."
+      },
+      {
+        "label": "Best for",
+        "value": "Anyone who wants the shortest walk or monorail ride to Magic Kingdom, and families who need a standard room that can sleep five. It is a weaker pick if you were hoping to avoid construction in 2026 and 2027, or if a quieter, less busy hotel is the goal."
+      },
+      {
+        "label": "Food",
+        "value": "Chef Mickey's is the character buffet for breakfast and dinner. California Grill is the 15th-floor dinner restaurant, with a view of Magic Kingdom. Steakhouse 71 serves breakfast, lunch and dinner. Contempo Cafe is the quick-service spot on the Grand Canyon Concourse."
+      },
+      {
+        "label": "Pools",
+        "value": "The Feature Pool is the main pool, with a 17-foot waterslide. Bay Lake Pool is a quieter leisure pool. There are whirlpool spas, and cabanas may be available to rent."
+      }
+    ],
+    "heads": "Refurbishment work is underway in the atrium, on the Main Tower exterior and at Bay Lake Tower, and it is expected to continue through late 2027. Views and some outdoor paths may be affected, and you may see or hear work during the day.",
+    "photos": {
+      "hero": {
+        "src": "/images/resorts/contemporary/hero.webp",
+        "alt": "The A-frame tower of Disney's Contemporary Resort, seen from the sandy beach with empty lounge chairs in the foreground."
+      }
+    }
   },
   {
     "slug": "grand-floridian",
@@ -198,6 +620,74 @@
       "width": 1600,
       "height": 1067,
       "alt": "The Grand Floridian's white Victorian buildings and red roofs across the water at dusk, with warm light in the windows"
+    },
+    "fullGuide": "/resorts/grand-floridian-resort/",
+    "author": "Ryan",
+    "lastVerified": "Nov 2026",
+    "quickFacts": [
+      {
+        "label": "Category and price",
+        "value": "Deluxe resort in the Magic Kingdom area, on the Seven Seas Lagoon. In 2026 a Resort View room ran about $832 to $1,370 a night at full price, tax included. Water View rooms ran about $864 to $1,506, depending on the dates."
+      },
+      {
+        "label": "Getting to the parks",
+        "value": "Resort monorail to Magic Kingdom, and to EPCOT with a change at the Transportation and Ticket Center. A boat (the Gold Launch) runs to Magic Kingdom and also serves the Polynesian Village. Buses go to Hollywood Studios, Animal Kingdom and Disney Springs."
+      },
+      {
+        "label": "Room size",
+        "value": "Standard hotel rooms are about 448 sq ft and sleep up to 5 adults, with 2 queen beds and a day bed, or 1 king bed and a day bed. Most standard view rooms are in the outer buildings. Club Level rooms and suites are a separate set of categories, some of them larger."
+      },
+      {
+        "label": "Best for",
+        "value": "Families who want monorail or boat access to Magic Kingdom and a lot of dining on site, including a character buffet. Theme Park View rooms look toward the park. It is a Deluxe price at the high end of the scale, so it is not the pick if the nightly rate is the main concern."
+      },
+      {
+        "label": "Food",
+        "value": "This is one of the biggest dining resorts on property. 1900 Park Fare is the character buffet for breakfast and dinner. Grand Floridian Cafe, Cítricos, Narcoossee's and Victoria & Albert's are table service. Gasparilla Island Grill is the quick-service spot, and Enchanted Rose and Garden View Lounge are the lounges."
+      },
+      {
+        "label": "Pools",
+        "value": "The Beach Pool is the main pool, at 111,261 gallons, with a 181-foot slide, a waterfall, zero-depth entry and a splash area for little kids. The Courtyard Pool is a quieter, heated zero-entry pool behind the main building, with a whirlpool spa."
+      }
+    ],
+    "heads": "Renovations continue in select areas, including the porte cochere, through early 2027. Disney says guests may see or hear work during the day or need to take alternate paths.",
+    "photos": {
+      "hero": {
+        "src": "/images/resorts/grand-floridian/hero.webp",
+        "alt": "The wooden boat dock at dusk, with the waterfront restaurant on the left and a guest building at Disney's Grand Floridian Resort & Spa ahead."
+      },
+      "room": {
+        "src": "/images/resorts/grand-floridian/room.webp",
+        "alt": "A standard guest room at Disney's Grand Floridian Resort & Spa, with two queen beds and a balcony looking out toward the lagoon."
+      },
+      "pool": {
+        "src": "/images/resorts/grand-floridian/pool.webp",
+        "alt": "The Beach Pool at Disney's Grand Floridian Resort & Spa, with its rock waterfall, zero-depth entry, and the pool bar beyond the water."
+      },
+      "roomBalcony": {
+        "src": "/images/resorts/grand-floridian/room-balcony.webp",
+        "alt": "Another angle of a standard guest room at Disney's Grand Floridian Resort & Spa, with two queen beds and balcony doors open toward the lagoon."
+      },
+      "poolFountains": {
+        "src": "/images/resorts/grand-floridian/pool-fountains.webp",
+        "alt": "The Beach Pool at Disney's Grand Floridian Resort & Spa, looking back at the guest buildings, with fountain jets and empty lounge chairs."
+      },
+      "monorail": {
+        "src": "/images/resorts/grand-floridian/monorail.webp",
+        "alt": "A monorail crossing the beam over the water near Disney's Grand Floridian Resort & Spa, under a pink early-morning sky."
+      },
+      "exterior": {
+        "src": "/images/resorts/grand-floridian/exterior.webp",
+        "alt": "The main building at Disney's Grand Floridian Resort & Spa, seen from the sand and boat dock on a clear afternoon."
+      },
+      "sunset": {
+        "src": "/images/resorts/grand-floridian/sunset.webp",
+        "alt": "Sunset over the marina at Disney's Grand Floridian Resort & Spa, with the main building reflected in the lagoon and the monorail beam at right."
+      },
+      "view": {
+        "src": "/images/resorts/grand-floridian/view.webp",
+        "alt": "Sunrise over the Seven Seas Lagoon from the Grand Floridian shoreline, looking toward the Contemporary, with a porch at right."
+      }
     }
   },
   {
@@ -214,7 +704,51 @@
       "Buses to Hollywood Studios, Animal Kingdom, and Disney Springs"
     ],
     "dvc": false,
-    "host": null
+    "host": null,
+    "fullGuide": "/resorts/polynesian-village-resort/",
+    "author": "Ryan",
+    "lastVerified": "Nov 2026",
+    "quickFacts": [
+      {
+        "label": "Category and price",
+        "value": "Deluxe resort in the Magic Kingdom area, on the Seven Seas Lagoon. In 2026 a Resort View room ran about $771 to $1,371 a night at full price, tax included. Water View rooms ran about $876 to $1,446, depending on the dates."
+      },
+      {
+        "label": "Getting to the parks",
+        "value": "Resort monorail to Magic Kingdom, and to EPCOT with a change at the Transportation and Ticket Center. A walking path also leads to the TTC. A boat (the Gold Launch) runs to Magic Kingdom and also serves the Grand Floridian. Buses go to Hollywood Studios, Animal Kingdom and Disney Springs."
+      },
+      {
+        "label": "Room size",
+        "value": "Standard hotel rooms are about 415 sq ft and sleep up to 5 adults. Most are set up with 2 queen beds and a day bed. Some Resort View rooms have 1 king bed and a day bed, or 2 queen beds. Honeymoon Club Level rooms sleep 2, with 1 king bed."
+      },
+      {
+        "label": "Best for",
+        "value": "Families who want monorail or boat access to Magic Kingdom, and anyone who cares about on-site dining. Theme Park View rooms look across the lagoon toward the park. It is a Deluxe price, so it is not the pick if you are mainly watching the nightly rate."
+      },
+      {
+        "label": "Food",
+        "value": "This is a dining resort. 'Ohana serves a character breakfast with Lilo and Stitch, plus a family-style dinner without characters. Kona Cafe is table service for breakfast, lunch and dinner. Capt. Cook's and Chip 'n' Dale's Deli are the quick-service spots, and Pineapple Lanai is the walk-up window for pineapple soft-serve. Trader Sam's Grog Grotto is the themed bar."
+      },
+      {
+        "label": "Pools",
+        "value": "The Lava Pool is the main pool, with a volcano, a waterfall, a 142-foot slide and zero-depth entry. The Oasis Pool is a quieter garden pool. Guests can also use the Cove Pool and Moana's Voyage splash area at Island Tower."
+      }
+    ],
+    "heads": "Disney has listed construction on the front drive and bus area from May 2025 through 2026, and exterior maintenance starting Jan 15, 2026, that may block lagoon views from 'Ohana. Restaurants, pools and amenities were planned to stay open.",
+    "photos": {
+      "hero": {
+        "src": "/images/resorts/polynesian-village/hero.webp",
+        "alt": "A garden path and lit tiki torch lead toward the longhouses at Disney's Polynesian Village Resort."
+      },
+      "room": {
+        "src": "/images/resorts/polynesian-village/room.webp",
+        "alt": "A standard guest room at Disney's Polynesian Village Resort, with two queen beds, a floral wall mural, and a lanai looking out to palms."
+      },
+      "pool": {
+        "src": "/images/resorts/polynesian-village/pool.webp",
+        "alt": "The Lava Pool at Disney's Polynesian Village Resort, with its rock volcano, waterfall, and umbrellas along the deck."
+      }
+    }
   },
   {
     "slug": "wilderness-lodge",
@@ -228,7 +762,43 @@
       "Buses to Epcot, Hollywood Studios, Animal Kingdom, and Disney Springs"
     ],
     "dvc": false,
-    "host": null
+    "host": null,
+    "fullGuide": "/resorts/wilderness-lodge-resort/",
+    "author": "Ryan",
+    "lastVerified": "Nov 2026",
+    "quickFacts": [
+      {
+        "label": "Category and price",
+        "value": "Deluxe resort in the Magic Kingdom area, on Bay Lake. This guide covers the hotel rooms at the lodge. In 2026 a Resort View room ran about $573 to $1,052 a night at full price, tax included. Water View rooms ran about $641 to $1,073, depending on the dates."
+      },
+      {
+        "label": "Getting to the parks",
+        "value": "Boat to Magic Kingdom. Official water transportation listings also show boats that connect Wilderness Lodge with the Contemporary and Fort Wilderness. Buses go to EPCOT, Hollywood Studios, Animal Kingdom, Disney Springs and the water parks."
+      },
+      {
+        "label": "Room size",
+        "value": "Standard hotel rooms are about 340 sq ft and sleep up to 4 adults with 2 queen beds, or up to 2 adults with 1 king bed. Views are Resort (landscape, trees, rooftop or parking), Water (pool, waterfall, Bay Lake or Copper Creek) or Fireworks (a partial view of Magic Kingdom fireworks). Club Level includes lounge access, and Deluxe Club Level rooms are larger and sleep up to 6."
+      },
+      {
+        "label": "Best for",
+        "value": "Families who want a boat to Magic Kingdom and a quieter, wooded setting. Whispering Canyon Cafe and Story Book Dining at Artist Point with Snow White are on site. It is not the pick if you need a fifth bed in a standard room, or if a monorail from the hotel is the main reason you're booking a Magic Kingdom resort."
+      },
+      {
+        "label": "Food",
+        "value": "Whispering Canyon Cafe serves brunch and dinner. Story Book Dining at Artist Point is the character dinner with Snow White. Roaring Fork is the quick-service restaurant, and Geyser Point Bar & Grill sits by the main pool, looking toward Bay Lake."
+      },
+      {
+        "label": "Pools",
+        "value": "Copper Creek Springs Pool is the main pool, with a 67-foot slide built into the rocks, hot and cold whirlpool spas, and a children's play area. Guests can also use Boulder Ridge Cove Pool at the Boulder Ridge Villas, a quieter zero-entry pool with a whirlpool spa."
+      }
+    ],
+    "heads": "Disney has listed exterior renovation work at Wilderness Lodge and Copper Creek Villas & Cabins through late 2026. Views may be affected, most amenities were planned to stay available, and you may see or hear work during the day.",
+    "photos": {
+      "hero": {
+        "src": "/images/resorts/wilderness-lodge/hero.webp",
+        "alt": "The waterfall and rockwork in front of Disney's Wilderness Lodge, with guest-room balconies rising above the pines."
+      }
+    }
   },
   {
     "slug": "yacht-club",
@@ -249,7 +819,37 @@
       "width": 1600,
       "height": 1067,
       "alt": "Disney's Yacht Club Resort and its lighthouse glowing across Crescent Lake at sunset, framed by a live oak draped in Spanish moss"
-    }
+    },
+    "fullGuide": "/resorts/yacht-club-resort/",
+    "author": "Ryan",
+    "lastVerified": "Nov 2026",
+    "quickFacts": [
+      {
+        "label": "Category and price",
+        "value": "Deluxe resort in the EPCOT area, sharing grounds and Stormalong Bay with Beach Club. In 2026 a Resort View room ran about $648 to $1,138 a night at full price, tax included. Water View rooms ran about $760 to $1,236, depending on the dates."
+      },
+      {
+        "label": "Getting to the parks",
+        "value": "Walking path and Friendship boats to EPCOT and Hollywood Studios. The EPCOT Skyliner station is a walk through the International Gateway. Buses to Magic Kingdom, Animal Kingdom, the water parks and Disney Springs."
+      },
+      {
+        "label": "Room size",
+        "value": "Resort View and Water View rooms sleep up to 5, about 400 sq ft. Club Level rooms include lounge access. Confirm the bed setup if you need a day bed. Suites, including turret rooms, are also offered."
+      },
+      {
+        "label": "Best for",
+        "value": "Anyone who wants to walk or boat to EPCOT or Hollywood Studios, with Yachtsman Steakhouse and Ale & Compass in the hotel. A weaker pick if Magic Kingdom is your main park, or if you want Beach Club's Deluxe Room that sleeps six."
+      },
+      {
+        "label": "Food",
+        "value": "Ale & Compass Restaurant, Yachtsman Steakhouse and The Market at Ale & Compass, plus Cape May Cafe and Beaches & Cream at Beach Club next door."
+      },
+      {
+        "label": "Pools",
+        "value": "Stormalong Bay is the shared main pool. There are also 3 leisure pools, including one at Beach Club Villas that official pages say Yacht Club guests may use."
+      }
+    ],
+    "heads": "Official pages say the Skyliner will be closed for routine refurbishment January 24 through 30, 2027, and January 24 through February 2, 2028. Complimentary bus service will be available. Beach Club next door has visible exterior maintenance through late 2027."
   },
   {
     "slug": "bay-lake-tower",
@@ -264,7 +864,37 @@
       "Buses to Hollywood Studios, Animal Kingdom, and Disney Springs"
     ],
     "dvc": true,
-    "host": "contemporary"
+    "host": "contemporary",
+    "fullGuide": "/resorts/bay-lake-tower-resort/",
+    "author": "Ryan",
+    "lastVerified": "Nov 2026",
+    "quickFacts": [
+      {
+        "label": "Category and price",
+        "value": "Deluxe Villa tower next to the Contemporary, linked by a skybridge. In 2026 a Deluxe Studio ran about $719 to $1,524 a night at full price, tax included, depending on the view. One-bedroom villas ran about $1,068 to $2,080, two-bedroom villas about $1,392 to $3,548, and Grand Villas about $3,170 to $6,084."
+      },
+      {
+        "label": "Getting to the parks",
+        "value": "Walking path or monorail to Magic Kingdom, via the Contemporary. Monorail to EPCOT with a transfer at the Transportation and Ticket Center. Buses to Hollywood Studios, Animal Kingdom, the water parks and Disney Springs. Boats also connect the Contemporary with Wilderness Lodge and Fort Wilderness."
+      },
+      {
+        "label": "Room size",
+        "value": "Deluxe Studios sleep 4 (a queen and a double-size pull-down). One-bedroom villas sleep 5. Two-bedroom villas sleep 9. Grand Villas sleep 12. Resort View can mean parking or an obstructed view; Preferred is Bay Lake; Theme Park is Magic Kingdom. Room sizes were not confirmed on a current official page we opened."
+      },
+      {
+        "label": "Best for",
+        "value": "Families who want a walk or monorail to Magic Kingdom plus a kitchen, especially if a Theme Park View matters. A weaker pick if you need a fifth bed in a studio — Contemporary hotel rooms often sleep five, and these studios do not."
+      },
+      {
+        "label": "Food",
+        "value": "Shared with the Contemporary: Chef Mickey's, California Grill, Steakhouse 71 and Contempo Cafe. Disney's official site did not have a separate Bay Lake Tower dining page when we checked."
+      },
+      {
+        "label": "Pools",
+        "value": "Tower guests use the Contemporary Feature Pool, with a 17-foot slide, and the quieter Bay Lake Pool. Whether the tower has a separate pool of its own is still unverified."
+      }
+    ],
+    "heads": "A May 2026 planDisney answer described refurbishment work in the Contemporary atrium, on the Main Tower exterior and at Bay Lake Tower, expected to continue through late 2027. Views and some outdoor travel may be affected, and guests may see or hear work during the day."
   },
   {
     "slug": "boulder-ridge-villas",
@@ -278,7 +908,37 @@
       "Buses to Epcot, Hollywood Studios, Animal Kingdom, and Disney Springs"
     ],
     "dvc": true,
-    "host": "wilderness-lodge"
+    "host": "wilderness-lodge",
+    "fullGuide": "/resorts/boulder-ridge-villas-resort/",
+    "author": "Ryan",
+    "lastVerified": "Nov 2026",
+    "quickFacts": [
+      {
+        "label": "Category and price",
+        "value": "Deluxe Villa wing at Wilderness Lodge. In 2026 a Deluxe Studio ran about $573 to $1,052 a night at full price, tax included. One-bedroom villas ran about $862 to $1,518, and two-bedroom villas about $1,389 to $2,756. There is no Grand Villa in the 2026 cash-rate table we used."
+      },
+      {
+        "label": "Getting to the parks",
+        "value": "Boat to Magic Kingdom. Official water-transportation listings also show boats that connect Wilderness Lodge with the Contemporary and Fort Wilderness. Buses to EPCOT, Hollywood Studios, Animal Kingdom, the water parks and Disney Springs."
+      },
+      {
+        "label": "Room size",
+        "value": "Deluxe Studios sleep 5. One-bedroom villas sleep 4. Two-bedroom villas sleep 8. Some rooms are listed with a pull-down or a sleeper sofa. Room sizes were not confirmed on a current official page we opened."
+      },
+      {
+        "label": "Best for",
+        "value": "Families who need a fifth bed in a studio at Wilderness Lodge — Copper Creek studios are listed as sleeping four. A weaker pick if you need a Grand Villa, a cabin, or a fifth bed in a one-bedroom."
+      },
+      {
+        "label": "Food",
+        "value": "Shared with the lodge: Whispering Canyon Cafe, Story Book Dining at Artist Point, Roaring Fork and Geyser Point Bar & Grill."
+      },
+      {
+        "label": "Pools",
+        "value": "Boulder Ridge Cove Pool is the quieter zero-entry pool at this wing. Guests can also use Copper Creek Springs Pool, the main pool with a 67-foot slide."
+      }
+    ],
+    "heads": "Disney has listed exterior renovation work at Wilderness Lodge and Copper Creek Villas & Cabins through late 2026. Boulder Ridge sits on the same campus; views and paths may be affected, and you may see or hear work during the day."
   },
   {
     "slug": "copper-creek-villas",
@@ -292,7 +952,47 @@
       "Buses to Epcot, Hollywood Studios, Animal Kingdom, and Disney Springs"
     ],
     "dvc": true,
-    "host": "wilderness-lodge"
+    "host": "wilderness-lodge",
+    "fullGuide": "/resorts/copper-creek-villas-resort/",
+    "author": "Ryan",
+    "lastVerified": "Nov 2026",
+    "quickFacts": [
+      {
+        "label": "Category and price",
+        "value": "Deluxe Villa resort at Wilderness Lodge, on Bay Lake. Disney Vacation Club inventory is mixed with cash bookings. In 2026 a Deluxe Studio ran about $569 to $1,052 a night at full price, tax included. One-bedroom villas ran about $924 to $1,578, two-bedroom villas about $1,444 to $2,829, cabins about $2,823 to $5,440, and Grand Villas about $2,995 to $5,745."
+      },
+      {
+        "label": "Getting to the parks",
+        "value": "Boat to Magic Kingdom. Official water-transportation listings also show boats that connect Wilderness Lodge with the Contemporary and Fort Wilderness. Buses to EPCOT, Hollywood Studios, Animal Kingdom, the water parks and Disney Springs."
+      },
+      {
+        "label": "Room size",
+        "value": "Deluxe Studios and one-bedroom villas sleep 4. Two-bedroom villas and two-bedroom cabins sleep 8. Grand Villas sleep 12. There is no extra-adult charge up to those limits. Room sizes were not confirmed on a current official page we opened."
+      },
+      {
+        "label": "Best for",
+        "value": "Families who want a kitchen and the Wilderness Lodge boat to Magic Kingdom. Cabins sit on Bay Lake and cost much more than a two-bedroom villa at full price. Studios and one-bedrooms sleep four, not five."
+      },
+      {
+        "label": "Food",
+        "value": "Shared with the lodge: Whispering Canyon Cafe, Story Book Dining at Artist Point, Roaring Fork and Geyser Point Bar & Grill."
+      },
+      {
+        "label": "Pools",
+        "value": "Copper Creek Springs Pool is the main pool, with a 67-foot slide. Guests can also use Boulder Ridge Cove Pool, a quieter zero-entry pool."
+      }
+    ],
+    "heads": "Disney has listed exterior renovation work at Wilderness Lodge and Copper Creek Villas & Cabins through late 2026. Views may be affected, most amenities were planned to stay available, and you may see or hear work during the day.",
+    "photos": {
+      "hero": {
+        "src": "/images/resorts/copper-creek-villas/hero.webp",
+        "fallback": "/images/resorts/copper-creek-villas/hero.jpg",
+        "width": 1500,
+        "height": 1001,
+        "alt": "Great room of a Copper Creek two-bedroom cabin at night with a stone fireplace, stockings and a Christmas tree",
+        "caption": "Photo: Ryan Ranahan"
+      }
+    }
   },
   {
     "slug": "old-key-west",
@@ -306,7 +1006,37 @@
       "Boat to Disney Springs"
     ],
     "dvc": true,
-    "host": null
+    "host": null,
+    "fullGuide": "/resorts/old-key-west-resort/",
+    "author": "Ryan",
+    "lastVerified": "Nov 2026",
+    "quickFacts": [
+      {
+        "label": "Category and price",
+        "value": "Deluxe Villa resort in the Disney Springs area. In 2026 a Deluxe Studio ran about $500 to $845 a night at full price, tax included. One-bedroom villas ran about $682 to $1,202, two-bedroom villas about $992 to $1,906, and Grand Villas about $2,092 to $3,366."
+      },
+      {
+        "label": "Getting to the parks",
+        "value": "Sassagoula River Cruise boat to Disney Springs — not a Friendship boat to EPCOT or Hollywood Studios. Buses to all four parks, the water parks and Disney Springs."
+      },
+      {
+        "label": "Room size",
+        "value": "Deluxe Studios sleep 4, with two queen beds and no pull-down listed. One-bedroom villas sleep 5, two-bedroom villas sleep 9, and Grand Villas sleep 12. Room sizes were not confirmed on a current official page we opened."
+      },
+      {
+        "label": "Best for",
+        "value": "Families who want more space than a Moderate room, at a lower Deluxe Villa rack range than the monorail villas, and who will use the boat to Disney Springs. A weaker pick if you need a fifth bed in a studio, or a short walk to a theme park. The resort is spread out."
+      },
+      {
+        "label": "Food",
+        "value": "Olivia's Cafe, Good's Food To Go and Turtle Shack Poolside Snacks, all listed on Disney's official Old Key West dining page."
+      },
+      {
+        "label": "Pools",
+        "value": "Sandcastle Pool near Hospitality House, with a 125-foot slide and 149,600 gallons, plus three leisure pools at Old Turtle Pond, South Point and Miller's Road."
+      }
+    ],
+    "heads": "No unique official closure for Old Key West turned up when we checked in November 2026. Confirm current notices on Disney's official pages before you travel."
   },
   {
     "slug": "saratoga-springs",
@@ -320,7 +1050,37 @@
       "Boat and walking path to Disney Springs"
     ],
     "dvc": true,
-    "host": null
+    "host": null,
+    "fullGuide": "/resorts/saratoga-springs-resort/",
+    "author": "Ryan",
+    "lastVerified": "Nov 2026",
+    "quickFacts": [
+      {
+        "label": "Category and price",
+        "value": "Deluxe Villa resort in the Disney Springs area. In 2026 a Deluxe Studio ran about $494 to $963 a night at full price, tax included, depending on Preferred location. One-bedroom villas ran about $675 to $1,341, two-bedroom villas about $986 to $2,218, Treehouse Villas about $1,226 to $2,332, and Grand Villas about $2,080 to $3,800."
+      },
+      {
+        "label": "Getting to the parks",
+        "value": "Walking path and Sassagoula River Cruise boat to Disney Springs — not a Friendship boat to EPCOT or Hollywood Studios. Buses to all four parks, the water parks and Disney Springs."
+      },
+      {
+        "label": "Room size",
+        "value": "Deluxe Studios sleep 4. One-bedroom villas sleep 5. Two-bedroom villas and Treehouse Villas sleep 9. Grand Villas sleep 12. Preferred rooms are listed as closer to Disney Springs or to the Carriage House and dining. Room sizes were not confirmed on a current official page we opened."
+      },
+      {
+        "label": "Best for",
+        "value": "Families who want a Deluxe Villa near Disney Springs, and groups who specifically want a Treehouse Villa. A weaker pick if you need a fifth bed in a studio, or if a far building would make the walk to the Carriage House or to Springs a chore."
+      },
+      {
+        "label": "Food",
+        "value": "The Artist's Palette, The Paddock Grill, The Turf Club Bar and Grill, On the Rocks Pool Bar and Backstretch Pool Bar, all listed on Disney's official Saratoga Springs dining page."
+      },
+      {
+        "label": "Pools",
+        "value": "High Rock Spring Pool (128-foot slide) and the Paddock Pool (146-foot slide), plus three leisure pools at the Treehouse Villas, Congress Park and The Grandstand."
+      }
+    ],
+    "heads": "No unique official closure for Saratoga Springs turned up when we checked in November 2026. Confirm current notices on Disney's official pages before you travel."
   },
   {
     "slug": "riviera",
@@ -334,7 +1094,51 @@
       "Buses to Magic Kingdom, Animal Kingdom, and Disney Springs"
     ],
     "dvc": true,
-    "host": null
+    "host": null,
+    "fullGuide": "/resorts/riviera-resort/",
+    "author": "Ryan",
+    "lastVerified": "Nov 2026",
+    "quickFacts": [
+      {
+        "label": "Category and price",
+        "value": "Deluxe Villa resort in the EPCOT area, and a Disney Vacation Club resort. In 2026 a Tower Studio ran about $519 to $966 a night at full cash price, tax included. A Deluxe Studio with a Resort View ran about $742 to $1,290, depending on the dates."
+      },
+      {
+        "label": "Getting to the parks",
+        "value": "A Disney Skyliner station is at the resort. The line runs directly to EPCOT's International Gateway. Hollywood Studios takes a transfer at Caribbean Beach. Buses serve Magic Kingdom, Animal Kingdom, the water parks and Disney Springs."
+      },
+      {
+        "label": "Room size",
+        "value": "A Tower Studio is about 255 sq ft and sleeps 2, with a queen-size pull-down bed. A Deluxe Studio is often listed around 423 sq ft and sleeps 5, with a queen bed, a queen-size pull-down and a single pull-down. One-, two- and three-bedroom villas are also on the rate sheet."
+      },
+      {
+        "label": "Best for",
+        "value": "Anyone who wants a Skyliner ride to EPCOT or Hollywood Studios, and families who like having a character breakfast and a Signature dinner at Topolino's Terrace. A Tower Studio is a weaker pick if you need space for more than two people."
+      },
+      {
+        "label": "Food",
+        "value": "Topolino's Terrace is the rooftop restaurant, with a character breakfast and a Signature dinner. Primo Piatto is the quick-service spot. Le Petit Cafe is a lobby cafe. Bar Riva is the pool bar."
+      },
+      {
+        "label": "Pools",
+        "value": "The Riviera Pool is the family pool, with a slide that winds around a column tower and the S'il Vous Play water-play area. Beau Soleil Pool is the quieter pool. Towels are free at both."
+      }
+    ],
+    "heads": "Disney Skyliner is scheduled to close for refurbishment from January 24 through January 30, 2027. Disney says complimentary bus service will be available during that week.",
+    "photos": {
+      "hero": {
+        "src": "/images/resorts/riviera/hero.webp",
+        "alt": "The courtyard and main pool at Disney's Riviera Resort at night, with guest-room balconies lit around the water."
+      },
+      "room": {
+        "src": "/images/resorts/riviera/room.webp",
+        "alt": "A Deluxe Studio at Disney's Riviera Resort, with a queen bed, a sitting area and a balcony beyond the curtains."
+      },
+      "pool": {
+        "src": "/images/resorts/riviera/pool.webp",
+        "alt": "The quieter Beau Soleil Pool at Disney's Riviera Resort at night, with fountain jets in the water and no guests on the deck."
+      }
+    }
   },
   {
     "slug": "polynesian-villas",
@@ -349,7 +1153,37 @@
       "Buses to Hollywood Studios, Animal Kingdom, and Disney Springs"
     ],
     "dvc": true,
-    "host": "polynesian-village"
+    "host": "polynesian-village",
+    "fullGuide": "/resorts/polynesian-villas-resort/",
+    "author": "Ryan",
+    "lastVerified": "Nov 2026",
+    "quickFacts": [
+      {
+        "label": "Category and price",
+        "value": "Deluxe Villa studios in the Polynesian longhouses, plus bungalows over Seven Seas Lagoon. Island Tower has its own page. In 2026 a Deluxe Studio ran about $771 to $1,648 a night at full price, tax included. Bungalows ran about $3,662 to $7,045."
+      },
+      {
+        "label": "Getting to the parks",
+        "value": "Monorail to Magic Kingdom, and to EPCOT via a transfer at the Transportation and Ticket Center. Boat to Magic Kingdom. Buses to Hollywood Studios, Animal Kingdom, the water parks and Disney Springs."
+      },
+      {
+        "label": "Room size",
+        "value": "Longhouse Deluxe Studios sleep 5 (a queen, a queen-size pull-down and a single pull-down). Bungalows sleep 8 and have a lake view. Room sizes were not confirmed on a current official page we opened."
+      },
+      {
+        "label": "Best for",
+        "value": "Families who want a monorail to Magic Kingdom and a fifth bed in a studio, or groups who specifically want a bungalow on the lagoon. A weaker pick if you meant to book Island Tower — Tower Deluxe Studios sleep four, not five."
+      },
+      {
+        "label": "Food",
+        "value": "Shared with Polynesian Village, including 'Ohana, Kona Cafe and Capt. Cook's. Wailulu Bar & Grill is in the Island Tower lobby on the same campus, with an official quick-service breakfast from 7:00 a.m. to 11:00 a.m. and table-service lunch and dinner."
+      },
+      {
+        "label": "Pools",
+        "value": "Shared with the Polynesian, including the Lava Pool. We did not get a clean official villas pool page when we checked."
+      }
+    ],
+    "heads": "Island Tower is the newer building on this campus (opened 2024) and is covered on its own page, so longhouse studios and bungalows are not mixed in with Duo Studios and tower villas."
   },
   {
     "slug": "island-tower",
@@ -364,7 +1198,37 @@
       "Buses to Hollywood Studios, Animal Kingdom, and Disney Springs"
     ],
     "dvc": true,
-    "host": "polynesian-village"
+    "host": "polynesian-village",
+    "fullGuide": "/resorts/island-tower-resort/",
+    "author": "Ryan",
+    "lastVerified": "Nov 2026",
+    "quickFacts": [
+      {
+        "label": "Category and price",
+        "value": "The newer Deluxe Villa tower at the Polynesian, opened in 2024. In 2026 a Duo Studio ran about $575 to $1,276 a night at full price, tax included. Tower Deluxe Studios ran about $771 to $1,855, one-bedroom villas about $1,110 to $2,465, the listed two-bedroom Theme Park View villa about $1,904 to $3,386, and penthouses about $2,861 to $6,182."
+      },
+      {
+        "label": "Getting to the parks",
+        "value": "Monorail to Magic Kingdom, and to EPCOT via a transfer at the Transportation and Ticket Center, via the Polynesian. Boat to Magic Kingdom. Buses to Hollywood Studios, Animal Kingdom, the water parks and Disney Springs."
+      },
+      {
+        "label": "Room size",
+        "value": "Duo Studios sleep 2 (one queen-size pull-down). Tower Deluxe Studios sleep 4. One-bedroom villas sleep 5. Two-bedroom villas sleep 9. Penthouses sleep 8. Room sizes were not confirmed on a current official page we opened."
+      },
+      {
+        "label": "Best for",
+        "value": "Two adults who want a newer monorail-area room, or families who want a Theme Park View from the tower and will use Wailulu in the lobby. A weaker pick if you need a fifth bed in a studio — that is a longhouse Deluxe Studio, not a Tower Deluxe Studio."
+      },
+      {
+        "label": "Food",
+        "value": "Wailulu Bar & Grill in the Island Tower lobby: official quick-service breakfast 7:00 a.m. to 11:00 a.m., and table-service lunch and dinner from an all-day menu. Official text says parking for reservations is at the Polynesian Village hotel, not at the tower, and fireworks viewing is not guaranteed. Polynesian Village restaurants are also on the same campus."
+      },
+      {
+        "label": "Pools",
+        "value": "Guests can use the Polynesian pools, including the Lava Pool. Whether the tower has its own pool is still unverified."
+      }
+    ],
+    "heads": "Official dining text says parking for Wailulu reservations is at Disney's Polynesian Village Resort, not at Island Tower, and that Magic Kingdom nighttime entertainment is not guaranteed with a Wailulu reservation."
   },
   {
     "slug": "grand-floridian-villas",
@@ -380,7 +1244,43 @@
       "Buses to Hollywood Studios, Animal Kingdom, and Disney Springs"
     ],
     "dvc": true,
-    "host": "grand-floridian"
+    "host": "grand-floridian",
+    "fullGuide": "/resorts/grand-floridian-villas-resort/",
+    "author": "Ryan",
+    "lastVerified": "Nov 2026",
+    "quickFacts": [
+      {
+        "label": "Category and price",
+        "value": "Deluxe Villa resort at the Grand Floridian, in the Magic Kingdom area. In 2026 a Deluxe or Resort Studio ran about $832 to $1,793 a night at full price, tax included, depending on the view. One-bedroom villas ran about $1,182 to $2,257, two-bedroom villas about $1,882 to $3,599, and Grand Villas about $3,664 to $6,518."
+      },
+      {
+        "label": "Getting to the parks",
+        "value": "Monorail to Magic Kingdom, and to EPCOT via a transfer at the Transportation and Ticket Center. Boat to Magic Kingdom, plus a walking path. Buses to Hollywood Studios, Animal Kingdom, the water parks and Disney Springs."
+      },
+      {
+        "label": "Room size",
+        "value": "Deluxe Studios, Resort Studios and one-bedroom villas sleep 5. Two-bedroom villas sleep 9. Grand Villas sleep 12. A Resort Studio has two queens and a day bed; a Deluxe Studio has pull-down beds. Room sizes were not confirmed on a current official page we opened."
+      },
+      {
+        "label": "Best for",
+        "value": "Families who want a monorail to Magic Kingdom and a kitchen, including a fifth bed in a studio. A weaker pick if the nightly rate is the deciding factor, or if you wanted a standalone villa resort with its own restaurant."
+      },
+      {
+        "label": "Food",
+        "value": "Shared with the Grand Floridian, including Citricos, Narcoossee's, Grand Floridian Cafe and Gasparilla Island Grill. There is no separate villas restaurant."
+      },
+      {
+        "label": "Pools",
+        "value": "Beach Pool, 111,261 gallons, with a 181-foot slide and zero-depth entry, overlooking Seven Seas Lagoon. Courtyard Pool is the quieter leisure pool behind the main building."
+      }
+    ],
+    "heads": "No official closure unique to the villas turned up when we checked in November 2026. Confirm any hotel-wide work on Disney's official pages before you travel.",
+    "photos": {
+      "hero": {
+        "src": "/images/resorts/grand-floridian-villas/hero.webp",
+        "alt": "The living room of a Grand Floridian villa, with a sofa and armchair around a coffee table, and the kitchen visible through an opening at the back."
+      }
+    }
   },
   {
     "slug": "kidani-village",
@@ -393,7 +1293,37 @@
       "Buses to all four parks and Disney Springs"
     ],
     "dvc": true,
-    "host": "animal-kingdom-lodge"
+    "host": "animal-kingdom-lodge",
+    "fullGuide": "/resorts/kidani-village-resort/",
+    "author": "Ryan",
+    "lastVerified": "Nov 2026",
+    "quickFacts": [
+      {
+        "label": "Category and price",
+        "value": "Deluxe Villa village next to Animal Kingdom Lodge. In 2026 a Deluxe Studio ran about $516 to $1,227 a night at full price, tax included, depending on the view. One-bedroom villas ran about $853 to $1,783, two-bedroom villas about $1,284 to $3,121, and Grand Villas about $2,751 to $4,989."
+      },
+      {
+        "label": "Getting to the parks",
+        "value": "Buses to all four parks, the water parks and Disney Springs. There is no monorail, boat or Skyliner from this resort."
+      },
+      {
+        "label": "Room size",
+        "value": "Deluxe Studios sleep 4. One-bedroom villas sleep 5. Two-bedroom villas sleep 9. Grand Villas sleep 12. Savanna View looks at one of the animal savannas; Resort View can mean the pool or parking. Room sizes were not confirmed on a current official page we opened."
+      },
+      {
+        "label": "Best for",
+        "value": "Families who want a savanna view and a kitchen, and who will use Sanaa and Samawati Springs Pool. A weaker pick if you need a fifth bed in a studio, or a short ride to Magic Kingdom or EPCOT."
+      },
+      {
+        "label": "Food",
+        "value": "Sanaa, in Kidani Village, with a quick-service breakfast and table-service lunch and dinner. Guests typically can also use the restaurants at Jambo House."
+      },
+      {
+        "label": "Pools",
+        "value": "Samawati Springs Pool at Kidani, with a 128-foot slide, zero-depth entry and the Uwanja Camp water playground. Official pages also describe Uzima Springs Pool at Jambo House."
+      }
+    ],
+    "heads": "No unique official closure for Kidani Village turned up when we checked in November 2026. Confirm current notices on Disney's official pages before you travel."
   },
   {
     "slug": "beach-club-villas",
@@ -407,7 +1337,37 @@
       "Buses to Magic Kingdom, Animal Kingdom, and Disney Springs"
     ],
     "dvc": true,
-    "host": "beach-club"
+    "host": "beach-club",
+    "fullGuide": "/resorts/beach-club-villas-resort/",
+    "author": "Ryan",
+    "lastVerified": "Nov 2026",
+    "quickFacts": [
+      {
+        "label": "Category and price",
+        "value": "Deluxe Villa rooms attached to Beach Club. In 2026 a Deluxe Studio ran about $650 to $1,162 a night at full price, tax included. One-bedroom villas ran about $918 to $1,555, and two-bedroom villas about $1,376 to $2,670. There is no Grand Villa in the 2026 cash-rate table we used."
+      },
+      {
+        "label": "Getting to the parks",
+        "value": "Walking paths and Friendship boats to EPCOT and Hollywood Studios. The EPCOT Skyliner station is a walk through the International Gateway. Buses to Magic Kingdom, Animal Kingdom, the water parks and Disney Springs."
+      },
+      {
+        "label": "Room size",
+        "value": "Deluxe Studios sleep 5. One-bedroom villas sleep 4. Two-bedroom villas sleep 8. Room sizes were not confirmed on a current official page we opened."
+      },
+      {
+        "label": "Best for",
+        "value": "Families who want a kitchen and a fifth bed in a studio, within a short walk or boat of EPCOT and Hollywood Studios, and who will use Stormalong Bay. A weaker pick if you need a fifth bed in a one-bedroom, or if Magic Kingdom is your main park."
+      },
+      {
+        "label": "Food",
+        "value": "Shared with Beach Club and Yacht Club, including Cape May Cafe and Beaches & Cream Soda Shop."
+      },
+      {
+        "label": "Pools",
+        "value": "Stormalong Bay, plus leisure pools that include one at Beach Club Villas. Official Beach Club pages list three leisure pools in all."
+      }
+    ],
+    "heads": "Official pages say Beach Club will have visible exterior maintenance through late 2027, which may impact some views and, at times, require alternate paths during daytime hours. The Skyliner is also closed January 24–30, 2027, and January 24–February 2, 2028, with buses filling in."
   },
   {
     "slug": "boardwalk-villas",
@@ -421,7 +1381,37 @@
       "Buses to Magic Kingdom, Animal Kingdom, and Disney Springs"
     ],
     "dvc": true,
-    "host": "boardwalk-inn"
+    "host": "boardwalk-inn",
+    "fullGuide": "/resorts/boardwalk-villas-resort/",
+    "author": "Ryan",
+    "lastVerified": "Nov 2026",
+    "quickFacts": [
+      {
+        "label": "Category and price",
+        "value": "Deluxe Villa rooms in the BoardWalk complex. In 2026 a Deluxe Studio ran about $686 to $1,287 a night at full price, tax included, depending on the view. One-bedroom villas ran about $900 to $1,568, and Grand Villas about $3,016 to $5,383. Disney's 2026 vacation-points chart also lists two-bedroom villas that sleep nine; the cash-rate table we used did not list a two-bedroom cash category."
+      },
+      {
+        "label": "Getting to the parks",
+        "value": "Walking paths and Friendship boats to EPCOT and Hollywood Studios. Buses to Magic Kingdom, Animal Kingdom, the water parks and Disney Springs."
+      },
+      {
+        "label": "Room size",
+        "value": "Deluxe Studios sleep 5. One-bedroom villas sleep 4. Two-bedroom villas sleep 9 (listed on Disney's 2026 vacation-points chart). Grand Villas sleep 12. Room sizes were not confirmed on a current official page we opened."
+      },
+      {
+        "label": "Best for",
+        "value": "Families who want a kitchenette and a fifth bed in a studio on the BoardWalk, or groups who need a two-bedroom villa or a Grand Villa. A weaker pick if you need a fifth bed in a one-bedroom, or if you are staying mid-January through April 2027 and were counting on Luna Park Pool."
+      },
+      {
+        "label": "Food",
+        "value": "Shared with BoardWalk Inn and the promenade restaurants. Leaping Horse Libations is scheduled to close with Luna Park Pool from January 11 through April 2027."
+      },
+      {
+        "label": "Pools",
+        "value": "Luna Park Pool, with a 200-foot slide, plus two leisure pools. Official pages say Luna Park, the Crazy Play Area and Leaping Horse Libations close January 11 through April 2027; the Villas Pool and the Inn Pool are planned to stay open."
+      }
+    ],
+    "heads": "Official pages say the Luna Park Pool, the Luna Park Crazy Play Area and Leaping Horse Libations will close January 11, 2027, through April 2027 for routine maintenance. The Inn Pool and the Villas Pool are planned to stay open, and guests may see or hear work during the day."
   },
   {
     "slug": "cabins-at-fort-wilderness",
@@ -436,7 +1426,37 @@
       "Buses to Epcot, Hollywood Studios, Animal Kingdom, and Disney Springs"
     ],
     "dvc": true,
-    "host": null
+    "host": null,
+    "fullGuide": "/resorts/cabins-at-fort-wilderness-resort/",
+    "author": "Ryan",
+    "lastVerified": "Nov 2026",
+    "quickFacts": [
+      {
+        "label": "Category and price",
+        "value": "Deluxe Villa cabins at Fort Wilderness, not campsites and not the old Moderate cabin product. In 2026 a 1 Bedroom Cabin ran about $526 to $1,041 a night at full price, tax included."
+      },
+      {
+        "label": "Getting to the parks",
+        "value": "Internal bus around the resort, then a boat to Magic Kingdom. Official water-transportation listings also show boats that connect Fort Wilderness with the Contemporary and Wilderness Lodge. Buses to EPCOT, Hollywood Studios, Animal Kingdom, the water parks and Disney Springs, usually after an internal bus."
+      },
+      {
+        "label": "Room size",
+        "value": "One category: a 1 Bedroom Cabin that sleeps 6, with 1 queen, 1 queen-size pull-down and 1 bunk bed. There is no extra-adult charge up to that limit. Cabin size was not confirmed on a current official page we opened."
+      },
+      {
+        "label": "Best for",
+        "value": "Families of six who want a kitchen and a cabin in the woods, with a boat to Magic Kingdom. A weaker pick if you want to walk out to a monorail, or if a bunk bed does not work for your group."
+      },
+      {
+        "label": "Food",
+        "value": "Trail's End Restaurant, listed on Disney's official page with hours of 7:30 a.m. to 9:45 p.m. when we checked, and Meadow Snack Bar, an official quick-service kiosk. Confirm any other campground food stands before you go."
+      },
+      {
+        "label": "Pools",
+        "value": "Cabin guests use the Fort Wilderness pools, including the Meadow Swimmin' Pool area. Official pool pages we tried did not load a full description."
+      }
+    ],
+    "heads": "These cabins are the current Disney Vacation Club cabin product at Fort Wilderness. Official pool details after work at the Meadow earlier in 2026 were not on a page we could fully load."
   },
   {
     "slug": "fort-wilderness",
@@ -451,6 +1471,36 @@
       "Buses to Epcot, Hollywood Studios, Animal Kingdom, and Disney Springs"
     ],
     "dvc": false,
-    "host": null
+    "host": null,
+    "fullGuide": "/resorts/fort-wilderness-resort/",
+    "author": "Ryan",
+    "lastVerified": "Nov 2026",
+    "quickFacts": [
+      {
+        "label": "Category and price",
+        "value": "Campground on Bay Lake, not a hotel. In 2026 a tent or pop-up site ran about $82 to $222 a night at full price, tax included. Full Hook-Up ran about $125 to $271, Preferred about $138 to $297, Premium about $148 to $313, and Premium Meadow about $156 to $348."
+      },
+      {
+        "label": "Getting to the parks",
+        "value": "Internal bus around the resort, then a boat to Magic Kingdom. Official water-transportation listings also show boats that connect Fort Wilderness with the Contemporary and Wilderness Lodge. Buses to EPCOT, Hollywood Studios, Animal Kingdom, the water parks and Disney Springs, usually after an internal bus."
+      },
+      {
+        "label": "Room size",
+        "value": "Campsites, not hotel rooms. Every 2026 category is listed as sleeping up to 8 adults, with no extra-adult charge up to that limit. Pad sizes range from 10 by 25 feet on tent or pop-up sites to 18 by 60 feet on Premium and Premium Meadow sites. Preferred sites are listed as closer to the marina."
+      },
+      {
+        "label": "Best for",
+        "value": "People who already camp or travel with an RV and want official Disney resort transportation, including a boat to Magic Kingdom. A weaker pick if you want a hotel room — look at the cabins page instead — or if you dislike internal buses."
+      },
+      {
+        "label": "Food",
+        "value": "Trail's End Restaurant, listed on Disney's official page with hours of 7:30 a.m. to 9:45 p.m. when we checked, and Meadow Snack Bar, an official quick-service kiosk. Confirm any other campground food stands before you go."
+      },
+      {
+        "label": "Pools",
+        "value": "The Meadow Swimmin' Pool area is the main pool complex. Official pool pages we tried did not load a full description."
+      }
+    ],
+    "heads": "Recent reports described work at the Meadow Swimmin' Pool earlier in 2026. Official pool pages we tried did not load a full current description."
   }
 ]

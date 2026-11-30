@@ -25,6 +25,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("metaDescription", metaDescription);
   eleventyConfig.addFilter("jsonLd", jsonLd);
   eleventyConfig.addFilter("plainText", plainText);
+  eleventyConfig.addFilter("resortUrl", (slug) => `/resorts/${slug}/`);
   eleventyConfig.addFilter("isoDate", (d) => new Date(d).toISOString().slice(0, 10));
 
   return {

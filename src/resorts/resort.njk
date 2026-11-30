@@ -37,6 +37,12 @@ eleventyComputed:
     </div>
     {% endif %}
 
+{% if resort.fullGuide %}
+    <div class="callout callout-soft">
+      <strong>There's a fuller guide to this resort.</strong>
+      <p>The first-person write-up, with room, dining and stay notes, is in the <a href="{{ resort.fullGuide }}">full {{ resort.short }} guide</a>.</p>
+    </div>
+{% endif %}
 {% include "guide-body.njk" %}
 {% include "quick-answers.njk" %}
   </article>

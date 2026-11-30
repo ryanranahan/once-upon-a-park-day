@@ -35,11 +35,20 @@ description: Guides to every on-site hotel at Walt Disney World, Disneyland Reso
     <p class="tier-blurb">{{ t.blurb }}</p>
     <div class="grid-3">
       {% for r in resorts | byTier(t.name) %}
+      {% if r.fullGuide %}
+      <div class="card resort-card has-guide" data-area="{{ r.area }}">
+        <span class="eyebrow">{{ r.area }}</span>
+        <strong><a href="{{ r.fullGuide }}">{{ r.short }}</a></strong>
+        <small>{{ r.theme }}</small>
+        <span class="resort-links"><a href="{{ r.fullGuide }}">Read the full guide</a><a href="/resorts/{{ r.slug }}/">First-timer's guide</a></span>
+      </div>
+      {% else %}
       <a class="card resort-card" href="/resorts/{{ r.slug }}/" data-area="{{ r.area }}">
         <span class="eyebrow">{{ r.area }}</span>
         <strong>{{ r.short }}</strong>
         <small>{{ r.theme }}</small>
       </a>
+      {% endif %}
       {% endfor %}
     </div>
   </section>

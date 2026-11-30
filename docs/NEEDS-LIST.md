@@ -1,5 +1,3 @@
-# Needs list
-
 ## Blog photos
 
 Work for these slots started on the `blog-photos` branch and continued on `digest-posts-nov23` (which already contains the blog-photos work plus the Nov 23 digest posts). Do not merge to `main` until Ryan approves. Disney Parks Blog and Disney News Room photos were not used; their terms do not allow a third-party travel blog to republish them (see the report for this job).
@@ -45,3 +43,7 @@ Work for these slots started on the `blog-photos` branch and continued on `diges
 - `disneyland/` top-level (500 files, March 2021) was fully listed. Skipped as unusable under the photo rules: floral Mickey (`222A8858.jpg`, `222A9334.jpg`, `222A5408.JPG`); World of Disney sign as the subject (`222A8860.jpg`, `222A8862.jpg`, `222A8868.jpg`); Disney California Adventure entrance lettering as the subject (`222A8874.jpg`, `222A8875.jpg`); Disney Theater / Disney Junior marquee (`222A8890.jpg`); Pixar Pal-A-Round with the Mickey face as the subject (`222A8948.jpg`, `222A9025.jpg`, and the July twilight set `222A5487.JPG`, `222A5511.JPG`, `222A5519.JPG`); Sleeping Beauty Castle as the subject plus a crowded plaza (`222A5388.JPG`); and posed or identifiable guest faces as the subject (`222A8928.jpg`, `222A9286.jpg`, `222A5452.JPG`, `222A4555.JPG`, `222A4567.JPG`).
 - `disneyland/july_day_1` and `july_day_2` (July 2021) were listed and sampled by time-of-day and burst. Large stretches are indoor / dark-ride frames (ISO 2000–12800), ride queues with many faces (Avengers Campus), or portrait sessions. Strong unused keepers from the review, if a later page needs a clean Disneyland or California Adventure still: Luigi's Rollickin' Roadsters (`222A8902.jpg`), Cars Land rockwork (`222A8913.jpg`, `222A9204.jpg`), Pacific Wharf (`222A9011.jpg`), Hollywood Land architecture (`222A8895.jpg`), and Big Thunder Mountain (`222A5326.JPG`). A contact sheet of the best 18 is at `/workspace/disneyland-photos/contact-sheet.jpg`.
 - Downtown Disney fountain at night (`222A8870.jpg`) is attractive but still shows a readable World of Disney sign. Oswald's on Buena Vista Street (`222A8879.jpg`) has identifiable guests at the left edge. The Coco / marigold photo set (`222A8980.jpg`) is a nice interior but is not Christmas-holiday decor. Pixar Pier at twilight (`222A5492.JPG`) is beautiful but the Mickey-face wheel remains a strong part of the frame.
+
+## Resort full guides
+
+The `resort-guides` branch was merged to `main` on November 30, 2026. First-person full guides live at `/resorts/{slug}-resort/` (source: `src/resorts/guides/`). The first-timer pages at `/resorts/{slug}/` stay in place.

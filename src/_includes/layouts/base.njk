@@ -17,19 +17,23 @@
 {%- set canonical = site.url + page.url -%}
 {%- set guide = (resortGuides[resort.slug] if (resort and section == "resorts") else (resort.guide if resort else ship)) or {} -%}
 {%- set photoPrefix = "dl" if page.url.startsWith("/disneyland/") else ("uo" if page.url.startsWith("/universal-orlando/") else "wdw") -%}
-{%- set heroPhoto = (ship.photo or photos["ship/" + ship.slug]) if ship else ((resort.photo or photos[photoPrefix + "/" + resort.slug]) if resort else (photos[photo] if (photo and photo.length) else null)) -%}
-{%- set shareImage = ogImage or image or heroSrc or (heroPhoto.src if heroPhoto else site.ogImage) -%}
+{%- set ogResort = (resorts | findResort(resortSlug) if resortSlug else none) or resort or none -%}
+{%- set heroPhoto = (ship.photo or photos["ship/" + ship.slug]) if ship else ((ogResort.photo or photos[photoPrefix + "/" + ogResort.slug]) if ogResort else (photos[photo] if (photo and photo.length) else null)) -%}
+{%- set resortHero = ogResort.photos.hero if (ogResort and ogResort.photos and ogResort.photos.hero) else none -%}
+{%- set shareImage = ogImage or image or heroSrc or (resortHero.fallback if resortHero else none) or (resortHero.src if resortHero else none) or (heroPhoto.src if heroPhoto else site.ogImage) -%}
+{%- set shareImageAlt = (resortHero.alt if resortHero else (heroPhoto.alt if heroPhoto else none)) -%}
 <title>{{ metaTitle }}</title>
 <meta name="description" content="{{ metaDesc }}">
 {% if noindex %}<meta name="robots" content="noindex">
 {% else %}<link rel="canonical" href="{{ canonical }}">
 {% endif %}<meta property="og:site_name" content="{{ site.name }}">
-<meta property="og:type" content="{{ 'article' if (resort or ship or category or isArticle) else 'website' }}">
+<meta property="og:type" content="{{ 'article' if (resort or ship or category or isArticle or resortSlug) else 'website' }}">
 <meta property="og:title" content="{{ (title or site.name) | plainText }}">
 <meta property="og:description" content="{{ metaDesc }}">
 <meta property="og:url" content="{{ canonical }}">
 <meta property="og:image" content="{{ site.url }}{{ shareImage }}">
-<meta property="og:locale" content="en_US">
+{% if shareImageAlt %}<meta property="og:image:alt" content="{{ shareImageAlt }}">
+{% endif %}<meta property="og:locale" content="en_US">
 {% if "/blog/posts/" in page.inputPath %}<meta property="article:published_time" content="{{ page.date | isoDate }}">
 <meta property="article:author" content="{{ author or 'Ryan' }}">
 {% if category %}<meta property="article:section" content="{{ category }}">
