@@ -14,7 +14,15 @@
     </div>
     {% if resort.photos and resort.photos.hero %}
     <figure class="hero-photo-real">
+      {% if resort.photos.hero.fallback %}
+      <picture>
+        <source type="image/webp" srcset="{{ resort.photos.hero.src }}">
+        <img src="{{ resort.photos.hero.fallback }}" alt="{{ resort.photos.hero.alt }}" width="{{ resort.photos.hero.width or 1600 }}" height="{{ resort.photos.hero.height or 1067 }}">
+      </picture>
+      {% else %}
       <img src="{{ resort.photos.hero.src }}" alt="{{ resort.photos.hero.alt }}" width="800" height="533">
+      {% endif %}
+      {% if resort.photos.hero.caption %}<figcaption>{{ resort.photos.hero.caption }}</figcaption>{% endif %}
     </figure>
     {% else %}
     <div class="placeholder hero-photo"><em class="coming-soon">Coming soon</em><!-- [YOUR PHOTO OF {{ resort.short | upper }}] --></div>

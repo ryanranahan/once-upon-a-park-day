@@ -28,8 +28,11 @@ description: "The full guide to Copper Creek Villas & Cabins at Disney's Wildern
 <article class="guide-main">
 
   <figure class="guide-photo">
-    <img src="{{ resort.photos.hero.src }}" alt="{{ resort.photos.hero.alt }}" width="1600" height="1067">
-    <figcaption>The great room of a Copper Creek villa, with a stone fireplace, a timber ceiling and a dining table to the right. Photographed during the holidays.</figcaption>
+    <picture>
+      <source type="image/webp" srcset="{{ resort.photos.hero.src }}">
+      <img src="{{ resort.photos.hero.fallback }}" alt="{{ resort.photos.hero.alt }}" width="{{ resort.photos.hero.width }}" height="{{ resort.photos.hero.height }}">
+    </picture>
+    <figcaption>{{ resort.photos.hero.caption }}</figcaption>
   </figure>
 
   <section class="card glance" id="glance" aria-labelledby="glance-h">

@@ -972,7 +972,11 @@
     "photos": {
       "hero": {
         "src": "/images/resorts/copper-creek-villas/hero.webp",
-        "alt": "The great room of a Copper Creek villa, with a stone fireplace, a timber ceiling, a dining table and a Christmas tree by the windows."
+        "fallback": "/images/resorts/copper-creek-villas/hero.jpg",
+        "width": 1500,
+        "height": 1001,
+        "alt": "Great room of a Copper Creek two-bedroom cabin at night with a stone fireplace, stockings and a Christmas tree",
+        "caption": "Photo: Ryan Ranahan"
       }
     }
   },

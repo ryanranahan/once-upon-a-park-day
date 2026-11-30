@@ -17,6 +17,19 @@
 <link rel="canonical" href="{{ site.url }}{{ canonical or page.url }}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#16294F">
+<meta property="og:title" content="{% if title %}{{ title }} | Once Upon A Park Day{% else %}Once Upon A Park Day | First-timer guides to Disney resorts and cruises{% endif %}">
+<meta property="og:description" content="{{ description or 'Plain-English guides to Disney resort hotels, Disney Cruise Line, and trip planning for first-time visitors.' }}">
+<meta property="og:url" content="{{ site.url }}{{ canonical or page.url }}">
+<meta property="og:type" content="website">
+{% set ogResort = none %}
+{% if resortSlug %}{% set ogResort = resorts | findResort(resortSlug) %}{% endif %}
+{% if not ogResort and resort %}{% set ogResort = resort %}{% endif %}
+{% if ogResort and ogResort.photos and ogResort.photos.hero %}
+<meta property="og:image" content="{{ site.url }}{{ ogResort.photos.hero.fallback or ogResort.photos.hero.src }}">
+<meta property="og:image:alt" content="{{ ogResort.photos.hero.alt }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{{ site.url }}{{ ogResort.photos.hero.fallback or ogResort.photos.hero.src }}">
+{% endif %}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap">
