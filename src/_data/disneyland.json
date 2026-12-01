@@ -34,6 +34,13 @@
       "name": "Disney's Grand Californian Hotel & Spa",
       "short": "Grand Californian",
       "tier": "Hotel",
+      "photo": {
+        "src": "/images/resorts/grand-californian-1600.jpg",
+        "small": "/images/resorts/grand-californian-800.jpg",
+        "width": 1600,
+        "height": 1067,
+        "alt": "The Grand Californian's Craftsman-style wings around the Redwood Pool at dusk, with cabanas, lounge chairs and lanterns lit along the stone deck"
+      },
       "theme": "A California Craftsman lodge with redwood and Monterey pine details, right beside Disney California Adventure.",
       "transport": [
         "Its own hotel entrance into Disney California Adventure (an active hotel reservation is required)",

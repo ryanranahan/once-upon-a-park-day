@@ -441,23 +441,6 @@
     "place": "Disney's Fort Wilderness Resort & Campground",
     "page": "/resorts/fort-wilderness/"
   },
-  "dl/grand-californian": {
-    "src": "/images/commons/dl-grand-californian-1600.jpg",
-    "small": "/images/commons/dl-grand-californian-800.jpg",
-    "width": 1600,
-    "height": 1067,
-    "alt": "The Craftsman-style front entrance of Disney's Grand Californian Hotel at dusk",
-    "credit": {
-      "author": "Patrick Pelletier",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Grand_Californian_Hotel_Front_Entrance_2014.JPG",
-      "file": "File:Grand Californian Hotel Front Entrance 2014.JPG",
-      "changes": "cropped and resized"
-    },
-    "place": "Disney's Grand Californian Hotel & Spa",
-    "page": "/disneyland/hotels/grand-californian/"
-  },
   "uo/portofino-bay": {
     "src": "/images/commons/uo-portofino-bay-1600.jpg",
     "small": "/images/commons/uo-portofino-bay-800.jpg",
