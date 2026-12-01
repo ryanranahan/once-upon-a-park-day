@@ -14,7 +14,8 @@
       "changes": "cropped and resized"
     },
     "place": "Disney's Contemporary Resort",
-    "page": "/resorts/contemporary/"
+    "page": "/resorts/contemporary/",
+    "retired": "Replaced by Ryan's own photo in December 2026"
   },
   "wdw/bay-lake-tower": {
     "src": "/images/commons/wdw-bay-lake-tower-1600.jpg",
@@ -82,7 +83,8 @@
       "changes": "cropped and resized"
     },
     "place": "Disney's Animal Kingdom Lodge",
-    "page": "/resorts/animal-kingdom-lodge/"
+    "page": "/resorts/animal-kingdom-lodge/",
+    "retired": "Replaced by Ryan's own photo in December 2026"
   },
   "wdw/art-of-animation": {
     "src": "/images/commons/wdw-art-of-animation-1600.jpg",
@@ -99,7 +101,8 @@
       "changes": "cropped and resized"
     },
     "place": "Disney's Art of Animation Resort",
-    "page": "/resorts/art-of-animation/"
+    "page": "/resorts/art-of-animation/",
+    "retired": "Replaced by Ryan's own photo in December 2026"
   },
   "wdw/beach-club": {
     "src": "/images/commons/wdw-beach-club-1600.jpg",
@@ -133,7 +136,8 @@
       "changes": "cropped and resized"
     },
     "place": "Disney's BoardWalk Inn",
-    "page": "/resorts/boardwalk-inn/"
+    "page": "/resorts/boardwalk-inn/",
+    "retired": "Replaced by Ryan's own photo in December 2026"
   },
   "wdw/boulder-ridge-villas": {
     "src": "/images/commons/wdw-boulder-ridge-villas-1600.jpg",
@@ -201,7 +205,8 @@
       "changes": "cropped and resized"
     },
     "place": "The Villas at Disney's Grand Floridian Resort & Spa",
-    "page": "/resorts/grand-floridian-villas/"
+    "page": "/resorts/grand-floridian-villas/",
+    "retired": "Replaced by Ryan's own photo in December 2026"
   },
   "wdw/island-tower": {
     "src": "/images/commons/wdw-island-tower-1600.jpg",
@@ -269,7 +274,8 @@
       "changes": "cropped and resized"
     },
     "place": "Disney's Polynesian Village Resort",
-    "page": "/resorts/polynesian-village/"
+    "page": "/resorts/polynesian-village/",
+    "retired": "Replaced by Ryan's own photo in December 2026"
   },
   "wdw/polynesian-villas": {
     "src": "/images/commons/wdw-polynesian-villas-1600.jpg",
@@ -286,7 +292,8 @@
       "changes": "cropped and resized"
     },
     "place": "Disney's Polynesian Villas & Bungalows",
-    "page": "/resorts/polynesian-villas/"
+    "page": "/resorts/polynesian-villas/",
+    "retired": "Replaced by Ryan's own photo in December 2026"
   },
   "wdw/pop-century": {
     "src": "/images/commons/wdw-pop-century-1600.jpg",
@@ -303,7 +310,8 @@
       "changes": "cropped and resized"
     },
     "place": "Disney's Pop Century Resort",
-    "page": "/resorts/pop-century/"
+    "page": "/resorts/pop-century/",
+    "retired": "Replaced by Ryan's own photo in December 2026"
   },
   "wdw/port-orleans-french-quarter": {
     "src": "/images/commons/wdw-port-orleans-french-quarter-1600.jpg",
@@ -354,7 +362,8 @@
       "changes": "cropped and resized"
     },
     "place": "Disney's Riviera Resort",
-    "page": "/resorts/riviera/"
+    "page": "/resorts/riviera/",
+    "retired": "Replaced by Ryan's own photo in December 2026"
   },
   "wdw/saratoga-springs": {
     "src": "/images/commons/wdw-saratoga-springs-1600.jpg",
@@ -388,7 +397,8 @@
       "changes": "cropped and resized"
     },
     "place": "Disney's Wilderness Lodge",
-    "page": "/resorts/wilderness-lodge/"
+    "page": "/resorts/wilderness-lodge/",
+    "retired": "Replaced by Ryan's own photo in December 2026"
   },
   "wdw/beach-club-villas": {
     "src": "/images/commons/wdw-beach-club-villas-1600.jpg",
@@ -422,7 +432,8 @@
       "changes": "cropped and resized"
     },
     "place": "Disney's BoardWalk Villas",
-    "page": "/resorts/boardwalk-villas/"
+    "page": "/resorts/boardwalk-villas/",
+    "retired": "Replaced by Ryan's own photo in December 2026"
   },
   "wdw/fort-wilderness": {
     "src": "/images/commons/wdw-fort-wilderness-1600.jpg",
@@ -711,7 +722,8 @@
       "changes": "cropped and resized"
     },
     "place": "Copper Creek Villas & Cabins at Disney's Wilderness Lodge",
-    "page": "/resorts/copper-creek-villas/"
+    "page": "/resorts/copper-creek-villas/",
+    "retired": "Replaced by Ryan's own photo in December 2026"
   },
   "uo/endless-summer-surfside": {
     "src": "/images/commons/uo-endless-summer-surfside-1600.jpg",
@@ -762,7 +774,8 @@
       "changes": "cropped and resized"
     },
     "place": "Disneyland After Dark 2027: Dates, Tickets and What's Included",
-    "page": "/blog/disneyland-after-dark-2027/"
+    "page": "/blog/disneyland-after-dark-2027/",
+    "retired": "Replaced by Ryan's own photo in November 2026"
   },
   "blog/dl-holidays": {
     "src": "/images/commons/blog-dl-holidays-1600.jpg",

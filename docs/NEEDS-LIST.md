@@ -47,3 +47,12 @@ Work for these slots started on the `blog-photos` branch and continued on `diges
 ## Resort full guides
 
 The `resort-guides` branch was merged to `main` on November 30, 2026. First-person full guides live at `/resorts/{slug}-resort/` (source: `src/resorts/guides/`). The first-timer pages at `/resorts/{slug}/` stay in place.
+
+## Quick-facts hero photos (December 2026)
+
+Twelve Walt Disney World quick-facts pages (`/resorts/{slug}/`) now use Ryan's own photos instead of Wikimedia Commons, set as `photo` in `src/_data/resorts.json`. The replaced Commons entries stay in `src/_data/photos.json` marked `"retired"`, so the photo credits page no longer lists them.
+
+- New stills from `Documents/disney_/resorts/`: Contemporary tower (`contemporary/222A9866.JPG`, cropped to remove a van and car), Riviera lobby (`riviera/resort_pics/222A6270.JPG`), Polynesian lagoon view (`poly/222A6443.JPG`) and a crop of the same frame showing the Bora Bora Bungalows for Polynesian Villas, Wilderness Lodge lobby (`wilderness/222A9872.JPG`), Animal Kingdom Lodge lobby with the holiday tree (`Animal Kingdom lodge/pictures_dec2020/large/222A1555.jpg`), Pop Century 1960s buildings (`pop/222A7874.JPG`), Copper Creek cabin living room (`copper_creek/222A0112.jpg`), and the BoardWalk at dusk for BoardWalk Villas (`boardwalk/1J1A0426-sr.jpg`).
+- Reused the full-guide heroes already in the repo: Art of Animation, Grand Floridian Villas, BoardWalk Inn.
+- Still on Commons: All-Star Movies and Sports, Bay Lake Tower, Beach Club, Beach Club Villas, Boulder Ridge, Caribbean Beach, Coronado Springs, Fort Wilderness, Island Tower, Kidani Village, Old Key West, both Port Orleans, Saratoga Springs, the Disneyland and Universal hotels, the ships other than Dream and Magic, and the Santa post. No clear first-party frame was found for those in the folders reviewed.
+- Skipped: `poly/BS7I*` (different camera, looks like professional or press photos), `boardwalk/board-walk-inn-gallery04.jpg` (marketing image), Art of Animation and Pop Century frames with character statues or the POP sign as the subject, and Riviera's monogram floor medallions.

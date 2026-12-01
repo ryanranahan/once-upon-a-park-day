@@ -139,6 +139,13 @@
     ],
     "dvc": false,
     "host": null,
+    "photo": {
+      "src": "/images/resorts/pop-century/quick-1600.webp",
+      "small": "/images/resorts/pop-century/quick-800.webp",
+      "width": 1600,
+      "height": 1067,
+      "alt": "Brightly painted 1960s-section buildings at Disney's Pop Century Resort, with giant flowers, a peace sign and palm trees"
+    },
     "fullGuide": "/resorts/pop-century-resort/",
     "author": "Ryan",
     "lastVerified": "Nov 2026",
@@ -189,6 +196,13 @@
     ],
     "dvc": false,
     "host": null,
+    "photo": {
+      "src": "/images/resorts/art-of-animation/hero.webp",
+      "small": "/images/resorts/art-of-animation/hero-800.webp",
+      "width": 1600,
+      "height": 1067,
+      "alt": "Desert-colored guest buildings in the Cars courtyard at Disney's Art of Animation Resort, beside the Ornament Valley sign."
+    },
     "fullGuide": "/resorts/art-of-animation-resort/",
     "author": "Ryan",
     "lastVerified": "Nov 2026",
@@ -417,6 +431,13 @@
     ],
     "dvc": false,
     "host": null,
+    "photo": {
+      "src": "/images/resorts/animal-kingdom-lodge/quick-1600.webp",
+      "small": "/images/resorts/animal-kingdom-lodge/quick-800.webp",
+      "width": 1600,
+      "height": 1067,
+      "alt": "The soaring thatched lobby of Disney's Animal Kingdom Lodge, with shield-shaped chandeliers and a Christmas tree in the center"
+    },
     "fullGuide": "/resorts/animal-kingdom-lodge-resort/",
     "author": "Ryan",
     "lastVerified": "Nov 2026",
@@ -511,6 +532,13 @@
     ],
     "dvc": false,
     "host": null,
+    "photo": {
+      "src": "/images/resorts/boardwalk-inn/hero.webp",
+      "small": "/images/resorts/boardwalk-inn/hero-800.webp",
+      "width": 1600,
+      "height": 1067,
+      "alt": "The Crest O' The Wave building at Disney's BoardWalk Inn at night, with lit guest-room balconies under a wave-shaped roofline."
+    },
     "fullGuide": "/resorts/boardwalk-inn-resort/",
     "author": "Ryan",
     "lastVerified": "Nov 2026",
@@ -562,6 +590,13 @@
     ],
     "dvc": false,
     "host": null,
+    "photo": {
+      "src": "/images/resorts/contemporary/quick-1600.webp",
+      "small": "/images/resorts/contemporary/quick-800.webp",
+      "width": 1600,
+      "height": 1067,
+      "alt": "The A-frame tower of Disney's Contemporary Resort on a clear winter afternoon, seen over the treetops"
+    },
     "fullGuide": "/resorts/contemporary-resort/",
     "author": "Ryan",
     "lastVerified": "Nov 2026",
@@ -705,6 +740,13 @@
     ],
     "dvc": false,
     "host": null,
+    "photo": {
+      "src": "/images/resorts/polynesian-village/quick-1600.webp",
+      "small": "/images/resorts/polynesian-village/quick-800.webp",
+      "width": 1600,
+      "height": 1067,
+      "alt": "The Polynesian Village Resort across the Seven Seas Lagoon from a wooden dock, with the overwater bungalows on the left and a longhouse on the right"
+    },
     "fullGuide": "/resorts/polynesian-village-resort/",
     "author": "Ryan",
     "lastVerified": "Nov 2026",
@@ -763,6 +805,13 @@
     ],
     "dvc": false,
     "host": null,
+    "photo": {
+      "src": "/images/resorts/wilderness-lodge/quick-1600.webp",
+      "small": "/images/resorts/wilderness-lodge/quick-800.webp",
+      "width": 1600,
+      "height": 1067,
+      "alt": "The towering lobby of Disney's Wilderness Lodge, with log columns, lantern chandeliers and balconies rising floor after floor"
+    },
     "fullGuide": "/resorts/wilderness-lodge-resort/",
     "author": "Ryan",
     "lastVerified": "Nov 2026",
@@ -953,6 +1002,13 @@
     ],
     "dvc": true,
     "host": "wilderness-lodge",
+    "photo": {
+      "src": "/images/resorts/copper-creek-villas/quick-1600.webp",
+      "small": "/images/resorts/copper-creek-villas/quick-800.webp",
+      "width": 1600,
+      "height": 1067,
+      "alt": "The living room of a Copper Creek cabin at Disney's Wilderness Lodge, with a stone fireplace, a vaulted wood ceiling and a dining table by the windows"
+    },
     "fullGuide": "/resorts/copper-creek-villas-resort/",
     "author": "Ryan",
     "lastVerified": "Nov 2026",
@@ -1095,6 +1151,13 @@
     ],
     "dvc": true,
     "host": null,
+    "photo": {
+      "src": "/images/resorts/riviera/quick-1600.webp",
+      "small": "/images/resorts/riviera/quick-800.webp",
+      "width": 1600,
+      "height": 1067,
+      "alt": "The lobby at Disney's Riviera Resort at night, with a swirling ribbon chandelier above cream sofas and armchairs"
+    },
     "fullGuide": "/resorts/riviera-resort/",
     "author": "Ryan",
     "lastVerified": "Nov 2026",
@@ -1154,6 +1217,13 @@
     ],
     "dvc": true,
     "host": "polynesian-village",
+    "photo": {
+      "src": "/images/resorts/polynesian-villas/quick-1600.webp",
+      "small": "/images/resorts/polynesian-villas/quick-800.webp",
+      "width": 1600,
+      "height": 1067,
+      "alt": "The Bora Bora Bungalows standing on stilts over the Seven Seas Lagoon at Disney's Polynesian Village Resort, under a blue sky"
+    },
     "fullGuide": "/resorts/polynesian-villas-resort/",
     "author": "Ryan",
     "lastVerified": "Nov 2026",
@@ -1245,6 +1315,13 @@
     ],
     "dvc": true,
     "host": "grand-floridian",
+    "photo": {
+      "src": "/images/resorts/grand-floridian-villas/hero.webp",
+      "small": "/images/resorts/grand-floridian-villas/hero-800.webp",
+      "width": 1600,
+      "height": 1067,
+      "alt": "The living room of a Grand Floridian villa, with a sofa and armchair around a coffee table, and the kitchen visible through an opening at the back."
+    },
     "fullGuide": "/resorts/grand-floridian-villas-resort/",
     "author": "Ryan",
     "lastVerified": "Nov 2026",
@@ -1382,6 +1459,13 @@
     ],
     "dvc": true,
     "host": "boardwalk-inn",
+    "photo": {
+      "src": "/images/resorts/boardwalk-villas/quick-1600.webp",
+      "small": "/images/resorts/boardwalk-villas/quick-800.webp",
+      "width": 1600,
+      "height": 1067,
+      "alt": "Disney's BoardWalk at dusk from above, with the lit promenade, string lights over Crescent Lake and a boat at the dock"
+    },
     "fullGuide": "/resorts/boardwalk-villas-resort/",
     "author": "Ryan",
     "lastVerified": "Nov 2026",
