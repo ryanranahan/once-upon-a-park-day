@@ -169,5 +169,13 @@
     "height": 800,
     "alt": "The Disneyland Railroad's Main Street station in the morning sun, with a giant Mickey Mouse face planted in purple and white flowers on the lawn below."
   },
+  "parkPhoto": {
+    "src": "/images/disneyland/pixar-pier-sunset-1600.webp",
+    "srcset": "/images/disneyland/pixar-pier-sunset-800.webp 800w, /images/disneyland/pixar-pier-sunset-1600.webp 1600w",
+    "width": 1600,
+    "height": 1067,
+    "alt": "Pixar Pier at Disney California Adventure at sunset, with the Incredicoaster's red tracks and the Mickey face on Pixar Pal-A-Round reflected in the water.",
+    "caption": "Pixar Pier at sunset in Disney California Adventure. Every hotel here is a short walk from both parks."
+  },
   "photoKey": "dl"
 }
