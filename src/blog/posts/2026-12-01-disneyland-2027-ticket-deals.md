@@ -47,7 +47,7 @@ related:
 
 Two Disneyland Resort ticket offers are on sale today, December 1, 2026, for visits that start January 4, 2027. One is a deep discount for eligible Southern California residents. The other is a 20% off 3-day or 4-day ticket available more broadly, but only through an Authorized Disney Vacation Planner or travel agent, and it does not include Park Hopper.
 
-This post compares the published rules, not a sales pitch. Once Upon a Park Day does not sell tickets, and there are no booking or affiliate links here. Confirm the current price and terms on [Disneyland.com/offers](https://disneyland.disney.go.com/offers/) or with a planner before you buy, because Disney can change, pause or end these sales at any time.
+This post compares the published rules, not a sales pitch. Once Upon a Park Day does not sell tickets, and there are no booking links here. Confirm the current price and terms on [Disneyland.com/offers](https://disneyland.disney.go.com/offers/) or with a planner before you buy, because Disney can change, pause or end these sales at any time.
 
 The dates line up with several 2027 entertainment debuts, including the February 19 nighttime-show return and the May 25 Magic Happens and Bluey dates. Those are laid out in [Anaheim in 2027, Month by Month](/blog/anaheim-2027-month-by-month/).
 
