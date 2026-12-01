@@ -43,10 +43,22 @@ These are Disney's own published offers, summarized in plain English. Last check
 
 <div class="deal-cta card"><strong>Call your travel agent today to book these deals.</strong><p>Discounts, dates and availability are set by Disney and can change at any time. Always confirm the final price before you book.</p></div>
 
+## From the blog, December 1, 2026
+
+- [Anaheim in 2027, Month by Month: When to Go for Every New Show](/blog/anaheim-2027-month-by-month/) — official dates for the returning nighttime spectaculars, Bluey and Bingo, festivals and after-hours nights.
+- [Two California Park Ticket Deals Just Dropped. Which One Fits Your Family?](/blog/disneyland-2027-ticket-deals/) — the $249 SoCal 3-day Park Hopper compared with the 20% off 3- and 4-day one-park-per-day tickets, including the fine print.
+- [Rainy Week in Orlando? What to Do When the Water Parks Shut Down](/blog/orlando-rainy-week-water-parks/) — a backup plan while Blizzard Beach is weather-closed and Typhoon Lagoon is in refurbishment.
+
 ## 2027 news to know
+
+### Disneyland Resort
+
+- **The 2027 entertainment calendar is out.** A refreshed Remember… Dreams Come True and an updated classic World of Color return beginning February 19, 2027, for a limited time, along with a new Muppets projection at Carthay Circle. Magic Happens and a Bluey and Bingo meet-and-greet begin May 25. See the [month-by-month calendar](/blog/anaheim-2027-month-by-month/).
+- **Two ticket offers went on sale December 1, 2026**, for visits from January 4 through May 27, 2027: a Southern California resident 3-day Park Hopper at $249, and 20% off 3-day ($340) and 4-day ($384) one-park-per-day tickets sold through travel advisors. Details and limits are in the [ticket-deals comparison](/blog/disneyland-2027-ticket-deals/).
 
 ### Walt Disney World
 
+- **Water parks:** As of December 1, 2026, Blizzard Beach is listed closed today after also being listed closed November 30. Typhoon Lagoon remains in refurbishment and, Disney says, reopens January 27, 2027, when Blizzard Beach closes for its own refurbishment. See the [rainy-week backup plan](/blog/orlando-rainy-week-water-parks/).
 - **Disney Lakeshore Lodge opens July 1, 2027.** The new Deluxe resort sits on Bay Lake, with boats to Magic Kingdom. It's bookable now.
 - **The Skyliner closes January 24 to 30, 2027** for refurbishment. Disney is running buses instead. If you're staying at Pop Century, Art of Animation, Caribbean Beach or Riviera that week, allow extra time.
 - **Early Theme Park Entry and Extended Evening Hours** continue through 2027, Disney says.
