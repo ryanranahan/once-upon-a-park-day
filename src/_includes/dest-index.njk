@@ -36,6 +36,12 @@
       {% endfor %}
     </ul>
     <p class="callout callout-soft">{{ dest.benefitsNote }}</p>
+    {%- if dest.parkPhoto %}
+    <figure class="dest-photo">
+      <img src="{{ dest.parkPhoto.src }}" srcset="{{ dest.parkPhoto.srcset }}" sizes="(max-width: 820px) 100vw, 1100px" width="{{ dest.parkPhoto.width }}" height="{{ dest.parkPhoto.height }}" alt="{{ dest.parkPhoto.alt }}" loading="lazy">
+      <figcaption>{{ dest.parkPhoto.caption }}</figcaption>
+    </figure>
+    {%- endif %}
   </section>
 
   <p class="fineprint">{{ dest.fineprint }}</p>
