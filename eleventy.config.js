@@ -20,6 +20,13 @@ function isSearchIndexed(url) {
 }
 
 export default function (eleventyConfig) {
+  // Markdown tables scroll sideways inside a .table-wrap box, so wide tables
+  // don't push the whole page wider than a phone screen.
+  eleventyConfig.amendLibrary("md", (md) => {
+    md.renderer.rules.table_open = () => '<div class="table-wrap">\n<table>\n';
+    md.renderer.rules.table_close = () => "</table>\n</div>\n";
+  });
+
   // List every photo on a page (hero and section photos) in its structured data.
   eleventyConfig.addTransform("page-photos", function (content) {
     return (this.page.outputPath || "").endsWith(".html") ? addPagePhotos(content, this.page.url) : content;

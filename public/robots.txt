@@ -3,4 +3,4 @@ User-agent: *
 Allow: /
 Disallow: /404.html
 
-Sitemap: https://once-upon-a-park-day.pages.dev/sitemap.xml
+Sitemap: https://onceuponaparkday.com/sitemap.xml
