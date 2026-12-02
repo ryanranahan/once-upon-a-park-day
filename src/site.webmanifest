@@ -1,0 +1,31 @@
+{
+  "name": "Once Upon A Park Day",
+  "short_name": "Park Day",
+  "description": "Plain-English guides to Disney and Universal resort hotels, Disney Cruise Line ships, and trip planning for first-time visitors.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#FBF8F3",
+  "theme_color": "#16294F",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    },
+    {
+      "src": "/favicon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/favicon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "type": "image/png",
+      "sizes": "180x180"
+    }
+  ]
+}

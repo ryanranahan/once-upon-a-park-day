@@ -1,5 +1,5 @@
 ---
-title: "Hallmark's Disney World Movie: When to Watch and How to Plan Your Own Holiday Trip"
+title: "Hallmark's Disney World movie: when to watch and how to plan"
 date: 2026-11-23
 category: Walt Disney World news
 summary: "Holiday Ever After: A Disney World Wish Come True premieres Nov. 28 on Hallmark Channel. Here's where to watch and how to plan your own holiday trip."

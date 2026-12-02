@@ -1,6 +1,6 @@
 ---
 layout: layouts/article.njk
-title: "Value, Moderate or Deluxe: how the Disney resort tiers differ"
+title: "Value, Moderate, or Deluxe: how Disney resort tiers differ"
 short: Value, Moderate or Deluxe
 eyebrow: Resorts
 lead: "Walt Disney World groups its hotels into categories. Here's what changes as you move up, and which one makes sense for a first trip."

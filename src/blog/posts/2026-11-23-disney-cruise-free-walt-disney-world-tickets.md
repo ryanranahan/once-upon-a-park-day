@@ -1,5 +1,5 @@
 ---
-title: "Free Walt Disney World Tickets With a 2027 Disney Cruise: What They're Worth"
+title: "Free Walt Disney World tickets with a 2027 Disney cruise"
 date: 2026-11-23
 category: Disney Cruise Line news
 summary: "Book a select Florida Disney cruise by January 6, 2027, and each guest 3 and older gets a 1-day or 2-day Walt Disney World ticket. We ran the value against Disney's published prices."

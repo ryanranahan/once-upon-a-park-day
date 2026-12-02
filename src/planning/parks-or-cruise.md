@@ -8,7 +8,7 @@ crumbs: [["Home", "/"], ["Planning", "/planning/"]]
 permalink: /planning/parks-or-cruise/
 section: planning
 researched: true
-description: "Parks trip vs. Disney cruise for first-timers: pace, planning, budget, and who each one suits."
+description: "Parks trip vs. Disney cruise for first-timers: how the pace, planning, and budget compare, and who each one suits."
 faq:
   - q: "Is a Disney cruise or a Walt Disney World trip better for first-timers?"
     a: "A parks trip suits families who want rides and big days. A cruise suits families who want a slower pace, with meals, shows and kids clubs included in the fare."

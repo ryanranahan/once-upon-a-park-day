@@ -1,5 +1,5 @@
 ---
-title: "Disney Fantasy Itineraries for 2027: How to Pick the Right Sailing"
+title: "Disney Fantasy itineraries for 2027: how to pick a sailing"
 date: 2026-11-23
 category: Disney Cruise Line news
 summary: "The Disney Fantasy sails 3- to 10-night trips in 2027, from quick Bahamas getaways to a Southern Caribbean voyage. We've sailed her, and here's how we'd choose."

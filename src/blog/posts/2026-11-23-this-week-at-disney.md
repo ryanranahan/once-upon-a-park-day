@@ -1,5 +1,5 @@
 ---
-title: "This Week at Disney: A Union Vote, Piston Peak, EPCOT Menus, and New Merch"
+title: "This week at Disney: a union vote, Piston Peak, and EPCOT"
 date: 2026-11-23
 category: News
 summary: "Craft Maintenance Council members rejected Disney's second contract offer 735 to 231, the first walls are up at Piston Peak, two EPCOT restaurants changed menus, and new merchandise arrived at both coasts."

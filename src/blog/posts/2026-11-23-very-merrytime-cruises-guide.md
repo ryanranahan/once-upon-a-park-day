@@ -1,5 +1,5 @@
 ---
-title: "Very Merrytime Cruises: A First-Timer's Guide to Disney's Holiday Sailings"
+title: "Very Merrytime cruises: a first-timer's holiday guide"
 date: 2026-11-23
 category: Disney Cruise Line news
 summary: "Very Merrytime is Disney Cruise Line's holiday theme on select November and December sailings. Here's what's on board and how to pick one."

@@ -1,6 +1,6 @@
 ---
 layout: layouts/article.njk
-title: "Your first Disney cruise: what's included and what costs extra"
+title: "First Disney cruise: what's included and what costs extra"
 short: Your first Disney cruise
 eyebrow: Disney Cruise Line
 lead: "A Disney cruise covers more than most first-timers expect. Here's what's in the fare, what isn't, and the dates to put on your calendar."

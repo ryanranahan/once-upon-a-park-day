@@ -32,24 +32,24 @@ eleventyComputed:
     <nav class="toc card" aria-label="On this page">
       <strong>On this page</strong>
       <ol>
-        <li><a href="#overview">Overview and who it suits</a></li>
+        {% if ship.overview or ship.sailed %}<li><a href="#overview">Overview and who it suits</a></li>{% endif %}
         <li><a href="#facts">Ship facts</a></li>
         <li><a href="#staterooms">Staterooms</a></li>
-        <li><a href="#dining">Dining</a></li>
-        <li><a href="#kids-teens-adults">Kids, teens and adults</a></li>
-        <li><a href="#pools">Pools and water features</a></li>
-        <li><a href="#entertainment">Shows and entertainment</a></li>
-        {% if ship.deckList %}<li><a href="#decks">Deck by deck</a></li>{% endif %}
-        <li><a href="#itineraries">Itineraries and ports</a></li>
-        <li><a href="#pros-cons">Pros, cons and tips</a></li>
+        {% if (ship.rotation and ship.rotation.length) or (ship.adult and ship.adult.length) %}<li><a href="#dining">Dining</a></li>{% endif %}
+        {% if (ship.kids and ship.kids.length) or ship.adults %}<li><a href="#kids-teens-adults">Kids, teens and adults</a></li>{% endif %}
+        {% if ship.water or ship.pools %}<li><a href="#pools">Pools and water features</a></li>{% endif %}
+        {% if ship.shows %}<li><a href="#entertainment">Shows and entertainment</a></li>{% endif %}
+        {% if ship.itineraries %}<li><a href="#itineraries">Itineraries and ports</a></li>{% endif %}
+        {% if ship.pros or ship.cons or ship.tips %}<li><a href="#pros-cons">Pros, cons and tips</a></li>{% endif %}
       </ol>
     </nav>
 
+    {% if ship.overview or ship.sailed %}
     <h2 id="overview">Overview and who it suits</h2>
     {% if ship.overview %}<p>{{ ship.overview }}</p>{% endif %}
-    {% if ship.sailed %}<p><em class="coming-soon">Coming soon</em><!-- [YOUR TAKE FROM YOUR SAILING: when you sailed, the itinerary, and what stood out. WHO THIS SHIP IS BEST FOR, AND WHO MIGHT PREFER ANOTHER SHIP.] --></p>
-    {% elif ship.overview %}<div class="callout callout-soft"><strong>First-hand notes coming soon.</strong><p>This ship guide is put together from research. A first-hand take and photos will be added later.</p></div>
-    {% else %}<p><em class="coming-soon">Coming soon</em><!-- [WHO THIS SHIP IS BEST FOR, AND WHO MIGHT PREFER ANOTHER SHIP.] --></p>{% endif %}
+    {% if ship.sailed %}<p class="firsthand-soon">First-hand notes from the sailing coming soon.</p>
+    {% elif ship.overview %}<p class="firsthand-soon">First-hand notes coming soon. This ship guide is put together from research.</p>{% endif %}
+    {% endif %}
 
     <h2 id="facts">Ship facts</h2>
     <div class="card facts facts-inline">
@@ -61,48 +61,45 @@ eleventyComputed:
     </div>
 
     <h2 id="staterooms">Staterooms</h2>
-    <p>Disney Cruise Line rooms fall into four main groups. Here's how they play out on the {{ ship.name }}.</p>
-    <p><em class="coming-soon">Coming soon</em><!-- [WHAT THEY'RE LIKE ON THIS SHIP AND WHO THEY SUIT] (Inside, Oceanview, Verandah, Concierge) / [WHICH ROOMS OR DECKS TO BOOK, AND WHICH TO AVOID] --></p>
+    <p>Disney Cruise Line rooms fall into four main groups: Inside, Oceanview, Verandah, and Concierge. For a plain-English comparison, see <a href="/cruises/inside-vs-verandah/">Inside vs. verandah staterooms</a>.</p>
 
     <h2 id="dining">Dining</h2>
+    {% if ship.rotation and ship.rotation.length %}
     <h3>Main dining rotation</h3>
     <p>Most nights you rotate between the main restaurants, and your servers move with you.</p>
-    {% if ship.rotation and ship.rotation.length %}<ul class="ticks">{% for r in ship.rotation %}{% if r %}<li>{{ r }}</li>{% endif %}{% endfor %}</ul>{% endif %}
-    <p><em class="coming-soon">Coming soon</em><!-- [WHAT EACH ONE IS LIKE, AND YOUR FAVORITE] --></p>
+    <ul class="ticks">{% for r in ship.rotation %}{% if r %}<li>{{ r }}</li>{% endif %}{% endfor %}</ul>
+    {% endif %}
+    {% if ship.adult and ship.adult.length %}
     <h3>Adult-only dining</h3>
-    {% if ship.adult and ship.adult.length %}<ul class="ticks">{% for r in ship.adult %}{% if r %}<li>{{ r }}</li>{% endif %}{% endfor %}</ul>{% endif %}
-    <p><em class="coming-soon">Coming soon</em><!-- [IS IT WORTH THE EXTRA COST? CHECK CURRENT PRICES BEFORE MENTIONING THEM.] --></p>
-    <h3>Quick-service and snacks</h3>
-    <p><em class="coming-soon">Coming soon</em><!-- [POOL DECK FOOD, COFFEE, ROOM SERVICE TIPS] --></p>
+    <ul class="ticks">{% for r in ship.adult %}{% if r %}<li>{{ r }}</li>{% endif %}{% endfor %}</ul>
+    {% endif %}
 
+    {% if (ship.kids and ship.kids.length) or ship.adults %}
     <h2 id="kids-teens-adults">Kids, teens and adults</h2>
+    {% if ship.kids and ship.kids.length %}
     <h3>Kids and teens</h3>
-    {% if ship.kids and ship.kids.length %}<ul class="ticks">{% for k in ship.kids %}{% if k %}<li>{{ k }}</li>{% endif %}{% endfor %}</ul>{% endif %}
-    {% if ship.sailed %}<p><em class="coming-soon">Coming soon</em><!-- [WHAT YOUR KIDS THOUGHT, IF YOU SAILED WITH KIDS] --></p>{% endif %}
+    <ul class="ticks">{% for k in ship.kids %}{% if k %}<li>{{ k }}</li>{% endif %}{% endfor %}</ul>
+    {% endif %}
+    {% if ship.adults %}
     <h3>Adults</h3>
-    {% if ship.adults %}<ul class="ticks">{% for a in ship.adults %}<li>{{ a }}</li>{% endfor %}</ul>{% else %}<p><em class="coming-soon">Coming soon</em><!-- [ADULT-ONLY POOL, LOUNGES, SPA, AND QUIET SPOTS] --></p>{% endif %}
+    <ul class="ticks">{% for a in ship.adults %}<li>{{ a }}</li>{% endfor %}</ul>
+    {% endif %}
+    {% endif %}
 
+    {% if ship.water or ship.pools %}
     <h2 id="pools">Pools and water features</h2>
-    <p><strong>Signature water ride:</strong> {{ ship.water }}</p>
-    {% if ship.pools %}<p>{{ ship.pools }}</p>{% else %}<p><em class="coming-soon">Coming soon</em><!-- [FAMILY POOLS, SPLASH AREAS, ADULT POOL, AND HOW BUSY THEY GET] --></p>{% endif %}
+    {% if ship.water %}<p><strong>Signature water ride:</strong> {{ ship.water }}</p>{% endif %}
+    {% if ship.pools %}<p>{{ ship.pools }}</p>{% endif %}
+    {% endif %}
 
+    {% if ship.shows %}
     <h2 id="entertainment">Shows and entertainment</h2>
-    {% if ship.shows %}<p>Recent stage shows in the main theater include:</p><ul class="ticks">{% for x in ship.shows %}<li>{{ x }}</li>{% endfor %}</ul><p class="fineprint">Show lineups change, so check the Navigator app for your sailing.</p>{% else %}<p><em class="coming-soon">Coming soon</em><!-- [STAGE SHOWS, DECK PARTIES, FIREWORKS AT SEA, MOVIES, CHARACTER MEET-AND-GREETS. CHECK THE CURRENT SHOW LINEUP.] --></p>{% endif %}
+    <p>Recent stage shows in the main theater include:</p><ul class="ticks">{% for x in ship.shows %}<li>{{ x }}</li>{% endfor %}</ul><p class="fineprint">Show lineups change, so check the Navigator app for your sailing.</p>
+    {% endif %}
 
-{% if ship.deckList %}
-    <h2 id="decks">Deck by deck</h2>
-    <div class="table-scroll">
-      <table class="deck-table">
-        <thead><tr><th scope="col">Deck</th><th scope="col">What's there</th></tr></thead>
-        <tbody>
-          <tr><td colspan="2"><em class="coming-soon">Coming soon</em><!-- [DECK] / [WHAT'S ON THIS DECK] (×3) --></td></tr>
-        </tbody>
-      </table>
-    </div>
 
-{% endif %}
-    <h2 id="itineraries">Itineraries and ports</h2>
     {% if ship.itineraries %}
+    <h2 id="itineraries">Itineraries and ports</h2>
     <p>Where the {{ ship.name }} is scheduled to sail, from now through Disney's latest published schedule. Dates and ports can change, so always check Disney's site before you book.</p>
     <div class="itins">
       {% for it in ship.itineraries %}
@@ -116,17 +113,21 @@ eleventyComputed:
       </section>
       {% endfor %}
     </div>
-    {% else %}
-    <p><em class="coming-soon">Coming soon</em><!-- [WHERE THIS SHIP SAILS NOW, TYPICAL LENGTHS, AND WHICH PRIVATE ISLAND STOPS ARE INCLUDED. CHECK DISNEY'S CURRENT SCHEDULE.] --></p>
     {% endif %}
 
+    {% if ship.pros or ship.cons or ship.tips %}
     <h2 id="pros-cons">Pros, cons and tips</h2>
+    {% if ship.pros or ship.cons %}
     <div class="proscons">
-      <div class="card"><h3>Love</h3><ul class="ticks">{% if ship.pros %}{% for x in ship.pros %}<li>{{ x }}</li>{% endfor %}{% else %}<li><em class="coming-soon">Coming soon</em><!-- [PRO] (×2) --></li>{% endif %}</ul></div>
-      <div class="card"><h3>Keep in mind</h3><ul class="ticks">{% if ship.cons %}{% for x in ship.cons %}<li>{{ x }}</li>{% endfor %}{% else %}<li><em class="coming-soon">Coming soon</em><!-- [CON] (×2) --></li>{% endif %}</ul></div>
+      {% if ship.pros %}<div class="card"><h3>Love</h3><ul class="ticks">{% for x in ship.pros %}<li>{{ x }}</li>{% endfor %}</ul></div>{% endif %}
+      {% if ship.cons %}<div class="card"><h3>Keep in mind</h3><ul class="ticks">{% for x in ship.cons %}<li>{{ x }}</li>{% endfor %}</ul></div>{% endif %}
     </div>
+    {% endif %}
+    {% if ship.tips %}
     <h3>First-timer tips</h3>
-    {% if ship.tips %}<ul class="ticks">{% for x in ship.tips %}<li>{{ x }}</li>{% endfor %}</ul>{% else %}<p><em class="coming-soon">Coming soon</em><!-- [TWO OR THREE PRACTICAL TIPS FOR THIS SHIP] --></p>{% endif %}
+    <ul class="ticks">{% for x in ship.tips %}<li>{{ x }}</li>{% endfor %}</ul>
+    {% endif %}
+    {% endif %}
 {% include "quick-answers.njk" %}
   </article>
 

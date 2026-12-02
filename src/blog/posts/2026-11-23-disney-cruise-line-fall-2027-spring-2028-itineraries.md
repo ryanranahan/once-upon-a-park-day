@@ -1,5 +1,5 @@
 ---
-title: "Disney Cruise Line Fall 2027 and Spring 2028: Where Every Ship Sails"
+title: "Disney Cruise Line fall 2027 and spring 2028 itineraries"
 date: 2026-11-23
 category: Disney Cruise Line news
 summary: "Disney Wish heads to New York, Destiny moves to Port Canaveral, and Magic transits the Panama Canal. Here's every ship's fall 2027 and spring 2028 plan."

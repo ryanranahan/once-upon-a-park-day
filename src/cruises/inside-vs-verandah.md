@@ -8,7 +8,7 @@ crumbs: [["Home", "/"], ["Disney Cruise Line", "/cruises/"]]
 permalink: /cruises/inside-vs-verandah/
 section: cruises
 researched: true
-description: "Disney Cruise Line inside, oceanview, verandah and Concierge staterooms compared for first-time cruisers."
+description: "Disney Cruise Line inside, oceanview, verandah, and Concierge staterooms compared, so first-time cruisers can pick a room."
 faq:
   - q: "Is an inside stateroom worth it on a Disney cruise?"
     a: "Yes, if you'll spend most of your time out of the room. On the Disney Dream and Fantasy, many inside rooms have a Magical Porthole with a live view outside."

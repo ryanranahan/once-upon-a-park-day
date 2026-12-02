@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://once-upon-a-park-day.pages.dev/blog/disneyland-candy-cane-wristbands/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://once-upon-a-park-day.pages.dev/blog/disneyland-holidays-2026/</loc>
@@ -84,6 +84,30 @@
   </url>
   <url>
     <loc>https://once-upon-a-park-day.pages.dev/about/photo-credits/</loc>
+  </url>
+  <url>
+    <loc>https://once-upon-a-park-day.pages.dev/disneyland/</loc>
+  </url>
+  <url>
+    <loc>https://once-upon-a-park-day.pages.dev/news/</loc>
+  </url>
+  <url>
+    <loc>https://once-upon-a-park-day.pages.dev/planning/budget-and-booking/</loc>
+  </url>
+  <url>
+    <loc>https://once-upon-a-park-day.pages.dev/planning/</loc>
+  </url>
+  <url>
+    <loc>https://once-upon-a-park-day.pages.dev/planning/when-to-book/</loc>
+  </url>
+  <url>
+    <loc>https://once-upon-a-park-day.pages.dev/universal-orlando/</loc>
+  </url>
+  <url>
+    <loc>https://once-upon-a-park-day.pages.dev/contact/</loc>
+  </url>
+  <url>
+    <loc>https://once-upon-a-park-day.pages.dev/privacy/</loc>
   </url>
   <url>
     <loc>https://once-upon-a-park-day.pages.dev/blog/</loc>
@@ -137,25 +161,10 @@
     <loc>https://once-upon-a-park-day.pages.dev/disneyland/hotels/villas-at-disneyland-hotel/</loc>
   </url>
   <url>
-    <loc>https://once-upon-a-park-day.pages.dev/disneyland/</loc>
-  </url>
-  <url>
     <loc>https://once-upon-a-park-day.pages.dev/</loc>
   </url>
   <url>
-    <loc>https://once-upon-a-park-day.pages.dev/news/</loc>
-  </url>
-  <url>
-    <loc>https://once-upon-a-park-day.pages.dev/planning/budget-and-booking/</loc>
-  </url>
-  <url>
-    <loc>https://once-upon-a-park-day.pages.dev/planning/</loc>
-  </url>
-  <url>
     <loc>https://once-upon-a-park-day.pages.dev/planning/parks-or-cruise/</loc>
-  </url>
-  <url>
-    <loc>https://once-upon-a-park-day.pages.dev/planning/when-to-book/</loc>
   </url>
   <url>
     <loc>https://once-upon-a-park-day.pages.dev/resorts/all-star-movies-resort/</loc>
@@ -381,14 +390,5 @@
   </url>
   <url>
     <loc>https://once-upon-a-park-day.pages.dev/universal-orlando/hotels/endless-summer-dockside/</loc>
-  </url>
-  <url>
-    <loc>https://once-upon-a-park-day.pages.dev/universal-orlando/</loc>
-  </url>
-  <url>
-    <loc>https://once-upon-a-park-day.pages.dev/contact/</loc>
-  </url>
-  <url>
-    <loc>https://once-upon-a-park-day.pages.dev/privacy/</loc>
   </url>
 </urlset>
