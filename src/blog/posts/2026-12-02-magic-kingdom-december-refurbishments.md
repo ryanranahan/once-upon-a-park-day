@@ -5,11 +5,18 @@ date: 2026-12-02
 category: Walt Disney World news
 summary: "Tiana's Bayou Adventure is expected back in December. Disney's official page does not yet name a day; as reported by WDW News Today, a December 18 reopen is in play, with testing already underway. Here is what else is closed, which dates are unconfirmed, and how to aim a park day."
 description: "Tiana's Bayou Adventure is expected to reopen in December 2026; a December 18 date is reported but not yet on Disney's attraction page. Carousel of Progress, the railroad, party nights, and how to plan a Magic Kingdom day."
-image: /images/resort-day.svg
-imageAlt: "A simple illustrated resort-day scene with a sun umbrella, pool chair and tote bag."
-heroSrc: /images/resort-day.svg
+image: /images/blog/magic-kingdom-december-refurbishments/card-800.webp
+imageAlt: "Cinderella Castle at Magic Kingdom, with blue turrets and gold-trimmed spires against a pale sky."
+imageSrcsetAvif: "/images/blog/magic-kingdom-december-refurbishments/card-400.avif 400w, /images/blog/magic-kingdom-december-refurbishments/card-800.avif 800w"
+imageSrcsetWebp: "/images/blog/magic-kingdom-december-refurbishments/card-400.webp 400w, /images/blog/magic-kingdom-december-refurbishments/card-800.webp 800w"
+imageSizes: "(max-width: 820px) 92px, 170px"
+ogImage: /images/blog/magic-kingdom-december-refurbishments/og-1200.webp
+heroSrc: /images/blog/magic-kingdom-december-refurbishments/hero-1200.webp
+heroSrcset: "/images/blog/magic-kingdom-december-refurbishments/hero-800.webp 800w, /images/blog/magic-kingdom-december-refurbishments/hero-1200.webp 1200w, /images/blog/magic-kingdom-december-refurbishments/hero-2000.webp 2000w"
+heroSrcsetAvif: "/images/blog/magic-kingdom-december-refurbishments/hero-800.avif 800w, /images/blog/magic-kingdom-december-refurbishments/hero-1200.avif 1200w, /images/blog/magic-kingdom-december-refurbishments/hero-2000.avif 2000w"
 heroWidth: 1200
 heroHeight: 800
+photoCredit: "Photo: Ryan Ranahan"
 tldr: "As of December 2, 2026, Disney's official Tiana's Bayou Adventure page says the ride closed November 2 for routine refurbishment and is expected to reopen in December 2026. It does not yet list a reopening date or operating hours. As reported by WDW News Today on December 1, the flume has been refilled, vehicles were testing as of November 30, and the attraction is still scheduled to stay closed through December 17, with a December 18 reopen. Treat that exact date as reported, not officially confirmed on the attraction page. Walt Disney's Carousel of Progress remains closed, with an official target of late spring 2027. The Walt Disney World Railroad is running as a Main Street–Fantasyland shuttle only; Disney has not given a date for the Frontierland station or the full loop to return."
 keywords: [Tiana's Bayou Adventure reopen December 2026, Magic Kingdom refurbishments December 2026, Carousel of Progress closed, Walt Disney World Railroad Frontierland]
 about: [Magic Kingdom refurbishments, Tiana's Bayou Adventure]
