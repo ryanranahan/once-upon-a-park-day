@@ -2,7 +2,6 @@
 title: "The Hotels Next to Epic Universe"
 headline: "Helios Grand, Stella Nova and Terra Luna: The Three Hotels Built Around Epic Universe"
 date: 2026-12-02
-draft: true
 category: Universal Orlando hotels
 summary: "Three on-site hotels sit at Epic Universe: Helios Grand, with its own park entrance, and the Prime Value pair Stella Nova and Terra Luna. Here is what official Loews pages say about each one."
 description: "A researched look at Universal Helios Grand Hotel, Stella Nova Resort and Terra Luna Resort, including Helios's dedicated Epic Universe entrance, room counts, and how each hotel says you get to the park, checked Dec. 2, 2026."

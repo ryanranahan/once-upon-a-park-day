@@ -2,7 +2,6 @@
 title: "A Look Inside Cabana Bay Beach Resort"
 headline: "A Look Inside Cabana Bay, Universal's Retro Value Hotel"
 date: 2026-12-02
-draft: true
 category: Universal Orlando hotels
 summary: "Cabana Bay is Universal's retro Value hotel, with family suites, two big pools and a bowling alley. Here is what official pages say, alongside my photos of the lobby, a standard room and the lanes."
 description: "A researched look at Universal Cabana Bay Beach Resort, with official notes on rooms, pools, bowling and transportation, plus Ryan Ranahan's photos of the lobby, a standard room and the bowling alley, checked Dec. 2, 2026."
@@ -15,7 +14,7 @@ heroSrcsetAvif: "/images/resorts/cabana-bay/hero-800.avif 800w, /images/resorts/
 heroWidth: 1200
 heroHeight: 800
 photoCredit: "Photo: Ryan Ranahan"
-tldr: "As of December 2, 2026, Loews' official Cabana Bay page describes a value-priced, retro 1950s- and 1960s-style beach resort, with two large pools (including a waterslide and a lazy river), a 10-lane bowling alley, family suites that sleep up to six with a kitchenette, and standard rooms that sleep up to four. The page says the hotel is within walking distance of Universal Studios Florida, Islands of Adventure and CityWalk, with complimentary shuttle buses as well. Hotel guests get Early Park Admission, with valid admission required. Cabana Bay is not one of the three hotels that include free Universal Express Unlimited. The same official page says Universal Volcano Bay closed for the season as of October 26, 2026, and is expected to reopen on or before April 1, 2027, with the walking path to Volcano Bay closed during that period. Confirm current details before you book."
+tldr: "As of December 2, 2026, Loews' official Cabana Bay page describes a value-priced, retro 1950s- and 1960s-style beach resort, with two large pools (including a waterslide and a lazy river), a 10-lane bowling alley, family suites that sleep up to six with a kitchenette, and standard rooms that sleep up to four. The page says the hotel is within walking distance of Universal Studios Florida, Islands of Adventure and CityWalk, with complimentary shuttle buses as well. Hotel guests get Early Park Admission, with valid admission required. Cabana Bay is not one of the three hotels that include free Universal Express Unlimited. The same official page says Universal Volcano Bay is now closed for the season as of October 26, 2026, and is expected to reopen on or before April 1, 2027, with the walking path to Volcano Bay unavailable during that period. Universal's official pages describe this as a maintenance closure and say the dates are subject to change. Confirm current details before you book."
 keywords: [Cabana Bay Beach Resort, Universal Value hotel, Cabana Bay bowling alley, Cabana Bay rooms]
 about: [Universal Cabana Bay Beach Resort, Universal Orlando Value hotels]
 faq:
@@ -24,7 +23,7 @@ faq:
   - q: "Does Cabana Bay include free Express Unlimited?"
     a: "No. Official pages limit free Universal Express Unlimited to Loews Portofino Bay Hotel, Hard Rock Hotel and Loews Royal Pacific Resort."
   - q: "Can I walk from Cabana Bay to the parks?"
-    a: "Loews' official Cabana Bay page, checked December 2, 2026, says the hotel is within walking distance of Universal Studios Florida, Islands of Adventure and CityWalk, and that complimentary shuttle buses also run. The same page says the walking path to Volcano Bay is closed while that park is seasonal, from October 26, 2026, until an expected reopen on or before April 1, 2027."
+    a: "Loews' official Cabana Bay page, checked December 2, 2026, says the hotel is within walking distance of Universal Studios Florida, Islands of Adventure and CityWalk, and that complimentary shuttle buses also run. The same page says the walking path to Volcano Bay is unavailable while the park is closed, from October 26, 2026, until an expected reopen on or before April 1, 2027. Universal's official pages describe this as a maintenance closure and say the dates are subject to change."
   - q: "What kinds of rooms does Cabana Bay have?"
     a: "The official page describes family suites that sleep up to six, with a kitchenette, and standard rooms that sleep up to four."
 sources:
@@ -37,6 +36,9 @@ sources:
   - title: "Loews Portofino Bay Hotel (Express Unlimited terms)"
     url: "https://www.loewshotels.com/portofino-bay-hotel"
     site: Loews Hotels
+  - title: "Universal Volcano Bay"
+    url: "https://www.universalorlando.com/web/en/us/theme-parks/volcano-bay"
+    site: Universal Orlando
 related:
   - title: "Universal Cabana Bay Beach Resort"
     url: "/universal-orlando/hotels/cabana-bay/"
@@ -66,7 +68,7 @@ The official Cabana Bay page, checked December 2, 2026, highlights:
 
 The published address is 6550 Adventure Way, Orlando. Check-in is 4 p.m., and check-out is 11 a.m. Reservations are listed at 1-888-430-4999.
 
-One current catch is Volcano Bay. The same official page says **Universal Volcano Bay closed for the season as of October 26, 2026**, and is **expected to reopen on or before April 1, 2027**. During that period, **the walking path to Volcano Bay will be closed**. If a water-park walk from the hotel is part of your plan, it is not available until that reopen, and even then you should confirm the date.
+One current catch is Volcano Bay. The same official Loews page says **Universal Volcano Bay is now closed for the season as of October 26, 2026**, and is **expected to reopen on or before April 1, 2027**. During that period, **the walking path to Volcano Bay will be unavailable**. Universal's official park pages describe this as a maintenance closure and say the dates are subject to change. If a water-park walk from the hotel is part of your plan, it is not available until that reopen, and even then you should confirm the date.
 
 ## The lobby, a standard room and the bowling alley
 
