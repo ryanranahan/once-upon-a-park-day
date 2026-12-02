@@ -6,7 +6,7 @@ category: Walt Disney World news
 summary: "Tiana's Bayou Adventure is expected back in December. Disney's official page does not yet name a day; as reported by WDW News Today, a December 18 reopen is in play, with testing already underway. Here is what else is closed, which dates are unconfirmed, and how to aim a park day."
 description: "Tiana's Bayou Adventure is expected to reopen in December 2026; a December 18 date is reported but not yet on Disney's attraction page. Carousel of Progress, the railroad, party nights, and how to plan a Magic Kingdom day."
 image: /images/blog/magic-kingdom-december-refurbishments/card-800.webp
-imageAlt: "Cinderella Castle at Magic Kingdom, with blue turrets and gold-trimmed spires against a pale sky."
+imageAlt: "Cinderella Castle at Magic Kingdom at night, lit in color, with the hub fountain in the foreground."
 imageSrcsetAvif: "/images/blog/magic-kingdom-december-refurbishments/card-400.avif 400w, /images/blog/magic-kingdom-december-refurbishments/card-800.avif 800w"
 imageSrcsetWebp: "/images/blog/magic-kingdom-december-refurbishments/card-400.webp 400w, /images/blog/magic-kingdom-december-refurbishments/card-800.webp 800w"
 imageSizes: "(max-width: 820px) 92px, 170px"
