@@ -1,0 +1,3 @@
+# Backup only: www to apex. The primary rule should also live as a
+# Cloudflare Redirect Rule in the onceuponaparkday.com zone.
+https://www.onceuponaparkday.com/* https://onceuponaparkday.com/:splat 301

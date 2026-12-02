@@ -17,6 +17,7 @@ export default function (eleventyConfig) {
     "src/favicon-512.png": "favicon-512.png",
     "src/apple-touch-icon.png": "apple-touch-icon.png",
     "src/site.webmanifest": "site.webmanifest",
+    "src/_redirects": "_redirects",
   });
 
   eleventyConfig.addCollection("post", (api) =>
