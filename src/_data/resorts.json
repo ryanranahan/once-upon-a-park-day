@@ -177,6 +177,334 @@
         "height": 1600,
         "alt": "The Reel Spot, a covered outdoor pavilion with a green sign, tables and chairs, behind landscaped plants",
         "caption": "Photo: Ryan Ranahan"
+      },
+      "toyStory": {
+        "src": "/images/resorts/all-star-movies/toy-story.webp",
+        "small": "/images/resorts/all-star-movies/toy-story-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Giant Rex, Woody and Bo Peep statues in a garden in front of the Toy Story buildings, with green army men standing on the rooftops",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "woody": {
+        "src": "/images/resorts/all-star-movies/woody.webp",
+        "small": "/images/resorts/all-star-movies/woody-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A giant smiling Woody statue in front of a painted bookshelf full of oversized books",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "boPeep": {
+        "src": "/images/resorts/all-star-movies/bo-peep.webp",
+        "small": "/images/resorts/all-star-movies/bo-peep-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A giant Bo Peep statue with her pink polka-dot dress and crook, next to Woody in front of Andy's bookshelf",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "woodyCourtyard": {
+        "src": "/images/resorts/all-star-movies/woody-courtyard.webp",
+        "small": "/images/resorts/all-star-movies/woody-courtyard-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "The Toy Story courtyard with a giant Woody and his film-strip fence, alphabet blocks and blue Toy Story buildings",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "buzzClose": {
+        "src": "/images/resorts/all-star-movies/buzz-close.webp",
+        "small": "/images/resorts/all-star-movies/buzz-close-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Looking up at a giant Buzz Lightyear statue with his hands on his hips, in front of a To Infinity and Beyond wall",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "buzzBlocks": {
+        "src": "/images/resorts/all-star-movies/buzz-blocks.webp",
+        "small": "/images/resorts/all-star-movies/buzz-blocks-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Buzz Lightyear rising behind stacked wooden alphabet blocks marked E and A",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "rcCarDrive": {
+        "src": "/images/resorts/all-star-movies/rc-car-drive.webp",
+        "small": "/images/resorts/all-star-movies/rc-car-drive-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "A giant green RC car parked at the end of a road leading to a Toy Story building",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "bucketOSoldiers": {
+        "src": "/images/resorts/all-star-movies/bucket-o-soldiers.webp",
+        "small": "/images/resorts/all-star-movies/bucket-o-soldiers-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "A giant red, white and blue Bucket O' Soldiers beside a Toy Story building with army men on the roof",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "buzz": {
+        "src": "/images/resorts/all-star-movies/buzz.webp",
+        "small": "/images/resorts/all-star-movies/buzz-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Giant alphabet blocks spelling BUZZ in front of a towering Buzz Lightyear statue",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "rcCar": {
+        "src": "/images/resorts/all-star-movies/rc-car.webp",
+        "small": "/images/resorts/all-star-movies/rc-car-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A giant green and blue RC car with orange wheels parked on the pavement in front of Toy Story buildings",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "bucketOSoldiersBuilding": {
+        "src": "/images/resorts/all-star-movies/bucket-o-soldiers-building.webp",
+        "small": "/images/resorts/all-star-movies/bucket-o-soldiers-building-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A Toy Story building with green army men on the roof, gold stars on the railings and a giant Bucket O' Soldiers at the end",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "andysDoor": {
+        "src": "/images/resorts/all-star-movies/andys-door.webp",
+        "small": "/images/resorts/all-star-movies/andys-door-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Looking up through a giant open teal door, sized like Andy's bedroom door, at a cloudy sky",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "checkers": {
+        "src": "/images/resorts/all-star-movies/checkers.webp",
+        "small": "/images/resorts/all-star-movies/checkers-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A giant red and black checkerboard with oversized checkers in the Toy Story courtyard, in front of a wall with Andy's bedroom window",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "goalieMask": {
+        "src": "/images/resorts/all-star-movies/goalie-mask.webp",
+        "small": "/images/resorts/all-star-movies/goalie-mask-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A giant white goalie mask forming the entrance to a Mighty Ducks building, with a crossed hockey stick behind it",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "hockeySticks": {
+        "src": "/images/resorts/all-star-movies/hockey-sticks.webp",
+        "small": "/images/resorts/all-star-movies/hockey-sticks-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A blue three-story Mighty Ducks building with giant yellow hockey sticks leaning against it",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "scoreboard": {
+        "src": "/images/resorts/all-star-movies/scoreboard.webp",
+        "small": "/images/resorts/all-star-movies/scoreboard-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A giant hockey scoreboard showing Players and Penalty boxes on a building wall, next to a red fence and pool umbrellas",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "cruellaCar": {
+        "src": "/images/resorts/all-star-movies/cruella-car.webp",
+        "small": "/images/resorts/all-star-movies/cruella-car-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "An orange 101 Dalmatians building with puppies on the balcony railings, and a purple van and Cruella's red car driving along the green roofline",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "dalmatianStatue": {
+        "src": "/images/resorts/all-star-movies/dalmatian-statue.webp",
+        "small": "/images/resorts/all-star-movies/dalmatian-statue-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "A giant Dalmatian statue sitting in a yellow paint can against a spotted building wall under a blue sky",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "dalmatiansCourtyard": {
+        "src": "/images/resorts/all-star-movies/dalmatians-courtyard.webp",
+        "small": "/images/resorts/all-star-movies/dalmatians-courtyard-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A shady courtyard path between the orange 101 Dalmatians buildings, with puppies on the railings and a Dalmatian statue in the distance",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "dalmatianClose": {
+        "src": "/images/resorts/all-star-movies/dalmatian-close.webp",
+        "small": "/images/resorts/all-star-movies/dalmatian-close-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Looking up at a giant Dalmatian statue against a blue sky with puffy clouds, beside a spotted wall",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "kanineKrunchies": {
+        "src": "/images/resorts/all-star-movies/kanine-krunchies.webp",
+        "small": "/images/resorts/all-star-movies/kanine-krunchies-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A red dog-bone shape set into the sidewalk, stamped with the words Kanine Krunchies",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "loveBug": {
+        "src": "/images/resorts/all-star-movies/love-bug.webp",
+        "small": "/images/resorts/all-star-movies/love-bug-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Herbie, the white number 53 Love Bug, mounted on a blue wall covered in red hearts under The Love Bug title",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "winnersCircleWide": {
+        "src": "/images/resorts/all-star-movies/winners-circle-wide.webp",
+        "small": "/images/resorts/all-star-movies/winners-circle-wide-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "The Love Bug courtyard with palm trees, a lawn, and a Herbie car on the Winner's Circle stage in front of the buildings",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "winnersCircle": {
+        "src": "/images/resorts/all-star-movies/winners-circle.webp",
+        "small": "/images/resorts/all-star-movies/winners-circle-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A red walkway leading to the checkered Winner's Circle stage, between Love Bug buildings decorated with giant wrenches and checkered flags",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "loveBugClose": {
+        "src": "/images/resorts/all-star-movies/love-bug-close.webp",
+        "small": "/images/resorts/all-star-movies/love-bug-close-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A close look at Herbie, number 53, with checkered flags and red hearts around him",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "mainPool": {
+        "src": "/images/resorts/all-star-movies/main-pool.webp",
+        "small": "/images/resorts/all-star-movies/main-pool-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Fantasia Pool on a cloudy day, with a lifeguard stand, red umbrellas, a giant broom and palm trees around the water",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "sorcererMickey": {
+        "src": "/images/resorts/all-star-movies/sorcerer-mickey.webp",
+        "small": "/images/resorts/all-star-movies/sorcerer-mickey-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A Sorcerer Mickey statue on a rock in Fantasia Pool, with water jets arcing around him and marching-broom buildings behind",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "sorcererHat": {
+        "src": "/images/resorts/all-star-movies/sorcerer-hat.webp",
+        "small": "/images/resorts/all-star-movies/sorcerer-hat-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A giant blue Sorcerer's hat flanked by marching brooms carrying buckets, in front of a Fantasia building with a wave-shaped roofline",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "fantasiaBook": {
+        "src": "/images/resorts/all-star-movies/fantasia-book.webp",
+        "small": "/images/resorts/all-star-movies/fantasia-book-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "A giant brown book titled Fantasia standing in front of a blue resort building",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "sorcererHatPool": {
+        "src": "/images/resorts/all-star-movies/sorcerer-hat-pool.webp",
+        "small": "/images/resorts/all-star-movies/sorcerer-hat-pool-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "The giant Sorcerer's hat and brooms seen across the pool deck from behind a blue fence, under a gray sky",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "splashPool": {
+        "src": "/images/resorts/all-star-movies/splash-pool.webp",
+        "small": "/images/resorts/all-star-movies/splash-pool-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A round, shallow wading pool beside icy blue sculptures, with the Fantasia book building in the background",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "arcadeAirHockey": {
+        "src": "/images/resorts/all-star-movies/arcade-air-hockey.webp",
+        "small": "/images/resorts/all-star-movies/arcade-air-hockey-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "An air hockey table in the arcade, with rows of colorful arcade games and a few chairs behind it",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "arcadePhotoBooth": {
+        "src": "/images/resorts/all-star-movies/arcade-photo-booth.webp",
+        "small": "/images/resorts/all-star-movies/arcade-photo-booth-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "A Spider-Man themed photo booth next to a row of lit-up arcade games",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "foodCourtRoxy": {
+        "src": "/images/resorts/all-star-movies/food-court-roxy.webp",
+        "small": "/images/resorts/all-star-movies/food-court-roxy-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Rows of round theater-style lights over the food court, with the Roxy counter and its queue lines below",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "foodCourtBooths": {
+        "src": "/images/resorts/all-star-movies/food-court-booths.webp",
+        "small": "/images/resorts/all-star-movies/food-court-booths-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Gray-green booths under a long mural of classic Disney film scenes framed like a film strip",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "menuBoard": {
+        "src": "/images/resorts/all-star-movies/menu-board.webp",
+        "small": "/images/resorts/all-star-movies/menu-board-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Marquee-style menu boards ringed with light bulbs, listing Headliners and Kid's Meals",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "beverageStation": {
+        "src": "/images/resorts/all-star-movies/beverage-station.webp",
+        "small": "/images/resorts/all-star-movies/beverage-station-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A curved drink station with soda machines and stars on the counter, with tables and the Silver Screen Spirits sign behind",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "foodCourtLounge": {
+        "src": "/images/resorts/all-star-movies/food-court-lounge.webp",
+        "small": "/images/resorts/all-star-movies/food-court-lounge-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A bright lounge with orange armchairs, small round tables and big windows, under wavy red and yellow walls",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "allergyChef": {
+        "src": "/images/resorts/all-star-movies/allergy-chef.webp",
+        "small": "/images/resorts/all-star-movies/allergy-chef-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Jackie, in a pink sweater, talking with a chef in a white jacket who writes down her order at the food court counter",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "allergySign": {
+        "src": "/images/resorts/all-star-movies/allergy-sign.webp",
+        "small": "/images/resorts/all-star-movies/allergy-sign-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "The Lyric counter with an Allergy Requests Order Here sign on the wall beside it",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "allergySticker": {
+        "src": "/images/resorts/all-star-movies/allergy-sticker.webp",
+        "small": "/images/resorts/all-star-movies/allergy-sticker-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A pizza box marked Cheese Pizza in marker, with a purple Requested to be made without sticker and the gluten and wheat box checked",
+        "caption": "Photo: Ryan Ranahan"
       }
     }
   },
@@ -381,6 +709,14 @@
         "height": 1200,
         "alt": "Inside the food court: a long curved counter with menu screens, a coffee bar and a market area",
         "caption": "Photo: Ryan Ranahan"
+      },
+      "mermaidPool": {
+        "src": "/images/resorts/all-star-music/mermaid-pool.webp",
+        "small": "/images/resorts/all-star-music/mermaid-pool-800.webp",
+        "width": 1600,
+        "height": 1067,
+        "alt": "A statue of a red-haired mermaid on a rock beside a pool lined with white lounge chairs",
+        "caption": "Photo: Ryan Ranahan"
       }
     }
   },
@@ -568,6 +904,14 @@
         "width": 1200,
         "height": 1600,
         "alt": "Breaded chicken topped with melted cheese and herbs over Alfredo pasta in a paper bowl",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "tennisCourtyard": {
+        "src": "/images/resorts/all-star-sports/tennis-courtyard.webp",
+        "small": "/images/resorts/all-star-sports/tennis-courtyard-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A tennis-court courtyard at night between two tennis-themed buildings with giant rackets, a referee chair and Donald Duck statues on the court",
         "caption": "Photo: Ryan Ranahan"
       }
     }
@@ -1916,6 +2260,14 @@
         "width": 1200,
         "height": 1600,
         "alt": "A round bar with wooden stools, a bamboo ceiling with carved medallions and a patterned floor, with the lagoon behind it",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "moanaSplash": {
+        "src": "/images/resorts/island-tower/moana-splash.webp",
+        "small": "/images/resorts/island-tower/moana-splash-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A Moana figure standing on a raft with a sail in the splash area, with fountains and teal umbrellas around her",
         "caption": "Photo: Ryan Ranahan"
       }
     }

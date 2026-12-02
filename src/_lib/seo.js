@@ -258,7 +258,7 @@ export function jsonLd(d) {
       ...(clean(d.category) ? { articleSection: d.category } : {}),
       ...(d.keywords && d.keywords.length ? { keywords: d.keywords.join(", ") } : {}),
       ...(d.about && d.about.length ? { about: d.about.map((name) => ({ "@type": "Thing", name })) } : {}),
-      ...(d.sources && d.sources.length ? { citation: d.sources.map((s) => ({ "@type": "CreativeWork", name: s.title, url: s.url })) } : {}),
+      ...(d.sources && d.sources.some((s) => s.url) ? { citation: d.sources.filter((s) => s.url).map((s) => ({ "@type": "CreativeWork", name: s.title, url: s.url })) } : {}),
       ...(d.tldr ? { abstract: d.tldr } : {}),
     };
   } else if (d.isAbout) {
