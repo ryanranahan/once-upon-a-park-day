@@ -479,3 +479,12 @@ ul.benefits li{margin:8px 0}
 .gs-stay{background:var(--yellow-soft);color:var(--navy)}
 .gs-tour{background:#E8DFD0;color:var(--navy)}
 .gs-research{background:#EEF2F6;color:var(--navy)}
+.contact-form{max-width:36rem;display:flex;flex-direction:column;gap:16px;margin:8px 0 32px}
+.contact-form .field textarea{min-height:160px;border-radius:12px;border:2px solid var(--line);padding:12px;font:inherit;color:var(--navy);background:var(--white);width:100%;resize:vertical}
+.contact-form .field input:focus,.contact-form .field textarea:focus{outline:3px solid var(--yellow-soft);border-color:var(--navy)}
+.contact-form .hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+.form-status{margin:0;padding:12px 14px;border-radius:12px;font-weight:600}
+.form-status.pending{background:#EEF2F6;color:var(--navy)}
+.form-status.success{background:#E7F6EE;color:#145C36}
+.form-status.error{background:#FDECEA;color:#8A1F17}
+.contact-form .btn[disabled]{opacity:.7;cursor:wait}
