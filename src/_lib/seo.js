@@ -177,6 +177,13 @@ export function jsonLd(d) {
       mainEntityOfPage: pageUrl,
       ...(checked ? { dateModified: checked } : {}),
     };
+    if (r.fullGuide) {
+      const quickUrl = site.url + "/resorts/" + r.slug + "/";
+      const fullPath = r.fullGuide.startsWith("/") ? r.fullGuide : "/" + r.fullGuide;
+      const fullUrl = site.url + fullPath;
+      const isFull = /\/resorts\/[^/]+-resort\/?$/.test(d.url);
+      main.relatedLink = isFull ? quickUrl : fullUrl;
+    }
   } else if (d.ship) {
     const s = d.ship;
     pageName = s.name;

@@ -144,7 +144,8 @@
       "small": "/images/resorts/pop-century/quick-800.webp",
       "width": 1600,
       "height": 1067,
-      "alt": "Brightly painted 1960s-section buildings at Disney's Pop Century Resort, with giant flowers, a peace sign and palm trees"
+      "alt": "Brightly painted 1960s-section buildings at Disney's Pop Century Resort, with giant flowers, a peace sign and palm trees",
+      "caption": "Photo: Ryan Ranahan"
     },
     "fullGuide": "/resorts/pop-century-resort/",
     "author": "Ryan",
@@ -179,7 +180,8 @@
     "photos": {
       "hero": {
         "src": "/images/resorts/pop-century/hero.webp",
-        "alt": "The giant Duncan Imperial yo-yo icon in front of a guest-room building at Disney's Pop Century Resort, with Hourglass Lake visible at right."
+        "alt": "The giant Duncan Imperial yo-yo icon in front of a guest-room building at Disney's Pop Century Resort, with Hourglass Lake visible at right.",
+        "caption": "Photo: Ryan Ranahan"
       }
     }
   },
@@ -201,7 +203,8 @@
       "small": "/images/resorts/art-of-animation/hero-800.webp",
       "width": 1600,
       "height": 1067,
-      "alt": "Desert-colored guest buildings in the Cars courtyard at Disney's Art of Animation Resort, beside the Ornament Valley sign."
+      "alt": "Desert-colored guest buildings in the Cars courtyard at Disney's Art of Animation Resort, beside the Ornament Valley sign.",
+      "caption": "Photo: Ryan Ranahan"
     },
     "fullGuide": "/resorts/art-of-animation-resort/",
     "author": "Ryan",
@@ -236,11 +239,13 @@
     "photos": {
       "hero": {
         "src": "/images/resorts/art-of-animation/hero.webp",
-        "alt": "Desert-colored guest buildings in the Cars courtyard at Disney's Art of Animation Resort, beside the Ornament Valley sign."
+        "alt": "Desert-colored guest buildings in the Cars courtyard at Disney's Art of Animation Resort, beside the Ornament Valley sign.",
+        "caption": "Photo: Ryan Ranahan"
       },
       "pool": {
         "src": "/images/resorts/art-of-animation/pool.webp",
-        "alt": "The Big Blue Pool in the Finding Nemo courtyard at Disney's Art of Animation Resort, with the blue-and-white guest buildings beyond the fence."
+        "alt": "The Big Blue Pool in the Finding Nemo courtyard at Disney's Art of Animation Resort, with the blue-and-white guest buildings beyond the fence.",
+        "caption": "Photo: Ryan Ranahan"
       }
     }
   },
@@ -436,7 +441,8 @@
       "small": "/images/resorts/animal-kingdom-lodge/quick-800.webp",
       "width": 1600,
       "height": 1067,
-      "alt": "The soaring thatched lobby of Disney's Animal Kingdom Lodge, with shield-shaped chandeliers and a Christmas tree in the center"
+      "alt": "The soaring thatched lobby of Disney's Animal Kingdom Lodge, with shield-shaped chandeliers and a Christmas tree in the center",
+      "caption": "Photo: Ryan Ranahan"
     },
     "fullGuide": "/resorts/animal-kingdom-lodge-resort/",
     "author": "Ryan",
@@ -471,7 +477,8 @@
     "photos": {
       "hero": {
         "src": "/images/resorts/animal-kingdom-lodge/hero.webp",
-        "alt": "A giraffe walks the savanna in front of the guest-room balconies at Disney's Animal Kingdom Lodge."
+        "alt": "A giraffe walks the savanna in front of the guest-room balconies at Disney's Animal Kingdom Lodge.",
+        "caption": "Photo: Ryan Ranahan"
       }
     }
   },
@@ -537,7 +544,8 @@
       "small": "/images/resorts/boardwalk-inn/hero-800.webp",
       "width": 1600,
       "height": 1067,
-      "alt": "The Crest O' The Wave building at Disney's BoardWalk Inn at night, with lit guest-room balconies under a wave-shaped roofline."
+      "alt": "The Crest O' The Wave building at Disney's BoardWalk Inn at night, with lit guest-room balconies under a wave-shaped roofline.",
+      "caption": "Photo: Ryan Ranahan"
     },
     "fullGuide": "/resorts/boardwalk-inn-resort/",
     "author": "Ryan",
@@ -572,7 +580,8 @@
     "photos": {
       "hero": {
         "src": "/images/resorts/boardwalk-inn/hero.webp",
-        "alt": "The Crest O' The Wave building at Disney's BoardWalk Inn at night, with lit guest-room balconies under a wave-shaped roofline."
+        "alt": "The Crest O' The Wave building at Disney's BoardWalk Inn at night, with lit guest-room balconies under a wave-shaped roofline.",
+        "caption": "Photo: Ryan Ranahan"
       }
     }
   },
@@ -595,7 +604,8 @@
       "small": "/images/resorts/contemporary/quick-800.webp",
       "width": 1600,
       "height": 1067,
-      "alt": "The A-frame tower of Disney's Contemporary Resort on a clear winter afternoon, seen over the treetops"
+      "alt": "The A-frame tower of Disney's Contemporary Resort on a clear winter afternoon, seen over the treetops",
+      "caption": "Photo: Ryan Ranahan"
     },
     "fullGuide": "/resorts/contemporary-resort/",
     "author": "Ryan",
@@ -630,7 +640,8 @@
     "photos": {
       "hero": {
         "src": "/images/resorts/contemporary/hero.webp",
-        "alt": "The A-frame tower of Disney's Contemporary Resort, seen from the sandy beach with empty lounge chairs in the foreground."
+        "alt": "The A-frame tower of Disney's Contemporary Resort, seen from the sandy beach with empty lounge chairs in the foreground.",
+        "caption": "Photo: Ryan Ranahan"
       }
     }
   },
@@ -654,7 +665,8 @@
       "small": "/images/resorts/grand-floridian-lagoon-800.jpg",
       "width": 1600,
       "height": 1067,
-      "alt": "The Grand Floridian's white Victorian buildings and red roofs across the water at dusk, with warm light in the windows"
+      "alt": "The Grand Floridian's white Victorian buildings and red roofs across the water at dusk, with warm light in the windows",
+      "caption": "Photo: Ryan Ranahan"
     },
     "fullGuide": "/resorts/grand-floridian-resort/",
     "author": "Ryan",
@@ -689,39 +701,48 @@
     "photos": {
       "hero": {
         "src": "/images/resorts/grand-floridian/hero.webp",
-        "alt": "The wooden boat dock at dusk, with the waterfront restaurant on the left and a guest building at Disney's Grand Floridian Resort & Spa ahead."
+        "alt": "The wooden boat dock at dusk, with the waterfront restaurant on the left and a guest building at Disney's Grand Floridian Resort & Spa ahead.",
+        "caption": "Photo: Ryan Ranahan"
       },
       "room": {
         "src": "/images/resorts/grand-floridian/room.webp",
-        "alt": "A standard guest room at Disney's Grand Floridian Resort & Spa, with two queen beds and a balcony looking out toward the lagoon."
+        "alt": "A standard guest room at Disney's Grand Floridian Resort & Spa, with two queen beds and a balcony looking out toward the lagoon.",
+        "caption": "Photo: Ryan Ranahan"
       },
       "pool": {
         "src": "/images/resorts/grand-floridian/pool.webp",
-        "alt": "The Beach Pool at Disney's Grand Floridian Resort & Spa, with its rock waterfall, zero-depth entry, and the pool bar beyond the water."
+        "alt": "The Beach Pool at Disney's Grand Floridian Resort & Spa, with its rock waterfall, zero-depth entry, and the pool bar beyond the water.",
+        "caption": "Photo: Ryan Ranahan"
       },
       "roomBalcony": {
         "src": "/images/resorts/grand-floridian/room-balcony.webp",
-        "alt": "Another angle of a standard guest room at Disney's Grand Floridian Resort & Spa, with two queen beds and balcony doors open toward the lagoon."
+        "alt": "Another angle of a standard guest room at Disney's Grand Floridian Resort & Spa, with two queen beds and balcony doors open toward the lagoon.",
+        "caption": "Photo: Ryan Ranahan"
       },
       "poolFountains": {
         "src": "/images/resorts/grand-floridian/pool-fountains.webp",
-        "alt": "The Beach Pool at Disney's Grand Floridian Resort & Spa, looking back at the guest buildings, with fountain jets and empty lounge chairs."
+        "alt": "The Beach Pool at Disney's Grand Floridian Resort & Spa, looking back at the guest buildings, with fountain jets and empty lounge chairs.",
+        "caption": "Photo: Ryan Ranahan"
       },
       "monorail": {
         "src": "/images/resorts/grand-floridian/monorail.webp",
-        "alt": "A monorail crossing the beam over the water near Disney's Grand Floridian Resort & Spa, under a pink early-morning sky."
+        "alt": "A monorail crossing the beam over the water near Disney's Grand Floridian Resort & Spa, under a pink early-morning sky.",
+        "caption": "Photo: Ryan Ranahan"
       },
       "exterior": {
         "src": "/images/resorts/grand-floridian/exterior.webp",
-        "alt": "The main building at Disney's Grand Floridian Resort & Spa, seen from the sand and boat dock on a clear afternoon."
+        "alt": "The main building at Disney's Grand Floridian Resort & Spa, seen from the sand and boat dock on a clear afternoon.",
+        "caption": "Photo: Ryan Ranahan"
       },
       "sunset": {
         "src": "/images/resorts/grand-floridian/sunset.webp",
-        "alt": "Sunset over the marina at Disney's Grand Floridian Resort & Spa, with the main building reflected in the lagoon and the monorail beam at right."
+        "alt": "Sunset over the marina at Disney's Grand Floridian Resort & Spa, with the main building reflected in the lagoon and the monorail beam at right.",
+        "caption": "Photo: Ryan Ranahan"
       },
       "view": {
         "src": "/images/resorts/grand-floridian/view.webp",
-        "alt": "Sunrise over the Seven Seas Lagoon from the Grand Floridian shoreline, looking toward the Contemporary, with a porch at right."
+        "alt": "Sunrise over the Seven Seas Lagoon from the Grand Floridian shoreline, looking toward the Contemporary, with a porch at right.",
+        "caption": "Photo: Ryan Ranahan"
       }
     }
   },
@@ -745,7 +766,8 @@
       "small": "/images/resorts/polynesian-village/quick-800.webp",
       "width": 1600,
       "height": 1067,
-      "alt": "The Polynesian Village Resort across the Seven Seas Lagoon from a wooden dock, with the overwater bungalows on the left and a longhouse on the right"
+      "alt": "The Polynesian Village Resort across the Seven Seas Lagoon from a wooden dock, with the overwater bungalows on the left and a longhouse on the right",
+      "caption": "Photo: Ryan Ranahan"
     },
     "fullGuide": "/resorts/polynesian-village-resort/",
     "author": "Ryan",
@@ -780,15 +802,18 @@
     "photos": {
       "hero": {
         "src": "/images/resorts/polynesian-village/hero.webp",
-        "alt": "A garden path and lit tiki torch lead toward the longhouses at Disney's Polynesian Village Resort."
+        "alt": "A garden path and lit tiki torch lead toward the longhouses at Disney's Polynesian Village Resort.",
+        "caption": "Photo: Ryan Ranahan"
       },
       "room": {
         "src": "/images/resorts/polynesian-village/room.webp",
-        "alt": "A standard guest room at Disney's Polynesian Village Resort, with two queen beds, a floral wall mural, and a lanai looking out to palms."
+        "alt": "A standard guest room at Disney's Polynesian Village Resort, with two queen beds, a floral wall mural, and a lanai looking out to palms.",
+        "caption": "Photo: Ryan Ranahan"
       },
       "pool": {
         "src": "/images/resorts/polynesian-village/pool.webp",
-        "alt": "The Lava Pool at Disney's Polynesian Village Resort, with its rock volcano, waterfall, and umbrellas along the deck."
+        "alt": "The Lava Pool at Disney's Polynesian Village Resort, with its rock volcano, waterfall, and umbrellas along the deck.",
+        "caption": "Photo: Ryan Ranahan"
       }
     }
   },
@@ -810,7 +835,8 @@
       "small": "/images/resorts/wilderness-lodge/quick-800.webp",
       "width": 1600,
       "height": 1067,
-      "alt": "The towering lobby of Disney's Wilderness Lodge, with log columns, lantern chandeliers and balconies rising floor after floor"
+      "alt": "The towering lobby of Disney's Wilderness Lodge, with log columns, lantern chandeliers and balconies rising floor after floor",
+      "caption": "Photo: Ryan Ranahan"
     },
     "fullGuide": "/resorts/wilderness-lodge-resort/",
     "author": "Ryan",
@@ -845,7 +871,8 @@
     "photos": {
       "hero": {
         "src": "/images/resorts/wilderness-lodge/hero.webp",
-        "alt": "The waterfall and rockwork in front of Disney's Wilderness Lodge, with guest-room balconies rising above the pines."
+        "alt": "The waterfall and rockwork in front of Disney's Wilderness Lodge, with guest-room balconies rising above the pines.",
+        "caption": "Photo: Ryan Ranahan"
       }
     }
   },
@@ -867,7 +894,8 @@
       "small": "/images/resorts/yacht-club-800.jpg",
       "width": 1600,
       "height": 1067,
-      "alt": "Disney's Yacht Club Resort and its lighthouse glowing across Crescent Lake at sunset, framed by a live oak draped in Spanish moss"
+      "alt": "Disney's Yacht Club Resort and its lighthouse glowing across Crescent Lake at sunset, framed by a live oak draped in Spanish moss",
+      "caption": "Photo: Ryan Ranahan"
     },
     "fullGuide": "/resorts/yacht-club-resort/",
     "author": "Ryan",
@@ -1007,7 +1035,8 @@
       "small": "/images/resorts/copper-creek-villas/quick-800.webp",
       "width": 1600,
       "height": 1067,
-      "alt": "The living room of a Copper Creek cabin at Disney's Wilderness Lodge, with a stone fireplace, a vaulted wood ceiling and a dining table by the windows"
+      "alt": "The living room of a Copper Creek cabin at Disney's Wilderness Lodge, with a stone fireplace, a vaulted wood ceiling and a dining table by the windows",
+      "caption": "Photo: Ryan Ranahan"
     },
     "fullGuide": "/resorts/copper-creek-villas-resort/",
     "author": "Ryan",
@@ -1156,7 +1185,8 @@
       "small": "/images/resorts/riviera/quick-800.webp",
       "width": 1600,
       "height": 1067,
-      "alt": "The lobby at Disney's Riviera Resort at night, with a swirling ribbon chandelier above cream sofas and armchairs"
+      "alt": "The lobby at Disney's Riviera Resort at night, with a swirling ribbon chandelier above cream sofas and armchairs",
+      "caption": "Photo: Ryan Ranahan"
     },
     "fullGuide": "/resorts/riviera-resort/",
     "author": "Ryan",
@@ -1191,15 +1221,18 @@
     "photos": {
       "hero": {
         "src": "/images/resorts/riviera/hero.webp",
-        "alt": "The courtyard and main pool at Disney's Riviera Resort at night, with guest-room balconies lit around the water."
+        "alt": "The courtyard and main pool at Disney's Riviera Resort at night, with guest-room balconies lit around the water.",
+        "caption": "Photo: Ryan Ranahan"
       },
       "room": {
         "src": "/images/resorts/riviera/room.webp",
-        "alt": "A Deluxe Studio at Disney's Riviera Resort, with a queen bed, a sitting area and a balcony beyond the curtains."
+        "alt": "A Deluxe Studio at Disney's Riviera Resort, with a queen bed, a sitting area and a balcony beyond the curtains.",
+        "caption": "Photo: Ryan Ranahan"
       },
       "pool": {
         "src": "/images/resorts/riviera/pool.webp",
-        "alt": "The quieter Beau Soleil Pool at Disney's Riviera Resort at night, with fountain jets in the water and no guests on the deck."
+        "alt": "The quieter Beau Soleil Pool at Disney's Riviera Resort at night, with fountain jets in the water and no guests on the deck.",
+        "caption": "Photo: Ryan Ranahan"
       }
     }
   },
@@ -1222,7 +1255,8 @@
       "small": "/images/resorts/polynesian-villas/quick-800.webp",
       "width": 1600,
       "height": 1067,
-      "alt": "The Bora Bora Bungalows standing on stilts over the Seven Seas Lagoon at Disney's Polynesian Village Resort, under a blue sky"
+      "alt": "The Bora Bora Bungalows standing on stilts over the Seven Seas Lagoon at Disney's Polynesian Village Resort, under a blue sky",
+      "caption": "Photo: Ryan Ranahan"
     },
     "fullGuide": "/resorts/polynesian-villas-resort/",
     "author": "Ryan",
@@ -1320,7 +1354,8 @@
       "small": "/images/resorts/grand-floridian-villas/hero-800.webp",
       "width": 1600,
       "height": 1067,
-      "alt": "The living room of a Grand Floridian villa, with a sofa and armchair around a coffee table, and the kitchen visible through an opening at the back."
+      "alt": "The living room of a Grand Floridian villa, with a sofa and armchair around a coffee table, and the kitchen visible through an opening at the back.",
+      "caption": "Photo: Ryan Ranahan"
     },
     "fullGuide": "/resorts/grand-floridian-villas-resort/",
     "author": "Ryan",
@@ -1355,7 +1390,8 @@
     "photos": {
       "hero": {
         "src": "/images/resorts/grand-floridian-villas/hero.webp",
-        "alt": "The living room of a Grand Floridian villa, with a sofa and armchair around a coffee table, and the kitchen visible through an opening at the back."
+        "alt": "The living room of a Grand Floridian villa, with a sofa and armchair around a coffee table, and the kitchen visible through an opening at the back.",
+        "caption": "Photo: Ryan Ranahan"
       }
     }
   },
@@ -1464,7 +1500,8 @@
       "small": "/images/resorts/boardwalk-villas/quick-800.webp",
       "width": 1600,
       "height": 1067,
-      "alt": "Disney's BoardWalk at dusk from above, with the lit promenade, string lights over Crescent Lake and a boat at the dock"
+      "alt": "Disney's BoardWalk at dusk from above, with the lit promenade, string lights over Crescent Lake and a boat at the dock",
+      "caption": "Photo: Ryan Ranahan"
     },
     "fullGuide": "/resorts/boardwalk-villas-resort/",
     "author": "Ryan",

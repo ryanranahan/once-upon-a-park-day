@@ -453,8 +453,8 @@ ul.benefits li{margin:8px 0}
 .qf-heads{padding:18px 20px;border-left:6px solid var(--red)}
 .resort-card.has-guide{display:flex;flex-direction:column;gap:6px}
 .resort-card.has-guide strong a{color:var(--navy);text-decoration:none}
-.resort-links{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:6px;font-weight:700;font-size:15px}
-.resort-links a{padding:8px 0}
+.resort-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.resort-links .pair-nav-btn{flex:1 1 auto;text-align:center;min-height:44px}
 @media (max-width:820px){
   .qf-row{gap:24px}
   .qf-cta .btn{width:100%}
@@ -479,3 +479,28 @@ ul.benefits li{margin:8px 0}
 .gs-stay{background:var(--yellow-soft);color:var(--navy)}
 .gs-tour{background:#E8DFD0;color:var(--navy)}
 .gs-research{background:#EEF2F6;color:var(--navy)}
+
+
+/* Quick facts | Full guide toggle */
+.pair-nav{display:inline-flex;flex-wrap:wrap;gap:0;margin:14px 0 0;border:2px solid var(--yellow);border-radius:999px;overflow:hidden;background:transparent}
+.pair-nav-btn{display:inline-flex;align-items:center;justify-content:center;padding:10px 18px;min-height:44px;font-weight:700;font-size:15px;line-height:1.2;text-decoration:none;color:var(--yellow);background:transparent}
+.pair-nav-btn + .pair-nav-btn{border-left:2px solid var(--yellow)}
+.pair-nav-btn:hover{background:rgba(246,236,211,.14);color:var(--white)}
+.pair-nav-btn.is-current,.pair-nav-btn[aria-current="page"]{background:var(--yellow);color:var(--navy)}
+.pair-nav-btn.is-current:hover,.pair-nav-btn[aria-current="page"]:hover{color:var(--navy);background:var(--yellow)}
+.pair-nav-light,.guide .pair-nav,.resort-card .resort-links{border-color:var(--navy)}
+.pair-nav-light .pair-nav-btn,.guide .pair-nav .pair-nav-btn{color:var(--navy)}
+.pair-nav-light .pair-nav-btn + .pair-nav-btn,.guide .pair-nav .pair-nav-btn + .pair-nav-btn,.resort-card .pair-nav-btn + .pair-nav-btn{border-left-color:var(--navy)}
+.pair-nav-light .pair-nav-btn:hover,.guide .pair-nav .pair-nav-btn:hover,.resort-card .pair-nav-btn:hover{background:var(--yellow-soft);color:var(--navy)}
+.pair-nav-light .pair-nav-btn.is-current,.pair-nav-light .pair-nav-btn[aria-current="page"],
+.guide .pair-nav .pair-nav-btn.is-current,.guide .pair-nav .pair-nav-btn[aria-current="page"]{background:var(--yellow);color:var(--navy)}
+.page-hero .pair-nav{margin-top:16px}
+.guide .pair-nav{margin:28px 0 8px;display:flex;width:fit-content}
+.resort-card .resort-links{border:2px solid var(--navy);border-radius:999px;overflow:hidden;display:flex;gap:0;padding:0;margin-top:12px;background:var(--white)}
+.resort-card .pair-nav-btn{color:var(--navy);background:var(--white);flex:1 1 50%;padding:10px 12px}
+.fg-hero-actions .pair-nav{margin-top:0}
+@media (max-width:820px){
+  .pair-nav,.guide .pair-nav{width:100%}
+  .pair-nav-btn{flex:1 1 50%}
+  .guide .pair-nav{width:100%}
+}

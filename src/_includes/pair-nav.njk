@@ -1,0 +1,8 @@
+{# Toggle between the short Quick facts page and the Full guide.
+   Set pairCurrent to "quick" or "full" before including. Needs `resort` with .slug and .fullGuide. #}
+{% if resort.fullGuide %}
+<nav class="pair-nav{% if pairTone == "light" %} pair-nav-light{% endif %}" aria-label="Choose a guide">
+  <a class="pair-nav-btn{% if pairCurrent == "quick" %} is-current{% endif %}" href="/resorts/{{ resort.slug }}/"{% if pairCurrent == "quick" %} aria-current="page"{% endif %}>Quick facts</a>
+  <a class="pair-nav-btn{% if pairCurrent == "full" %} is-current{% endif %}" href="{{ resort.fullGuide }}"{% if pairCurrent == "full" %} aria-current="page"{% endif %}>Full guide</a>
+</nav>
+{% endif %}

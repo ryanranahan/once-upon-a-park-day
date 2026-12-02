@@ -1,16 +1,17 @@
 {# Shared guide sections. Expects: g (guide data), resort (has .transport). #}
 {% if g.take %}
-    <h2>Our take</h2>
+    <h2>Ryan's take</h2>
     {{ g.take | safe }}
-{% elif g.overview %}
+{% endif %}
+{% if g.overview and not g.take %}
     <h2>Overview</h2>
     {{ g.overview | safe }}
     <div class="callout callout-soft">
       <strong>First-hand notes coming soon.</strong>
       <p>This guide is put together from research, not a stay. A first-hand take, photos and tips will be added later. Check details with the hotel before you book.</p>
     </div>
-{% else %}
-    <h2>Our take</h2>
+{% elif not g.take and not g.overview %}
+    <h2>Ryan's take</h2>
     <p><em class="coming-soon">Coming soon</em><!-- [YOUR FIRST-HAND TAKE: what it felt like to stay here, and the one thing a first-timer should know.] --></p>
 {% endif %}
 

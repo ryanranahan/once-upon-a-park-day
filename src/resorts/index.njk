@@ -38,9 +38,12 @@ description: Guides to every on-site hotel at Walt Disney World, Disneyland Reso
       {% if r.fullGuide %}
       <div class="card resort-card has-guide" data-area="{{ r.area }}">
         <span class="eyebrow">{{ r.area }}</span>
-        <strong><a href="{{ r.fullGuide }}">{{ r.short }}</a></strong>
+        <strong>{{ r.short }}</strong>
         <small>{{ r.theme }}</small>
-        <span class="resort-links"><a href="{{ r.fullGuide }}">Read the full guide</a><a href="/resorts/{{ r.slug }}/">First-timer's guide</a></span>
+        <span class="resort-links">
+          <a class="pair-nav-btn" href="/resorts/{{ r.slug }}/">Quick facts</a>
+          <a class="pair-nav-btn" href="{{ r.fullGuide }}">Full guide</a>
+        </span>
       </div>
       {% else %}
       <a class="card resort-card" href="/resorts/{{ r.slug }}/" data-area="{{ r.area }}">

@@ -15,9 +15,9 @@
 {% set metaTitle = title | pageTitle(site.name, site.name + ": Disney resort and cruise guides for first-timers") -%}
 {%- set metaDesc = (description or site.description) | metaDescription -%}
 {%- set canonical = site.url + page.url -%}
-{%- set guide = (resortGuides[resort.slug] if (resort and section == "resorts") else (resort.guide if resort else ship)) or {} -%}
-{%- set photoPrefix = "dl" if page.url.startsWith("/disneyland/") else ("uo" if page.url.startsWith("/universal-orlando/") else "wdw") -%}
 {%- set ogResort = (resorts | findResort(resortSlug) if resortSlug else none) or resort or none -%}
+{%- set guide = (resortGuides[ogResort.slug] if (ogResort and section == "resorts") else (ogResort.guide if ogResort else ship)) or {} -%}
+{%- set photoPrefix = "dl" if page.url.startsWith("/disneyland/") else ("uo" if page.url.startsWith("/universal-orlando/") else "wdw") -%}
 {%- set heroPhoto = (ship.photo or photos["ship/" + ship.slug]) if ship else ((ogResort.photo or photos[photoPrefix + "/" + ogResort.slug]) if ogResort else (photos[photo] if (photo and photo.length) else null)) -%}
 {%- set resortHero = ogResort.photos.hero if (ogResort and ogResort.photos and ogResort.photos.hero) else none -%}
 {%- set shareImage = ogImage or image or heroSrc or (resortHero.fallback if resortHero else none) or (resortHero.src if resortHero else none) or (heroPhoto.src if heroPhoto else site.ogImage) -%}
@@ -53,7 +53,7 @@
 <link rel="stylesheet" href="/css/site.css">
 {% if not noindex %}<script type="application/ld+json">{{ {
   site: site, url: page.url, title: title, description: metaDesc, section: section,
-  resort: resort, ship: ship, guide: guide, author: author, isArticle: isArticle, isAbout: isAbout, faq: faq, checked: checked,
+  resort: ogResort or resort, ship: ship, guide: guide, author: author, isArticle: isArticle, isAbout: isAbout, faq: faq, checked: checked,
   isPost: ("/blog/posts/" in page.inputPath), date: (page.date | isoDate),
   updated: (updated | isoDate if updated else undefined), category: category, keywords: keywords,
   about: about, sources: sources, tldr: tldr, image: (ogImage or image or heroSrc or shareImage), photo: photo, photos: photos, heroSrc: heroSrc,

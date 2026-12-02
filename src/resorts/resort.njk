@@ -8,8 +8,8 @@ pagination:
   alias: resort
 permalink: "/resorts/{{ resort.slug }}/"
 eleventyComputed:
-  title: "{{ resort.name if resort.name.length <= 50 else resort.short }}: a first-timer's guide"
-  description: "{{ resort.theme }} First-timer's guide to rooms, pools, dining and park transport."
+  title: "{{ resort.name if resort.name.length <= 50 else resort.short }}: Quick facts"
+  description: "{{ resort.theme }} Quick facts on rooms, pools, dining and park transport."
 ---
 {% set tier = tiers | findTierByName(resort.tier) %}
 {% set g = resortGuides[resort.slug] or {} %}
@@ -17,10 +17,11 @@ eleventyComputed:
   <div class="wrap page-hero-row">
     <div class="page-hero-copy">
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/resorts/">Resorts</a> <span aria-hidden="true">›</span> <a href="/resorts/#walt-disney-world">Walt Disney World</a> <span aria-hidden="true">›</span> <a href="/resorts/#{{ tier.slug }}">{{ tier.plural or tier.name }}</a></nav>
-      <p class="eyebrow">{{ resort.tier }} resort · Walt Disney World · {{ resort.area }}</p>
+      <p class="eyebrow">Quick facts · {{ resort.tier }} resort · Walt Disney World · {{ resort.area }}</p>
       <h1>{{ resort.name }}</h1>
       <p class="lead">{{ resort.theme }}</p>
       {% include "guide-byline.njk" %}
+      {% set pairCurrent = "quick" %}{% set pairTone = "dark" %}{% include "pair-nav.njk" %}
     </div>
     {% set label = resort.short %}
     {% set photo = resort.photo or photos["wdw/" + resort.slug] %}
@@ -39,12 +40,13 @@ eleventyComputed:
 
 {% if resort.fullGuide %}
     <div class="callout callout-soft">
-      <strong>There's a fuller guide to this resort.</strong>
-      <p>The first-person write-up, with room, dining and stay notes, is in the <a href="{{ resort.fullGuide }}">full {{ resort.short }} guide</a>.</p>
+      <strong>Want more detail?</strong>
+      <p>Room-by-room notes, dining write-ups and stay tips are in the <a href="{{ resort.fullGuide }}">full {{ resort.short }} guide</a>.</p>
     </div>
 {% endif %}
 {% include "guide-body.njk" %}
 {% include "quick-answers.njk" %}
+    {% set pairCurrent = "quick" %}{% set pairTone = "light" %}{% include "pair-nav.njk" %}
   </article>
 
   <aside class="guide-side">
