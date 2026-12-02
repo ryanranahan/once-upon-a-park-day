@@ -108,7 +108,8 @@ p{margin:0}
 
 /* About, signup, footer */
 .about{display:flex;flex-wrap:wrap;align-items:center;gap:28px;padding:32px;border-radius:28px}
-.about .photo{flex:0 0 140px;height:140px;border-radius:999px;background:var(--yellow-soft);font-size:14px}
+.about .photo{flex:0 0 240px;display:block}
+.about .photo img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:20px;background:var(--yellow-soft)}
 .about div{flex:1 1 360px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
 .about h2{font-size:30px;margin:0}
 .about p{color:var(--muted)}
@@ -170,7 +171,8 @@ p{margin:0}
   .post h3{font-size:18px;margin:4px 0}
   .deal .btn{width:100%}
   .about{padding:20px;border-radius:18px}
-  .about .photo{flex-basis:88px;height:88px;font-size:12px}
+  .about .photo{flex:1 1 100%;max-width:280px}
+  .about .photo img{border-radius:16px}
   .about h2{font-size:24px}
   .signup{padding:22px;border-radius:18px}
   .signup h2{font-size:24px}
