@@ -37,7 +37,7 @@ section: blog
       <h2 id="sources-heading">Where these facts come from</h2>
       <p>We checked the details in this post against Disney's own announcements on {{ page.date | readableDate }}. Dates, menus and sailings change, so confirm on Disney's site before you book.</p>
       <ul>
-        {% for s in sources %}<li><a href="{{ s.url }}" rel="noopener">{{ s.title }}</a>{% if s.site %} ({{ s.site }}){% endif %}</li>
+        {% for s in sources %}<li>{% if s.url %}<a href="{{ s.url }}" rel="noopener">{{ s.title }}</a>{% else %}{{ s.title }}{% endif %}{% if s.site %} ({{ s.site }}){% endif %}</li>
         {% endfor %}
       </ul>
     </section>{% endif %}
