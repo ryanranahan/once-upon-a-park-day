@@ -41,7 +41,7 @@ The box is typically titled **Summary**. Longer answers may have a **Show more**
 
 That last part matters. If you type a question, don't assume it's private. Disney says it keeps the summaries to review quality.
 
-This is **not** the same thing as Disney's separate vacation-planning experience, which helps some guests compare resorts and build trip ideas. The Summary box lives in ordinary website search — the one you already use to find a restaurant page or an hours calendar.
+This is **not** the same thing as Disney's separate vacation-planning experience, which helps some guests compare resorts and build trip ideas. The Summary box lives in ordinary website search: the one you already use to find a restaurant page or an hours calendar.
 
 ## How would I use it?
 

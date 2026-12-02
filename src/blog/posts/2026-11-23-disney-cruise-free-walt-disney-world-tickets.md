@@ -31,7 +31,7 @@ heroWidth: 1200
 heroHeight: 800
 ---
 
-Disney Cruise Line is bundling Walt Disney World park tickets with select Florida sailings next spring and summer. The tickets are complimentary if you qualify, which is a real saving — but only if you were going to visit the parks anyway, and only after you read the limits.
+Disney Cruise Line is bundling Walt Disney World park tickets with select Florida sailings next spring and summer. The tickets are complimentary if you qualify, which is a real saving, but only if you were going to visit the parks anyway, and only after you read the limits.
 
 The offer, as Disney describes it, is titled **Limited Time: Set Sail on Select Florida Cruises and Receive Walt Disney World Theme Park Tickets**. You can find eligible sailings by picking that special offer on [Disney Cruise Line's Find a Cruise page](https://disneycruise.disney.go.com/cruises-destinations/).
 
@@ -59,7 +59,7 @@ A [planDisney panelist](https://plandisney.disney.go.com/question/buy-cruise-opt
 
 The tickets themselves are free. The honest way to value them is to look up what Disney is charging for the same kind of ticket on the days you'd use them.
 
-I checked [Disney's official theme park ticket calendar](https://disneyworld.disney.go.com/admission/tickets/theme-parks/) on **November 23, 2026**, for start dates from **April 1 through September 30, 2027** — the same months as the cruise offer. Prices below are for standard **1-park or 1-park-per-day tickets**, before tax. Disney adds **6.5% sales tax** at purchase. I did not include Park Hopper, because the offer says one park per day.
+I checked [Disney's official theme park ticket calendar](https://disneyworld.disney.go.com/admission/tickets/theme-parks/) on **November 23, 2026**, for start dates from **April 1 through September 30, 2027**: the same months as the cruise offer. Prices below are for standard **1-park or 1-park-per-day tickets**, before tax. Disney adds **6.5% sales tax** at purchase. I did not include Park Hopper, because the offer says one park per day.
 
 ### If you're on a 3-night cruise: a 1-day ticket
 
@@ -85,7 +85,7 @@ A 2-day, 1-park-per-day adult ticket is **$258.06 to $388.47** before tax, depen
 
 Child 2-day tickets for those same start dates are **$248.71** and **$378.89** before tax.
 
-A concrete example: if you sailed the Fantasy on May 12–16 and used a 2-day ticket starting May 12, Disney's calendar prices that ticket at **$359.95** before tax for an adult ($383.35 with tax), and **$350.44** before tax for a child ($373.22 with tax). For two adults and two children ages 3–9, that's **$1,420.78** before tax, or **$1,513.14** with tax — if you would have bought those tickets anyway.
+A concrete example: if you sailed the Fantasy on May 12–16 and used a 2-day ticket starting May 12, Disney's calendar prices that ticket at **$359.95** before tax for an adult ($383.35 with tax), and **$350.44** before tax for a child ($373.22 with tax). For two adults and two children ages 3–9, that's **$1,420.78** before tax, or **$1,513.14** with tax. If you would have bought those tickets anyway.
 
 Your number will be different. Price the actual park days you're considering on [Disney's calendar](https://disneyworld.disney.go.com/admission/tickets/theme-parks/), because the start date changes the cost.
 
@@ -102,4 +102,4 @@ It's less compelling if:
 
 Also remember the reservations. A free ticket doesn't help if you can't get a park reservation for the day you want. Book those as soon as the tickets show up in My Disney Experience.
 
-If you're still picking a ship, our [fall 2027 and spring 2028 itinerary rundown](/blog/disney-cruise-line-fall-2027-spring-2028-itineraries/) and the [Disney Fantasy 2027 guide](/blog/disney-fantasy-itineraries-2027/) are a useful next stop. Confirm the sailing is still marked eligible on Disney's site before you book — the list can change, and the number of staterooms on the offer is limited.
+If you're still picking a ship, our [fall 2027 and spring 2028 itinerary rundown](/blog/disney-cruise-line-fall-2027-spring-2028-itineraries/) and the [Disney Fantasy 2027 guide](/blog/disney-fantasy-itineraries-2027/) are a useful next stop. Confirm the sailing is still marked eligible on Disney's site before you book: the list can change, and the number of staterooms on the offer is limited.
