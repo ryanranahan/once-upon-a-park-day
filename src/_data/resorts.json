@@ -1330,11 +1330,14 @@
     "dvc": false,
     "host": null,
     "photo": {
-      "src": "/images/resorts/boardwalk-inn/hero.webp",
+      "src": "/images/resorts/boardwalk-inn/hero-1200.webp",
       "small": "/images/resorts/boardwalk-inn/hero-800.webp",
-      "width": 1600,
-      "height": 1067,
-      "alt": "The Crest O' The Wave building at Disney's BoardWalk Inn at night, with lit guest-room balconies under a wave-shaped roofline.",
+      "srcsetAvif": "/images/resorts/boardwalk-inn/hero-800.avif 800w, /images/resorts/boardwalk-inn/hero-1200.avif 1200w, /images/resorts/boardwalk-inn/hero-1600.avif 1600w, /images/resorts/boardwalk-inn/hero-2000.avif 2000w",
+      "srcsetWebp": "/images/resorts/boardwalk-inn/hero-800.webp 800w, /images/resorts/boardwalk-inn/hero-1200.webp 1200w, /images/resorts/boardwalk-inn/hero-1600.webp 1600w, /images/resorts/boardwalk-inn/hero-2000.webp 2000w",
+      "sizes": "(max-width: 820px) 100vw, 540px",
+      "width": 1200,
+      "height": 800,
+      "alt": "BoardWalk at night across Crescent Lake, with string lights reflecting on the water",
       "caption": "Photo: Ryan Ranahan"
     },
     "fullGuide": "/resorts/boardwalk-inn-resort/",
@@ -1369,8 +1372,9 @@
     "heads": "Official Disney pages say the Luna Park Pool, the Luna Park Crazy Play Area and Leaping Horse Libations will be closed for routine maintenance from January 11, 2027, through April 2027. The Inn Pool and the Villas Pool are planned to stay open, and guests may see or hear work during the day.",
     "photos": {
       "hero": {
-        "src": "/images/resorts/boardwalk-inn/hero.webp",
-        "alt": "The Crest O' The Wave building at Disney's BoardWalk Inn at night, with lit guest-room balconies under a wave-shaped roofline.",
+        "src": "/images/resorts/boardwalk-inn/hero-1200.webp",
+        "fallback": "/images/resorts/boardwalk-inn/og-1200.webp",
+        "alt": "BoardWalk at night across Crescent Lake, with string lights reflecting on the water",
         "caption": "Photo: Ryan Ranahan"
       }
     }

@@ -5,6 +5,7 @@ description: "I'm Ryan Ranahan. I built Once Upon A Park Day to help first-time 
 permalink: /about/
 section: about
 isAbout: true
+heroSrc: /images/about/family-1500.webp
 ---
 <section class="page-hero">
   <div class="wrap page-hero-row">
@@ -13,9 +14,14 @@ isAbout: true
       <h1>About</h1>
       <p class="lead">I'm Ryan Ranahan. I built Once Upon A Park Day to help first-time visitors understand Disney and spend their vacation money wisely: the kind of help I wish I'd had when I first started going.</p>
     </div>
-    <div class="placeholder photo about-portrait" role="img" aria-label="Photo coming soon">
-      <em class="coming-soon">Photo coming soon</em>
-    </div>
+    {% set photo = {
+      src: "/images/about/family-1500.webp",
+      srcsetWebp: "/images/about/family-600.webp 600w, /images/about/family-800.webp 800w, /images/about/family-1500.webp 1500w",
+      width: 1500,
+      height: 1000,
+      alt: "Ryan, Jackie and their daughter at Cinderella's Royal Table in Magic Kingdom"
+    } %}
+    {% include "hero-media.njk" %}
   </div>
 </section>
 

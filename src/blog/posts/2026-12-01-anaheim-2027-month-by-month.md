@@ -4,8 +4,18 @@ date: 2026-12-01
 category: Disneyland news
 summary: "A month-by-month 2027 Disneyland calendar for the returning nighttime shows, new Muppets projection, Bluey meet-and-greet, festivals and after-hours nights."
 description: "Official 2027 Disneyland dates for nighttime shows, the new Muppets projection, Bluey and Bingo, festivals and after-hours events, as of December 1, 2026."
-image: /images/planning-table.svg
-imageAlt: "A simple illustrated travel-planning table with a map, compass and notebook."
+image: /images/blog/anaheim-2027-month-by-month/card-800.webp
+imageAlt: "The Pixar Pal-A-Round and Incredicoaster at dusk, reflected in the water at Disney California Adventure."
+imageSrcsetAvif: "/images/blog/anaheim-2027-month-by-month/card-400.avif 400w, /images/blog/anaheim-2027-month-by-month/card-800.avif 800w"
+imageSrcsetWebp: "/images/blog/anaheim-2027-month-by-month/card-400.webp 400w, /images/blog/anaheim-2027-month-by-month/card-800.webp 800w"
+imageSizes: "(max-width: 820px) 92px, 170px"
+ogImage: /images/blog/anaheim-2027-month-by-month/og-1200.webp
+heroSrc: /images/blog/anaheim-2027-month-by-month/hero-1200.webp
+heroSrcset: "/images/blog/anaheim-2027-month-by-month/hero-800.webp 800w, /images/blog/anaheim-2027-month-by-month/hero-1200.webp 1200w, /images/blog/anaheim-2027-month-by-month/hero-2000.webp 2000w"
+heroSrcsetAvif: "/images/blog/anaheim-2027-month-by-month/hero-800.avif 800w, /images/blog/anaheim-2027-month-by-month/hero-1200.avif 1200w, /images/blog/anaheim-2027-month-by-month/hero-2000.avif 2000w"
+heroWidth: 1200
+heroHeight: 800
+photoCredit: "Photo: Ryan Ranahan"
 tldr: "As of December 1, 2026, Disneyland Resort has published its 2027 entertainment calendar. A refreshed Remember… Dreams Come True, an updated classic World of Color, and the new The Muppets Take Carthay Circle projection join the lineup beginning February 19, 2027, for a limited time. Magic Happens returns to Disneyland Park on May 25 with a new Encanto float, and Bluey and Bingo debut the same day at Stage 17 in Hollywood Land. Festivals, after-hours parties and a limited-time return of Hyperspace Mountain fill the rest of the year. Always confirm nightly schedules in the Disneyland app or on Disneyland.com. Disney has not published every showtime yet."
 keywords: [Disneyland 2027 calendar, Remember Dreams Come True 2027, World of Color 2027, The Muppets Take Carthay Circle, Bluey Disneyland, Magic Happens parade 2027]
 about: [Disneyland Resort, Disney California Adventure, Disneyland Park]

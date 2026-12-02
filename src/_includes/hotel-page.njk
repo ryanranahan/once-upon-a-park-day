@@ -30,6 +30,11 @@
     </div>
     {% endif %}
 {% include "guide-body.njk" %}
+{%- if resort.photos and resort.photos.gallery %}
+{% for photo in resort.photos.gallery %}
+{% include "guide-responsive-photo.njk" %}
+{% endfor %}
+{%- endif %}
 {% include "quick-answers.njk" %}
   </article>
 

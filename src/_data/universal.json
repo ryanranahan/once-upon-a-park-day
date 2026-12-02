@@ -65,6 +65,46 @@
           "Free Universal Express Unlimited for everyone in the room (select rides at Universal Studios Florida and Islands of Adventure)",
           "Priority seating at select restaurants, booked through the concierge"
         ]
+      },
+      "photo": {
+        "src": "/images/resorts/portofino-bay/hero-1600.webp",
+        "small": "/images/resorts/portofino-bay/hero-800.webp",
+        "srcsetWebp": "/images/resorts/portofino-bay/hero-800.webp 800w, /images/resorts/portofino-bay/hero-1200.webp 1200w, /images/resorts/portofino-bay/hero-1600.webp 1600w, /images/resorts/portofino-bay/hero-2000.webp 2000w",
+        "srcsetAvif": "/images/resorts/portofino-bay/hero-800.avif 800w, /images/resorts/portofino-bay/hero-1200.avif 1200w, /images/resorts/portofino-bay/hero-1600.avif 1600w, /images/resorts/portofino-bay/hero-2000.avif 2000w",
+        "width": 1600,
+        "height": 1067,
+        "alt": "A guest room at Loews Portofino Bay Hotel, with a king bed, a sitting area by the window and patterned carpet.",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "photos": {
+        "hero": {
+          "src": "/images/resorts/portofino-bay/hero-1600.webp",
+          "fallback": "/images/resorts/portofino-bay/hero.jpg",
+          "width": 1600,
+          "height": 1067,
+          "alt": "A guest room at Loews Portofino Bay Hotel, with a king bed, a sitting area by the window and patterned carpet.",
+          "caption": "Photo: Ryan Ranahan"
+        },
+        "gallery": [
+          {
+            "src": "/images/resorts/portofino-bay/suite-door-1600.webp",
+            "srcsetWebp": "/images/resorts/portofino-bay/suite-door-800.webp 800w, /images/resorts/portofino-bay/suite-door-1200.webp 1200w, /images/resorts/portofino-bay/suite-door-1600.webp 1600w",
+            "srcsetAvif": "/images/resorts/portofino-bay/suite-door-800.avif 800w, /images/resorts/portofino-bay/suite-door-1200.avif 1200w, /images/resorts/portofino-bay/suite-door-1600.avif 1600w",
+            "width": 1600,
+            "height": 2399,
+            "alt": "A vault-style door marked Authorized Minions Only, opening into the kids' room of a themed suite at Loews Portofino Bay Hotel.",
+            "caption": "Photo: Ryan Ranahan"
+          },
+          {
+            "src": "/images/resorts/portofino-bay/kids-room-1600.webp",
+            "srcsetWebp": "/images/resorts/portofino-bay/kids-room-800.webp 800w, /images/resorts/portofino-bay/kids-room-1200.webp 1200w, /images/resorts/portofino-bay/kids-room-1600.webp 1600w",
+            "srcsetAvif": "/images/resorts/portofino-bay/kids-room-800.avif 800w, /images/resorts/portofino-bay/kids-room-1200.avif 1200w, /images/resorts/portofino-bay/kids-room-1600.avif 1600w",
+            "width": 1600,
+            "height": 1067,
+            "alt": "The kids' room in a Minions-themed suite at Loews Portofino Bay Hotel, with two pod-shaped twin beds and a wall mural.",
+            "caption": "Photo: Ryan Ranahan"
+          }
+        ]
       }
     },
     {
@@ -285,11 +325,60 @@
           "It's a big, busy property"
         ],
         "bestFor": "Budget-minded families."
+      },
+      "photo": {
+        "src": "/images/resorts/cabana-bay/hero-1600.webp",
+        "small": "/images/resorts/cabana-bay/hero-800.webp",
+        "srcsetWebp": "/images/resorts/cabana-bay/hero-800.webp 800w, /images/resorts/cabana-bay/hero-1200.webp 1200w, /images/resorts/cabana-bay/hero-1600.webp 1600w, /images/resorts/cabana-bay/hero-2000.webp 2000w",
+        "srcsetAvif": "/images/resorts/cabana-bay/hero-800.avif 800w, /images/resorts/cabana-bay/hero-1200.avif 1200w, /images/resorts/cabana-bay/hero-1600.avif 1600w, /images/resorts/cabana-bay/hero-2000.avif 2000w",
+        "width": 1600,
+        "height": 1067,
+        "alt": "The lobby bar at Universal's Cabana Bay Beach Resort, with a curved yellow-lit bar, hanging lights, bright lounge seating and a neon wall mosaic.",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "photos": {
+        "hero": {
+          "src": "/images/resorts/cabana-bay/hero-1600.webp",
+          "fallback": "/images/resorts/cabana-bay/hero.jpg",
+          "width": 1600,
+          "height": 1067,
+          "alt": "The lobby bar at Universal's Cabana Bay Beach Resort, with a curved yellow-lit bar, hanging lights, bright lounge seating and a neon wall mosaic.",
+          "caption": "Photo: Ryan Ranahan"
+        },
+        "gallery": [
+          {
+            "src": "/images/resorts/cabana-bay/room-1600.webp",
+            "srcsetWebp": "/images/resorts/cabana-bay/room-800.webp 800w, /images/resorts/cabana-bay/room-1200.webp 1200w, /images/resorts/cabana-bay/room-1600.webp 1600w",
+            "srcsetAvif": "/images/resorts/cabana-bay/room-800.avif 800w, /images/resorts/cabana-bay/room-1200.avif 1200w, /images/resorts/cabana-bay/room-1600.avif 1600w",
+            "width": 1600,
+            "height": 1067,
+            "alt": "A standard guest room at Universal's Cabana Bay Beach Resort, with two queen beds, orange headboards and a blue accent wall.",
+            "caption": "Photo: Ryan Ranahan"
+          },
+          {
+            "src": "/images/resorts/cabana-bay/bowling-1600.webp",
+            "srcsetWebp": "/images/resorts/cabana-bay/bowling-800.webp 800w, /images/resorts/cabana-bay/bowling-1200.webp 1200w, /images/resorts/cabana-bay/bowling-1600.webp 1600w",
+            "srcsetAvif": "/images/resorts/cabana-bay/bowling-800.avif 800w, /images/resorts/cabana-bay/bowling-1200.avif 1200w, /images/resorts/cabana-bay/bowling-1600.avif 1600w",
+            "width": 1600,
+            "height": 926,
+            "alt": "The bowling alley at Universal's Cabana Bay Beach Resort, with mid-century seating, colorful lanes and a wavy ceiling.",
+            "caption": "Photo: Ryan Ranahan"
+          },
+          {
+            "src": "/images/resorts/cabana-bay/lobby-1600.webp",
+            "srcsetWebp": "/images/resorts/cabana-bay/lobby-800.webp 800w, /images/resorts/cabana-bay/lobby-1200.webp 1200w, /images/resorts/cabana-bay/lobby-1600.webp 1600w",
+            "srcsetAvif": "/images/resorts/cabana-bay/lobby-800.avif 800w, /images/resorts/cabana-bay/lobby-1200.avif 1200w, /images/resorts/cabana-bay/lobby-1600.avif 1600w",
+            "width": 1600,
+            "height": 2399,
+            "alt": "The lobby atrium at Universal's Cabana Bay Beach Resort, with a ring of palm trees under a circular skylight and terrazzo floors.",
+            "caption": "Photo: Ryan Ranahan"
+          }
+        ]
       }
     },
     {
       "slug": "endless-summer-surfside",
-      "name": "Universal Endless Summer Resort – Surfside Inn and Suites",
+      "name": "Universal Endless Summer Resort \u2013 Surfside Inn and Suites",
       "short": "Surfside",
       "tier": "Value Inns & Suites",
       "theme": "A laid-back surf and beach theme at one of Universal's lowest prices.",
@@ -314,7 +403,7 @@
     },
     {
       "slug": "endless-summer-dockside",
-      "name": "Universal Endless Summer Resort – Dockside Inn and Suites",
+      "name": "Universal Endless Summer Resort \u2013 Dockside Inn and Suites",
       "short": "Dockside",
       "tier": "Value Inns & Suites",
       "theme": "Surfside's sister hotel, with the same beachy theme and value pricing.",
@@ -338,5 +427,16 @@
       }
     }
   ],
-  "photoKey": "uo"
+  "photoKey": "uo",
+  "hero": {
+    "src": "/images/resorts/cabana-bay/hero-1200.webp",
+    "srcset": "/images/resorts/cabana-bay/hero-800.webp 800w, /images/resorts/cabana-bay/hero-1200.webp 1200w, /images/resorts/cabana-bay/hero-1600.webp 1600w, /images/resorts/cabana-bay/hero-2000.webp 2000w",
+    "srcsetWebp": "/images/resorts/cabana-bay/hero-800.webp 800w, /images/resorts/cabana-bay/hero-1200.webp 1200w, /images/resorts/cabana-bay/hero-1600.webp 1600w, /images/resorts/cabana-bay/hero-2000.webp 2000w",
+    "srcsetAvif": "/images/resorts/cabana-bay/hero-800.avif 800w, /images/resorts/cabana-bay/hero-1200.avif 1200w, /images/resorts/cabana-bay/hero-1600.avif 1600w, /images/resorts/cabana-bay/hero-2000.avif 2000w",
+    "width": 1200,
+    "height": 800,
+    "alt": "The lobby bar at Universal's Cabana Bay Beach Resort, with a curved yellow-lit bar, hanging lights, bright lounge seating and a neon wall mosaic.",
+    "caption": "Photo: Ryan Ranahan",
+    "preload": "<link rel=\"preload\" as=\"image\" type=\"image/avif\" href=\"/images/resorts/cabana-bay/hero-1200.avif\" imagesrcset=\"/images/resorts/cabana-bay/hero-800.avif 800w, /images/resorts/cabana-bay/hero-1200.avif 1200w, /images/resorts/cabana-bay/hero-1600.avif 1600w, /images/resorts/cabana-bay/hero-2000.avif 2000w\" imagesizes=\"(max-width: 820px) 100vw, 540px\" fetchpriority=\"high\">"
+  }
 }

@@ -474,21 +474,28 @@
     "retired": "Replaced by Ryan's own photo in December 2026"
   },
   "uo/portofino-bay": {
-    "src": "/images/commons/uo-portofino-bay-1600.jpg",
-    "small": "/images/commons/uo-portofino-bay-800.jpg",
+    "src": "/images/resorts/portofino-bay/hero-1600.webp",
+    "small": "/images/resorts/portofino-bay/hero-800.webp",
+    "srcsetWebp": "/images/resorts/portofino-bay/hero-800.webp 800w, /images/resorts/portofino-bay/hero-1200.webp 1200w, /images/resorts/portofino-bay/hero-1600.webp 1600w, /images/resorts/portofino-bay/hero-2000.webp 2000w",
+    "srcsetAvif": "/images/resorts/portofino-bay/hero-800.avif 800w, /images/resorts/portofino-bay/hero-1200.avif 1200w, /images/resorts/portofino-bay/hero-1600.avif 1600w, /images/resorts/portofino-bay/hero-2000.avif 2000w",
     "width": 1600,
     "height": 1067,
-    "alt": "Colorful Italian-style buildings along the harbor at Loews Portofino Bay Hotel",
-    "credit": {
-      "author": "Miosotis Jade",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Portofino_Bay_Hotel.JPG",
-      "file": "File:Portofino Bay Hotel.JPG",
-      "changes": "cropped and resized"
-    },
+    "alt": "A guest room at Loews Portofino Bay Hotel, with a king bed, a sitting area by the window and patterned carpet.",
+    "caption": "Photo: Ryan Ranahan",
     "place": "Loews Portofino Bay Hotel",
-    "page": "/universal-orlando/hotels/portofino-bay/"
+    "page": "/universal-orlando/hotels/portofino-bay/",
+    "replacedCommons": {
+      "src": "/images/commons/uo-portofino-bay-1600.jpg",
+      "credit": {
+        "author": "Miosotis Jade",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Portofino_Bay_Hotel.JPG",
+        "file": "File:Portofino Bay Hotel.JPG",
+        "changes": "cropped and resized"
+      },
+      "retired": "Replaced by Ryan's own photo in December 2026"
+    }
   },
   "uo/royal-pacific": {
     "src": "/images/commons/uo-royal-pacific-1600.jpg",
@@ -559,21 +566,28 @@
     "page": "/universal-orlando/hotels/aventura/"
   },
   "uo/cabana-bay": {
-    "src": "/images/commons/uo-cabana-bay-1600.jpg",
-    "small": "/images/commons/uo-cabana-bay-800.jpg",
+    "src": "/images/resorts/cabana-bay/hero-1600.webp",
+    "small": "/images/resorts/cabana-bay/hero-800.webp",
+    "srcsetWebp": "/images/resorts/cabana-bay/hero-800.webp 800w, /images/resorts/cabana-bay/hero-1200.webp 1200w, /images/resorts/cabana-bay/hero-1600.webp 1600w, /images/resorts/cabana-bay/hero-2000.webp 2000w",
+    "srcsetAvif": "/images/resorts/cabana-bay/hero-800.avif 800w, /images/resorts/cabana-bay/hero-1200.avif 1200w, /images/resorts/cabana-bay/hero-1600.avif 1600w, /images/resorts/cabana-bay/hero-2000.avif 2000w",
     "width": 1600,
     "height": 1067,
-    "alt": "The retro-styled pool deck and colorful room buildings at Universal Cabana Bay Beach Resort",
-    "credit": {
-      "author": "cvorobek",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Universal%27s_Cabana_Bay_Beach_Resort_-_51236115272.png",
-      "file": "File:Universal's Cabana Bay Beach Resort - 51236115272.png",
-      "changes": "cropped and resized"
-    },
-    "place": "Universal Cabana Bay Beach Resort",
-    "page": "/universal-orlando/hotels/cabana-bay/"
+    "alt": "The lobby bar at Universal's Cabana Bay Beach Resort, with a curved yellow-lit bar, hanging lights, bright lounge seating and a neon wall mosaic.",
+    "caption": "Photo: Ryan Ranahan",
+    "place": "Universal's Cabana Bay Beach Resort",
+    "page": "/universal-orlando/hotels/cabana-bay/",
+    "replacedCommons": {
+      "src": "/images/commons/uo-cabana-bay-1600.jpg",
+      "credit": {
+        "author": "cvorobek",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Universal%27s_Cabana_Bay_Beach_Resort_-_51236115272.png",
+        "file": "File:Universal's Cabana Bay Beach Resort - 51236115272.png",
+        "changes": "cropped and resized"
+      },
+      "retired": "Replaced by Ryan's own photo in December 2026"
+    }
   },
   "ship/disney-wonder": {
     "src": "/images/commons/ship-disney-wonder-1600.jpg",
@@ -797,7 +811,8 @@
       "changes": "cropped and resized"
     },
     "place": "Holidays at Disneyland 2026: Dates, Highlights and a Hotel Offer",
-    "page": "/blog/disneyland-holidays-2026/"
+    "page": "/blog/disneyland-holidays-2026/",
+    "retired": "Replaced by Ryan's own photo in December 2026"
   },
   "blog/santa": {
     "src": "/images/commons/blog-santa-1600.jpg",
