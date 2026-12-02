@@ -49,6 +49,7 @@ p{margin:0}
 /* Hero */
 .hero{background:var(--blue);color:var(--white);position:relative;overflow:hidden}
 .home-hero-photo{position:absolute;inset:0}
+.home-hero-photo picture{display:block;width:100%;height:100%}
 .home-hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 42%;max-width:none}
 .home-hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,rgba(14,27,54,.92) 0%,rgba(14,27,54,.82) 40%,rgba(14,27,54,.5) 72%,rgba(14,27,54,.4) 100%)}
 .hero-row{position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:center;gap:48px;padding-top:64px;padding-bottom:72px}
@@ -79,6 +80,7 @@ p{margin:0}
 .step p{color:var(--muted);margin-top:6px}
 .step small{display:block;font-size:15px;color:var(--muted);margin-top:6px}
 .topic{overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:var(--navy)}
+.topic picture{display:block}
 .topic img{width:100%;height:170px;object-fit:cover}
 .topic span{padding:20px 20px 0;font-family:var(--display);font-weight:600;font-size:23px}
 .topic small{padding:4px 20px 20px;font-size:17px;color:var(--muted)}
@@ -88,7 +90,8 @@ p{margin:0}
 .latest-main{flex:2 1 520px;display:flex;flex-direction:column;gap:20px;align-items:flex-start}
 .latest-side{flex:1 1 300px;display:flex;flex-direction:column;gap:20px}
 .post{display:flex;gap:20px;padding:18px;width:100%}
-.post img{flex:0 0 170px;width:170px;height:120px;object-fit:cover;border-radius:14px}
+.post picture{flex:0 0 170px;width:170px;height:120px;display:block}
+.post img{width:100%;height:100%;object-fit:cover;border-radius:14px}
 .post h3{font-weight:600;font-size:23px;line-height:1.2;margin:6px 0}
 .post h3 a{color:var(--navy);text-decoration:none}
 .post .meta{font-size:15px;color:var(--muted)}
@@ -157,7 +160,8 @@ p{margin:0}
   .topic small{font-size:14px;padding:4px 12px 12px}
   .latest-row{gap:20px}
   .post{gap:12px;padding:12px}
-  .post img{flex-basis:92px;width:92px;height:92px;border-radius:12px}
+  .post picture{flex-basis:92px;width:92px;height:92px}
+  .post img{border-radius:12px}
   .post h3{font-size:18px;margin:4px 0}
   .deal .btn{width:100%}
   .about{padding:20px;border-radius:18px}

@@ -107,7 +107,7 @@ Each resort guide covers who the hotel suits, rooms, pools, dining, getting to t
 - [This week at Disney: a union vote, Piston Peak, and EPCOT](https://once-upon-a-park-day.pages.dev/blog/this-week-at-disney/) (2026-11-23): Craft Maintenance Council members rejected Disney's second contract offer 735 to 231, the first walls are up at Piston Peak, two EPCOT restaurants changed menus, and new merchandise arrived at both coasts.
 - [Very Merrytime cruises: a first-timer's holiday guide](https://once-upon-a-park-day.pages.dev/blog/very-merrytime-cruises-guide/) (2026-11-23): Very Merrytime is Disney Cruise Line's holiday theme on select November and December sailings. Here's what's on board and how to pick one.
 - [Where to Meet Santa at Disney World in 2026](https://once-upon-a-park-day.pages.dev/blog/where-to-meet-santa-disney-world-2026/) (2026-11-23): Santa is at all four Disney World parks and Disney Springs this year. Here's where to find him, the dates for each spot, and how to plan the visit.
-- [Welcome to Once Upon A Park Day](https://once-upon-a-park-day.pages.dev/blog/welcome/) (2026-11-22): Why this site exists and what's coming first.
+- [Welcome to Once Upon A Park Day](https://once-upon-a-park-day.pages.dev/blog/welcome/) (2026-11-22): I'm Ryan Ranahan. I built this site to help first-time visitors understand Disney resorts, ships, and the decisions that actually matter for a vacation budget.
 
 ## Optional
 
