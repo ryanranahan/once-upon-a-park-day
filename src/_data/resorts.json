@@ -40,7 +40,145 @@
         "value": "Fantasia Pool is the main pool, with a kiddie pool nearby. Duck Pond Pool is the second pool, officially listed at 105,438 gallons."
       }
     ],
-    "heads": "Official pages say guest rooms at All-Star Movies are under planned refurbishment through January 2027. Guests may see or hear construction and may need to use alternate paths. The resort remains open."
+    "heads": "Official pages say guest rooms at All-Star Movies are under planned refurbishment through January 2027. Guests may see or hear construction and may need to use alternate paths. The resort remains open.",
+    "photo": {
+      "src": "/images/resorts/all-star-movies/lobby.webp",
+      "small": "/images/resorts/all-star-movies/lobby-800.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": "The bright main lobby with a checkered floor, a decorated Christmas tree, wreaths along the wall and the check-in desks on the left",
+      "caption": "Photo: Ryan Ranahan"
+    },
+    "photos": {
+      "hero": {
+        "src": "/images/resorts/all-star-movies/lobby.webp",
+        "small": "/images/resorts/all-star-movies/lobby-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "The bright main lobby with a checkered floor, a decorated Christmas tree, wreaths along the wall and the check-in desks on the left",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "cloudWall": {
+        "src": "/images/resorts/all-star-movies/cloud-wall.webp",
+        "small": "/images/resorts/all-star-movies/cloud-wall-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A tall wall painted with Andy's blue-sky cloud wallpaper next to a Toy Story building with sheriff-star decorations",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "hockeyRink": {
+        "src": "/images/resorts/all-star-movies/hockey-rink.webp",
+        "small": "/images/resorts/all-star-movies/hockey-rink-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A red-railed hockey rink with cut-out hockey players behind the glass, with pool umbrellas beyond",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "hydrant": {
+        "src": "/images/resorts/all-star-movies/hydrant.webp",
+        "small": "/images/resorts/all-star-movies/hydrant-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "A giant yellow fire hydrant on a grassy mound in front of a 101 Dalmatians building",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "fantasiaPool": {
+        "src": "/images/resorts/all-star-movies/fantasia-pool.webp",
+        "small": "/images/resorts/all-star-movies/fantasia-pool-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Fantasia Pool with red umbrellas and lounge chairs, framed by red curtains and a steel screen frame, with palm trees and buildings behind",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "duckPondPool": {
+        "src": "/images/resorts/all-star-movies/duck-pond-pool.webp",
+        "small": "/images/resorts/all-star-movies/duck-pond-pool-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "The Duck Pond Pool with a ladder into the water, red umbrellas and lounge chairs and colorful resort buildings beyond",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "splashArea": {
+        "src": "/images/resorts/all-star-movies/splash-area.webp",
+        "small": "/images/resorts/all-star-movies/splash-area-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A shallow kids' splash area with blue ice-shaped sculptures, with the Fantasia book and resort buildings behind",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "playground": {
+        "src": "/images/resorts/all-star-movies/playground.webp",
+        "small": "/images/resorts/all-star-movies/playground-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "A wooden playground with green towers and slides, half-hidden by tall pine trees and palmettos",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "arcade": {
+        "src": "/images/resorts/all-star-movies/arcade.webp",
+        "small": "/images/resorts/all-star-movies/arcade-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "The entrance to the Reel Fun Arcade, with a film-reel sign over open glass doors and arcade games inside",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "arcadeGames": {
+        "src": "/images/resorts/all-star-movies/arcade-games.webp",
+        "small": "/images/resorts/all-star-movies/arcade-games-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Racing and motorcycle arcade games under a dark wall painted with stars",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "foodCourt": {
+        "src": "/images/resorts/all-star-movies/food-court.webp",
+        "small": "/images/resorts/all-star-movies/food-court-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "The World Premiere Food Court's blue building with yellow awnings, glass doors and patio tables",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "foodCourtSeating": {
+        "src": "/images/resorts/all-star-movies/food-court-seating.webp",
+        "small": "/images/resorts/all-star-movies/food-court-seating-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Rows of wooden tables and metal chairs in the food court, with retro booths and the Silver Screen Spirits sign at the back",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "foodCourtCounters": {
+        "src": "/images/resorts/all-star-movies/food-court-counters.webp",
+        "small": "/images/resorts/all-star-movies/food-court-counters-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "The food court's ordering area, with the Lyric counter and its Allergy Requests Order Here sign on the left and the Grand and Roxy counters behind",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "glutenFreePizza": {
+        "src": "/images/resorts/all-star-movies/gluten-free-pizza.webp",
+        "small": "/images/resorts/all-star-movies/gluten-free-pizza-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "A gluten-free cheese pizza cut into slices in an open takeout box",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "silverScreenSpirits": {
+        "src": "/images/resorts/all-star-movies/silver-screen-spirits.webp",
+        "small": "/images/resorts/all-star-movies/silver-screen-spirits-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "The Silver Screen Spirits pool bar with a marquee sign, yellow awning and a row of bar stools, under tall palm trees",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "reelSpot": {
+        "src": "/images/resorts/all-star-movies/reel-spot.webp",
+        "small": "/images/resorts/all-star-movies/reel-spot-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "The Reel Spot, a covered outdoor pavilion with a green sign, tables and chairs, behind landscaped plants",
+        "caption": "Photo: Ryan Ranahan"
+      }
+    }
   },
   {
     "slug": "all-star-music",
@@ -82,7 +220,169 @@
         "label": "Pools",
         "value": "Calypso Pool is the main pool, officially listed at 251,418 gallons, with a kiddie pool behind Melody Hall. Piano Pool is the quieter leisure pool, listed at 106,036 gallons."
       }
-    ]
+    ],
+    "photo": {
+      "src": "/images/resorts/all-star-music/hero.webp",
+      "small": "/images/resorts/all-star-music/hero-800.webp",
+      "width": 1600,
+      "height": 1067,
+      "alt": "A black 1957 Chevy parked in front of a giant jukebox arch, with guitars and pink and blue Rock Inn buildings behind it",
+      "caption": "Photo: Ryan Ranahan"
+    },
+    "photos": {
+      "hero": {
+        "src": "/images/resorts/all-star-music/hero.webp",
+        "small": "/images/resorts/all-star-music/hero-800.webp",
+        "width": 1600,
+        "height": 1067,
+        "alt": "A black 1957 Chevy parked in front of a giant jukebox arch, with guitars and pink and blue Rock Inn buildings behind it",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "rockInn": {
+        "src": "/images/resorts/all-star-music/rock-inn.webp",
+        "small": "/images/resorts/all-star-music/rock-inn-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A three-story Rock Inn building with a pink and black checkerboard roof and music notes along the blue and pink railings",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "jazzInn": {
+        "src": "/images/resorts/all-star-music/jazz-inn.webp",
+        "small": "/images/resorts/all-star-music/jazz-inn-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A Jazz Inn building topped by a giant trumpet and saxophone, with blue Adirondack chairs on the lawn",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "pinkGuitar": {
+        "src": "/images/resorts/all-star-music/pink-guitar.webp",
+        "small": "/images/resorts/all-star-music/pink-guitar-800.webp",
+        "width": 1600,
+        "height": 1067,
+        "alt": "A giant pink electric guitar standing on the lawn outside a Rock Inn building",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "guitars": {
+        "src": "/images/resorts/all-star-music/guitars.webp",
+        "small": "/images/resorts/all-star-music/guitars-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Two giant electric guitars and tall microphone-shaped lamps on the lawn in front of Rock Inn",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "speakers": {
+        "src": "/images/resorts/all-star-music/speakers.webp",
+        "small": "/images/resorts/all-star-music/speakers-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A walkway between two blue buildings shaped like giant speakers",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "speakersWide": {
+        "src": "/images/resorts/all-star-music/speakers-wide.webp",
+        "small": "/images/resorts/all-star-music/speakers-wide-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Two blue speaker-shaped buildings framing a Rock Inn courtyard with giant guitars and a jukebox",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "fountainWalk": {
+        "src": "/images/resorts/all-star-music/fountain-walk.webp",
+        "small": "/images/resorts/all-star-music/fountain-walk-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A wide walkway lined with magnolia trees leading to a fountain",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "jazzInnArch": {
+        "src": "/images/resorts/all-star-music/jazz-inn-arch.webp",
+        "small": "/images/resorts/all-star-music/jazz-inn-arch-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "The Jazz Inn sign arching over a path, with a giant drum kit on the building behind it",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "fountain": {
+        "src": "/images/resorts/all-star-music/fountain.webp",
+        "small": "/images/resorts/all-star-music/fountain-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "A tiered stone fountain in front of a building with a giant trumpet on the roof",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "starPool": {
+        "src": "/images/resorts/all-star-music/star-pool.webp",
+        "small": "/images/resorts/all-star-music/star-pool-800.webp",
+        "width": 1600,
+        "height": 1067,
+        "alt": "A wide pool deck with red umbrellas and a large silver star on a red and white building behind the water",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "calypsoMaracas": {
+        "src": "/images/resorts/all-star-music/calypso-maracas.webp",
+        "small": "/images/resorts/all-star-music/calypso-maracas-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Two giant yellow maracas next to a green Calypso building with red umbrellas below",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "calypsoPool": {
+        "src": "/images/resorts/all-star-music/calypso-pool.webp",
+        "small": "/images/resorts/all-star-music/calypso-pool-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "The pool in front of the colorful Calypso building, with its name across the front",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "playground": {
+        "src": "/images/resorts/all-star-music/playground.webp",
+        "small": "/images/resorts/all-star-music/playground-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A small fenced playground with slides and a climbing structure, and a Music Playground sign for ages 2 to 12",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "calypsoBuilding": {
+        "src": "/images/resorts/all-star-music/calypso-building.webp",
+        "small": "/images/resorts/all-star-music/calypso-building-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A bright green Calypso building with parrots and music notes on its orange railings",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "arcadeSign": {
+        "src": "/images/resorts/all-star-music/arcade-sign.webp",
+        "small": "/images/resorts/all-star-music/arcade-sign-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "The Note'able Games sign, shaped like music notes, on a bright red wall",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "arcade": {
+        "src": "/images/resorts/all-star-music/arcade.webp",
+        "small": "/images/resorts/all-star-music/arcade-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "A row of motorcycle and truck racing arcade games on a teal patterned carpet",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "foodCourt": {
+        "src": "/images/resorts/all-star-music/food-court.webp",
+        "small": "/images/resorts/all-star-music/food-court-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "The Intermission Food Court sign under a skylight, with red music notes painted on the wall above",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "foodCourtInside": {
+        "src": "/images/resorts/all-star-music/food-court-inside.webp",
+        "small": "/images/resorts/all-star-music/food-court-inside-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Inside the food court: a long curved counter with menu screens, a coffee bar and a market area",
+        "caption": "Photo: Ryan Ranahan"
+      }
+    }
   },
   {
     "slug": "all-star-sports",
@@ -124,7 +424,153 @@
         "label": "Pools",
         "value": "Surfboard Bay Pool is the main pool, officially listed at 242,471 gallons, with a kiddie pool behind Stadium Hall. Grand Slam Pool is the second pool."
       }
-    ]
+    ],
+    "photo": {
+      "src": "/images/resorts/all-star-sports/football.webp",
+      "small": "/images/resorts/all-star-sports/football-800.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": "Football-themed buildings with giant footballs and a helmet, seen past hedges and a lawn on a cloudy day",
+      "caption": "Photo: Ryan Ranahan"
+    },
+    "photos": {
+      "hero": {
+        "src": "/images/resorts/all-star-sports/football.webp",
+        "small": "/images/resorts/all-star-sports/football-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Football-themed buildings with giant footballs and a helmet, seen past hedges and a lawn on a cloudy day",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "surf": {
+        "src": "/images/resorts/all-star-sports/surf.webp",
+        "small": "/images/resorts/all-star-sports/surf-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "The surf-themed building lit up at night, with blue wave shapes along the roofline, palm trees and pool umbrellas beyond a grassy berm",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "tennisCan": {
+        "src": "/images/resorts/all-star-sports/tennis-can.webp",
+        "small": "/images/resorts/all-star-sports/tennis-can-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A giant tennis-ball can, taller than the three-story building beside it, lit up at night next to a Center Court building marked 4",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "vanity": {
+        "src": "/images/resorts/all-star-sports/vanity.webp",
+        "small": "/images/resorts/all-star-sports/vanity-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A white sink and lit mirror with a magnifying mirror in a standard room, beside an open sliding door to the bathroom",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "shower": {
+        "src": "/images/resorts/all-star-sports/shower.webp",
+        "small": "/images/resorts/all-star-sports/shower-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "The white-tiled shower over the tub, with a recessed niche and wall-mounted bottles of shampoo, conditioner and body wash",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "tub": {
+        "src": "/images/resorts/all-star-sports/tub.webp",
+        "small": "/images/resorts/all-star-sports/tub-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A bathtub with a frosted-glass sliding door, white tiles, a green accent wall, towels and a toilet",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "surfboardBayPool": {
+        "src": "/images/resorts/all-star-sports/surfboard-bay-pool.webp",
+        "small": "/images/resorts/all-star-sports/surfboard-bay-pool-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Surfboard Bay Pool with blue umbrellas and lounge chairs behind a teal fence and flowering shrubs, with palm trees and the surf buildings beyond",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "arcadeSign": {
+        "src": "/images/resorts/all-star-sports/arcade-sign.webp",
+        "small": "/images/resorts/all-star-sports/arcade-sign-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "A Game Point Arcade sign in a retro dot-matrix style on a blue wall",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "arcade": {
+        "src": "/images/resorts/all-star-sports/arcade.webp",
+        "small": "/images/resorts/all-star-sports/arcade-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Neon-lit ball-rolling lanes and basketball hoop games in the Game Point Arcade",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "endZone": {
+        "src": "/images/resorts/all-star-sports/end-zone-food-court.webp",
+        "small": "/images/resorts/all-star-sports/end-zone-food-court-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "The End Zone Food Court sign over the entrance, under a glass roof, with stadium lights and fireworks painted on the wall",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "chessView": {
+        "src": "/images/resorts/all-star-sports/food-court-chess-view.webp",
+        "small": "/images/resorts/all-star-sports/food-court-chess-view-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A small table and chairs by a window looking out on giant chess pieces and red Adirondack chairs on the plaza",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "chickenParm": {
+        "src": "/images/resorts/all-star-sports/chicken-parm.webp",
+        "small": "/images/resorts/all-star-sports/chicken-parm-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Chicken parmesan with melted mozzarella over rotini pasta with a garlic breadstick, in a paper bowl",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "chickenParmToGo": {
+        "src": "/images/resorts/all-star-sports/chicken-parm-to-go.webp",
+        "small": "/images/resorts/all-star-sports/chicken-parm-to-go-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "A to-go container of chicken parm and a breadstick next to a cup of marinara and plastic cutlery on a table",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "allergyCounter": {
+        "src": "/images/resorts/all-star-sports/allergy-counter.webp",
+        "small": "/images/resorts/all-star-sports/allergy-counter-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "A sign reading Allergy Requests Order Here, with a fork-in-a-triangle icon, hanging over a food court counter",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "allergySticker": {
+        "src": "/images/resorts/all-star-sports/allergy-sticker.webp",
+        "small": "/images/resorts/all-star-sports/allergy-sticker-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "A purple Requested to be made without sticker on a to-go lid, with the gluten and wheat box checked and the item written in marker",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "sesameChicken": {
+        "src": "/images/resorts/all-star-sports/sesame-chicken.webp",
+        "small": "/images/resorts/all-star-sports/sesame-chicken-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "A bowl of sesame chicken with red peppers and onions over white rice",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "chickenAlfredo": {
+        "src": "/images/resorts/all-star-sports/chicken-alfredo.webp",
+        "small": "/images/resorts/all-star-sports/chicken-alfredo-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Breaded chicken topped with melted cheese and herbs over Alfredo pasta in a paper bowl",
+        "caption": "Photo: Ryan Ranahan"
+      }
+    }
   },
   {
     "slug": "pop-century",
@@ -176,7 +622,7 @@
         "value": "Three pools: the flower-shaped Hippy Dippy Pool with a kiddie splash area, plus the smaller Bowling and Computer pools. No hot tubs."
       }
     ],
-    "heads": "The Skyliner is closed Jan 24–30, 2027 (buses fill in), and on EPCOT Extended Evening Hours nights the Skyliner route to Pop Century stops running early.",
+    "heads": "The Skyliner is closed Jan 24\u201330, 2027 (buses fill in), and on EPCOT Extended Evening Hours nights the Skyliner route to Pop Century stops running early.",
     "photos": {
       "hero": {
         "src": "/images/resorts/pop-century/hero.webp",
@@ -235,7 +681,7 @@
         "value": "Three pools: the Big Blue Pool in the Finding Nemo courtyard, which Disney calls the largest hotel pool at Walt Disney World, plus the Cozy Cone Pool in the Cars courtyard and the Flippin' Fins Pool in the Little Mermaid courtyard."
       }
     ],
-    "heads": "The Skyliner is closed Jan 24–30, 2027 (buses fill in), and on EPCOT Extended Evening Hours nights the Skyliner route to Art of Animation stops running early.",
+    "heads": "The Skyliner is closed Jan 24\u201330, 2027 (buses fill in), and on EPCOT Extended Evening Hours nights the Skyliner route to Art of Animation stops running early.",
     "photos": {
       "hero": {
         "src": "/images/resorts/art-of-animation/hero.webp",
@@ -272,7 +718,7 @@
       },
       {
         "label": "Getting to the parks",
-        "value": "Skyliner gondolas to EPCOT, Hollywood Studios, and Pop Century / Art of Animation. Buses to Magic Kingdom, Animal Kingdom, the water parks and Disney Springs. Official pages say the Skyliner is closed January 24–30, 2027, and January 24–February 2, 2028, with buses filling in."
+        "value": "Skyliner gondolas to EPCOT, Hollywood Studios, and Pop Century / Art of Animation. Buses to Magic Kingdom, Animal Kingdom, the water parks and Disney Springs. Official pages say the Skyliner is closed January 24\u201330, 2027, and January 24\u2013February 2, 2028, with buses filling in."
       },
       {
         "label": "Room size",
@@ -327,7 +773,7 @@
       },
       {
         "label": "Food",
-        "value": "Toledo – Tapas, Steak & Seafood in the Tower, plus Maya Grill, Rix Sports Bar & Grill, Three Bridges Bar & Grill and Café Rix."
+        "value": "Toledo \u2013 Tapas, Steak & Seafood in the Tower, plus Maya Grill, Rix Sports Bar & Grill, Three Bridges Bar & Grill and Caf\u00e9 Rix."
       },
       {
         "label": "Pools",
@@ -338,7 +784,7 @@
   },
   {
     "slug": "port-orleans-french-quarter",
-    "name": "Disney's Port Orleans Resort – French Quarter",
+    "name": "Disney's Port Orleans Resort \u2013 French Quarter",
     "short": "Port Orleans French Quarter",
     "tier": "Moderate",
     "area": "Disney Springs area",
@@ -367,22 +813,22 @@
       },
       {
         "label": "Best for",
-        "value": "People who want a smaller Moderate with a boat to Disney Springs. A weaker pick if you need a fifth (child) sleeper or a Royal Guest Room — those are on the Riverside side."
+        "value": "People who want a smaller Moderate with a boat to Disney Springs. A weaker pick if you need a fifth (child) sleeper or a Royal Guest Room: those are on the Riverside side."
       },
       {
         "label": "Food",
-        "value": "Sassagoula Floatworks and Food Factory is the food court. Scat Cat's Club – Café is scheduled to reopen in December 2026; the Lounge is scheduled to reopen in January 2027."
+        "value": "Sassagoula Floatworks and Food Factory is the food court. Scat Cat's Club \u2013 Caf\u00e9 is scheduled to reopen in December 2026; the Lounge is scheduled to reopen in January 2027."
       },
       {
         "label": "Pools",
         "value": "Doubloon Lagoon is the main pool, with the 51-foot Scales sea-serpent slide. Guests can also use Ol' Man Island at Port Orleans Riverside."
       }
     ],
-    "heads": "Official pages say Scat Cat's Club – Café and Scat Cat's Club – Lounge closed for refurbishment beginning October 6, 2026. The café is expected to reopen in December 2026, and the lounge in January 2027."
+    "heads": "Official pages say Scat Cat's Club \u2013 Caf\u00e9 and Scat Cat's Club \u2013 Lounge closed for refurbishment beginning October 6, 2026. The caf\u00e9 is expected to reopen in December 2026, and the lounge in January 2027."
   },
   {
     "slug": "port-orleans-riverside",
-    "name": "Disney's Port Orleans Resort – Riverside",
+    "name": "Disney's Port Orleans Resort \u2013 Riverside",
     "short": "Port Orleans Riverside",
     "tier": "Moderate",
     "area": "Disney Springs area",
@@ -524,7 +970,7 @@
         "value": "Stormalong Bay is the shared main pool. There are also 3 leisure pools, including one at Beach Club Villas."
       }
     ],
-    "heads": "Official pages say Beach Club will have visible exterior maintenance through late 2027, which may impact some views and, at times, require alternate paths during daytime hours. The Skyliner is also closed January 24–30, 2027, and January 24–February 2, 2028, with buses filling in."
+    "heads": "Official pages say Beach Club will have visible exterior maintenance through late 2027, which may impact some views and, at times, require alternate paths during daytime hours. The Skyliner is also closed January 24\u201330, 2027, and January 24\u2013February 2, 2028, with buses filling in."
   },
   {
     "slug": "boardwalk-inn",
@@ -690,7 +1136,7 @@
       },
       {
         "label": "Food",
-        "value": "This is one of the biggest dining resorts on property. 1900 Park Fare is the character buffet for breakfast and dinner. Grand Floridian Cafe, Cítricos, Narcoossee's and Victoria & Albert's are table service. Gasparilla Island Grill is the quick-service spot, and Enchanted Rose and Garden View Lounge are the lounges."
+        "value": "This is one of the biggest dining resorts on property. 1900 Park Fare is the character buffet for breakfast and dinner. Grand Floridian Cafe, C\u00edtricos, Narcoossee's and Victoria & Albert's are table service. Gasparilla Island Grill is the quick-service spot, and Enchanted Rose and Garden View Lounge are the lounges."
       },
       {
         "label": "Pools",
@@ -742,6 +1188,70 @@
       "view": {
         "src": "/images/resorts/grand-floridian/view.webp",
         "alt": "Sunrise over the Seven Seas Lagoon from the Grand Floridian shoreline, looking toward the Contemporary, with a porch at right.",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "lobby": {
+        "src": "/images/resorts/grand-floridian/lobby.webp",
+        "small": "/images/resorts/grand-floridian/lobby-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "The Grand Floridian's five-story lobby from an upper floor, with a tall Christmas tree, chandeliers and white balconies hung with garland",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "lobbyTree": {
+        "src": "/images/resorts/grand-floridian/lobby-tree.webp",
+        "small": "/images/resorts/grand-floridian/lobby-tree-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "The Christmas tree in the middle of the Grand Floridian lobby, under the glass domes of the ceiling",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "lobbyFloor": {
+        "src": "/images/resorts/grand-floridian/lobby-floor.webp",
+        "small": "/images/resorts/grand-floridian/lobby-floor-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "The inlaid marble floor of the Grand Floridian lobby, with Christmas trees and a chandelier behind it",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "lobbyFromAbove": {
+        "src": "/images/resorts/grand-floridian/lobby-from-above.webp",
+        "small": "/images/resorts/grand-floridian/lobby-from-above-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "The Grand Floridian lobby seen from an upper balcony, with the giant Christmas tree beside the wooden gazebo and guests on the flowered carpet below",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "lobbyChandelier": {
+        "src": "/images/resorts/grand-floridian/lobby-chandelier.webp",
+        "small": "/images/resorts/grand-floridian/lobby-chandelier-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "A crystal chandelier hanging over the Grand Floridian lobby, with garland on the white balconies and Christmas trees and sofas below",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "splashArea": {
+        "src": "/images/resorts/grand-floridian/splash-area.webp",
+        "small": "/images/resorts/grand-floridian/splash-area-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A splash area with a small waterslide and a big teapot fountain beside the pool, with palm trees and resort buildings behind it",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "enchantedRose": {
+        "src": "/images/resorts/grand-floridian/enchanted-rose.webp",
+        "small": "/images/resorts/grand-floridian/enchanted-rose-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "The gold Enchanted Rose sign set in a round window, with a rose in the lettering",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "mainBuilding": {
+        "src": "/images/resorts/grand-floridian/main-building.webp",
+        "small": "/images/resorts/grand-floridian/main-building-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "The Grand Floridian's main building, with its red turret and rows of white windows, under a cloudy blue sky",
         "caption": "Photo: Ryan Ranahan"
       }
     }
@@ -960,7 +1470,7 @@
       },
       {
         "label": "Best for",
-        "value": "Families who want a walk or monorail to Magic Kingdom plus a kitchen, especially if a Theme Park View matters. A weaker pick if you need a fifth bed in a studio — Contemporary hotel rooms often sleep five, and these studios do not."
+        "value": "Families who want a walk or monorail to Magic Kingdom plus a kitchen, especially if a Theme Park View matters. A weaker pick if you need a fifth bed in a studio. Contemporary hotel rooms often sleep five, and these studios do not."
       },
       {
         "label": "Food",
@@ -1004,7 +1514,7 @@
       },
       {
         "label": "Best for",
-        "value": "Families who need a fifth bed in a studio at Wilderness Lodge — Copper Creek studios are listed as sleeping four. A weaker pick if you need a Grand Villa, a cabin, or a fifth bed in a one-bedroom."
+        "value": "Families who need a fifth bed in a studio at Wilderness Lodge. Copper Creek studios are listed as sleeping four. A weaker pick if you need a Grand Villa, a cabin, or a fifth bed in a one-bedroom."
       },
       {
         "label": "Food",
@@ -1102,7 +1612,7 @@
       },
       {
         "label": "Getting to the parks",
-        "value": "Sassagoula River Cruise boat to Disney Springs — not a Friendship boat to EPCOT or Hollywood Studios. Buses to all four parks, the water parks and Disney Springs."
+        "value": "Sassagoula River Cruise boat to Disney Springs. Not a Friendship boat to EPCOT or Hollywood Studios. Buses to all four parks, the water parks and Disney Springs."
       },
       {
         "label": "Room size",
@@ -1146,7 +1656,7 @@
       },
       {
         "label": "Getting to the parks",
-        "value": "Walking path and Sassagoula River Cruise boat to Disney Springs — not a Friendship boat to EPCOT or Hollywood Studios. Buses to all four parks, the water parks and Disney Springs."
+        "value": "Walking path and Sassagoula River Cruise boat to Disney Springs. Not a Friendship boat to EPCOT or Hollywood Studios. Buses to all four parks, the water parks and Disney Springs."
       },
       {
         "label": "Room size",
@@ -1276,7 +1786,7 @@
       },
       {
         "label": "Best for",
-        "value": "Families who want a monorail to Magic Kingdom and a fifth bed in a studio, or groups who specifically want a bungalow on the lagoon. A weaker pick if you meant to book Island Tower — Tower Deluxe Studios sleep four, not five."
+        "value": "Families who want a monorail to Magic Kingdom and a fifth bed in a studio, or groups who specifically want a bungalow on the lagoon. A weaker pick if you meant to book Island Tower. Tower Deluxe Studios sleep four, not five."
       },
       {
         "label": "Food",
@@ -1287,7 +1797,17 @@
         "value": "Shared with the Polynesian, including the Lava Pool. We did not get a clean official villas pool page when we checked."
       }
     ],
-    "heads": "Island Tower is the newer building on this campus (opened 2024) and is covered on its own page, so longhouse studios and bungalows are not mixed in with Duo Studios and tower villas."
+    "heads": "Island Tower is the newer building on this campus (opened 2024) and is covered on its own page, so longhouse studios and bungalows are not mixed in with Duo Studios and tower villas.",
+    "photos": {
+      "bungalowPalm": {
+        "src": "/images/resorts/polynesian-villas/bungalow-palm.webp",
+        "small": "/images/resorts/polynesian-villas/bungalow-palm-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "An over-water bungalow with a patterned gable and a deck on stilts, framed by a palm trunk and red leaves, with beach chairs on the sand below",
+        "caption": "Photo: Ryan Ranahan"
+      }
+    }
   },
   {
     "slug": "island-tower",
@@ -1321,7 +1841,7 @@
       },
       {
         "label": "Best for",
-        "value": "Two adults who want a newer monorail-area room, or families who want a Theme Park View from the tower and will use Wailulu in the lobby. A weaker pick if you need a fifth bed in a studio — that is a longhouse Deluxe Studio, not a Tower Deluxe Studio."
+        "value": "Two adults who want a newer monorail-area room, or families who want a Theme Park View from the tower and will use Wailulu in the lobby. A weaker pick if you need a fifth bed in a studio: that is a longhouse Deluxe Studio, not a Tower Deluxe Studio."
       },
       {
         "label": "Food",
@@ -1332,7 +1852,73 @@
         "value": "Guests can use the Polynesian pools, including the Lava Pool. Whether the tower has its own pool is still unverified."
       }
     ],
-    "heads": "Official dining text says parking for Wailulu reservations is at Disney's Polynesian Village Resort, not at Island Tower, and that Magic Kingdom nighttime entertainment is not guaranteed with a Wailulu reservation."
+    "heads": "Official dining text says parking for Wailulu reservations is at Disney's Polynesian Village Resort, not at Island Tower, and that Magic Kingdom nighttime entertainment is not guaranteed with a Wailulu reservation.",
+    "photo": {
+      "src": "/images/resorts/island-tower/hero.webp",
+      "small": "/images/resorts/island-tower/hero-800.webp",
+      "width": 1600,
+      "height": 1066,
+      "alt": "Island Tower's terracotta-colored wings and palm trees along the shore of Seven Seas Lagoon under a blue sky",
+      "caption": "Photo: Ryan Ranahan"
+    },
+    "photos": {
+      "hero": {
+        "src": "/images/resorts/island-tower/hero.webp",
+        "small": "/images/resorts/island-tower/hero-800.webp",
+        "width": 1600,
+        "height": 1066,
+        "alt": "Island Tower's terracotta-colored wings and palm trees along the shore of Seven Seas Lagoon under a blue sky",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "lagoon": {
+        "src": "/images/resorts/island-tower/lagoon.webp",
+        "small": "/images/resorts/island-tower/lagoon-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Island Tower rising behind palm trees and the Polynesian's longhouse roofs, seen across the lagoon under an oak tree",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "reflection": {
+        "src": "/images/resorts/island-tower/reflection.webp",
+        "small": "/images/resorts/island-tower/reflection-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "Island Tower and its palm-lined shore reflected in the dark water of Seven Seas Lagoon",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "facade": {
+        "src": "/images/resorts/island-tower/facade.webp",
+        "small": "/images/resorts/island-tower/facade-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Looking up at Island Tower's balconies and the carved wave pattern on its facade, above a thatched roof",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "covePool": {
+        "src": "/images/resorts/island-tower/cove-pool.webp",
+        "small": "/images/resorts/island-tower/cove-pool-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Cove Pool with teal umbrellas and lounge chairs in front of Island Tower",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "covePoolSign": {
+        "src": "/images/resorts/island-tower/cove-pool-sign.webp",
+        "small": "/images/resorts/island-tower/cove-pool-sign-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "A teal Cove Pool sign set into a lava-rock pillar",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "bar": {
+        "src": "/images/resorts/island-tower/bar.webp",
+        "small": "/images/resorts/island-tower/bar-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "A round bar with wooden stools, a bamboo ceiling with carved medallions and a patterned floor, with the lagoon behind it",
+        "caption": "Photo: Ryan Ranahan"
+      }
+    }
   },
   {
     "slug": "grand-floridian-villas",
@@ -1397,7 +1983,7 @@
   },
   {
     "slug": "kidani-village",
-    "name": "Disney's Animal Kingdom Villas – Kidani Village",
+    "name": "Disney's Animal Kingdom Villas \u2013 Kidani Village",
     "short": "Kidani Village",
     "tier": "Deluxe Villa",
     "area": "Animal Kingdom area",
@@ -1480,7 +2066,7 @@
         "value": "Stormalong Bay, plus leisure pools that include one at Beach Club Villas. Official Beach Club pages list three leisure pools in all."
       }
     ],
-    "heads": "Official pages say Beach Club will have visible exterior maintenance through late 2027, which may impact some views and, at times, require alternate paths during daytime hours. The Skyliner is also closed January 24–30, 2027, and January 24–February 2, 2028, with buses filling in."
+    "heads": "Official pages say Beach Club will have visible exterior maintenance through late 2027, which may impact some views and, at times, require alternate paths during daytime hours. The Skyliner is also closed January 24\u201330, 2027, and January 24\u2013February 2, 2028, with buses filling in."
   },
   {
     "slug": "boardwalk-villas",
@@ -1611,7 +2197,7 @@
       },
       {
         "label": "Best for",
-        "value": "People who already camp or travel with an RV and want official Disney resort transportation, including a boat to Magic Kingdom. A weaker pick if you want a hotel room — look at the cabins page instead — or if you dislike internal buses."
+        "value": "People who already camp or travel with an RV and want official Disney resort transportation, including a boat to Magic Kingdom. A weaker pick if you want a hotel room (look at the cabins page instead) or if you dislike internal buses."
       },
       {
         "label": "Food",
