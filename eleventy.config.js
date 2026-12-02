@@ -1,6 +1,21 @@
 import { jsonLd, metaDescription, pageTitle, plainText } from "./src/_lib/seo.js";
 
+import { execSync } from "node:child_process";
 import { addPagePhotos } from "./src/_lib/page-photos.js";
+
+const PAGEFIND_EXCLUDE = "header, footer, .tabbar, .crumbs, .guide-side, .pair-nav, .fg-hero-actions";
+
+function isSearchIndexed(url) {
+  if (!url) return false;
+  if (url === "/about/" || url === "/about/how-we-research/") return true;
+  if (url.startsWith("/blog/") && url !== "/blog/") return true;
+  if (url.startsWith("/planning/")) return true;
+  if (url.startsWith("/resorts/") && url !== "/resorts/") return true;
+  if (url.startsWith("/disneyland/hotels/")) return true;
+  if (url.startsWith("/universal-orlando/hotels/")) return true;
+  if (url.startsWith("/cruises/") && url !== "/cruises/") return true;
+  return false;
+}
 
 export default function (eleventyConfig) {
   // List every photo on a page (hero and section photos) in its structured data.
@@ -11,6 +26,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({
     "src/images": "images",
     "src/css": "css",
+    "src/js": "js",
     "src/favicon.svg": "favicon.svg",
     "src/favicon.ico": "favicon.ico",
     "src/favicon-192.png": "favicon-192.png",
@@ -36,6 +52,13 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("plainText", plainText);
   eleventyConfig.addFilter("resortUrl", (slug) => `/resorts/${slug}/`);
   eleventyConfig.addFilter("isoDate", (d) => new Date(d).toISOString().slice(0, 10));
+  eleventyConfig.addFilter("isSearchIndexed", isSearchIndexed);
+
+  eleventyConfig.on("eleventy.after", () => {
+    execSync(`npx pagefind --site public --exclude-selectors "${PAGEFIND_EXCLUDE}"`, {
+      stdio: "inherit",
+    });
+  });
 
   return {
     dir: { input: "src", output: "public", includes: "_includes", data: "_data" },
