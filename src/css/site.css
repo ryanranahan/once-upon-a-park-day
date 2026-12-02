@@ -488,3 +488,14 @@ ul.benefits li{margin:8px 0}
 .form-status.success{background:#E7F6EE;color:#145C36}
 .form-status.error{background:#FDECEA;color:#8A1F17}
 .contact-form .btn[disabled]{opacity:.7;cursor:wait}
+
+.contact-form .field select:focus{outline:3px solid var(--yellow-soft);border-color:var(--navy)}
+.contact-form .field-error{margin:0;color:#8A1F17;font-size:.95rem;font-weight:600}
+.contact-form .field.is-invalid input,
+.contact-form .field.is-invalid select,
+.contact-form .field.is-invalid textarea{border-color:#8A1F17}
+.contact-form .field-consent{display:grid;grid-template-columns:auto 1fr;column-gap:10px;row-gap:6px;align-items:start}
+.contact-form .field-consent input[type="checkbox"]{width:20px;height:20px;margin:3px 0 0;accent-color:var(--navy);flex-shrink:0}
+.contact-form .field-consent label{font-weight:600;line-height:1.4}
+.contact-form .field-consent .field-error{grid-column:1 / -1}
+.contact-form .field-consent.is-invalid input[type="checkbox"]{outline:2px solid #8A1F17;outline-offset:2px}

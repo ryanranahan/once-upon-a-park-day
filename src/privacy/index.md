@@ -18,7 +18,9 @@ You can opt out of Google Analytics with Google's [browser add-on](https://tools
 
 ## Contact form
 
-The [contact page](/contact/) has a form you can use to send me a message. If you use it, I collect the name, email address, and message you enter, so I can read the message and reply. The form is provided by Web3Forms, a third-party service. Web3Forms sends the message to me by email. I do not sell this information, and I do not use it for marketing lists.
+The [contact page](/contact/) has a form you can use to send me a message. If you use it, I collect the name, email address, message, and topic you enter (for example, a trip planning question or a correction), so I can read the message and reply. You also need to check a box confirming that you agree to this privacy policy before the form will send; that agreement is included with the message so I know it was given. It is not used as a signup for marketing email.
+
+The form is provided by Web3Forms, a third-party service. Web3Forms sends the message to me by email. When you include your email address, replies can be sent directly back to you. I do not sell this information, and I do not use it for marketing lists.
 
 You can also email me directly at [hello@onceuponaparkday.com](mailto:hello@onceuponaparkday.com). I do not need the form if you'd rather write that address yourself.
 
