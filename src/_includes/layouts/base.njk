@@ -49,6 +49,7 @@
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 <meta name="theme-color" content="#16294F">
 {% if section == "home" %}<link rel="preload" as="image" type="image/avif" href="/images/home/hero-1080.avif" imagesrcset="/images/home/hero-640.avif 640w, /images/home/hero-828.avif 828w, /images/home/hero-1080.avif 1080w, /images/home/hero-1280.avif 1280w, /images/home/hero-1600.avif 1600w, /images/home/hero-1920.avif 1920w" imagesizes="100vw" fetchpriority="high">
+{% elif page.url == "/universal-orlando/" and universal.hero and universal.hero.preload %}{{ universal.hero.preload | safe }}
 {% endif %}<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap">

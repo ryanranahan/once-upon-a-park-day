@@ -7,7 +7,18 @@
       <p class="lead">{{ dest.lead }}</p>
     </div>
     {%- if dest.hero %}
-    <img class="hero-img" src="{{ dest.hero.src }}" srcset="{{ dest.hero.srcset }}" sizes="(max-width: 820px) 100vw, 540px" width="{{ dest.hero.width }}" height="{{ dest.hero.height }}" alt="{{ dest.hero.alt }}" fetchpriority="high">
+    <figure class="hero-figure">
+      {% if dest.hero.srcsetAvif or dest.hero.srcsetWebp %}
+      <picture>
+        {% if dest.hero.srcsetAvif %}<source type="image/avif" srcset="{{ dest.hero.srcsetAvif }}" sizes="(max-width: 820px) 100vw, 540px">{% endif %}
+        {% if dest.hero.srcsetWebp %}<source type="image/webp" srcset="{{ dest.hero.srcsetWebp }}" sizes="(max-width: 820px) 100vw, 540px">{% endif %}
+        <img class="hero-img" src="{{ dest.hero.src }}" width="{{ dest.hero.width }}" height="{{ dest.hero.height }}" alt="{{ dest.hero.alt }}" fetchpriority="high" decoding="async">
+      </picture>
+      {% else %}
+      <img class="hero-img" src="{{ dest.hero.src }}" srcset="{{ dest.hero.srcset }}" sizes="(max-width: 820px) 100vw, 540px" width="{{ dest.hero.width }}" height="{{ dest.hero.height }}" alt="{{ dest.hero.alt }}" fetchpriority="high">
+      {% endif %}
+      {% if dest.hero.caption %}<figcaption class="photo-credit">{{ dest.hero.caption }}</figcaption>{% endif %}
+    </figure>
     {%- endif %}
   </div>
 </section>
