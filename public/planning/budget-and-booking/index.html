@@ -27,7 +27,10 @@
 <meta name="twitter:title" content="Set a budget and book your first Disney trip">
 <meta name="twitter:description" content="How to budget for a first Walt Disney World trip: the main costs, how package deposits and payments work, and practical ways to save.">
 <meta name="twitter:image" content="https://once-upon-a-park-day.pages.dev/images/og-default.png">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="/site.webmanifest">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 <meta name="theme-color" content="#16294F">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -46,11 +49,6 @@
     <a class="logo" href="/">
       <img src="/images/logo.svg" alt="Once Upon A Park Day" width="196" height="52">
     </a>
-    <form class="search" role="search" action="#">
-      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#3F5873" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
-      <label class="sr-only" for="q">Search guides</label>
-      <input id="q" type="search" name="q" placeholder="Search a resort, ship, or question">
-    </form>
     <nav class="main-nav" id="main-nav" aria-label="Main">
       <div class="nav-drop" id="resorts-drop">
   <button type="button" class="nav-drop-btn" id="resorts-btn" aria-expanded="false" aria-controls="resorts-menu">Resorts <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
@@ -94,7 +92,6 @@
       <a class="btn btn-red" href="/#start">Start here</a>
     </nav>
     <div class="header-icons">
-      <button class="icon-btn" type="button" id="search-toggle" aria-label="Search" aria-expanded="false"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
       <button class="icon-btn" type="button" id="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="main-nav"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </div>
@@ -191,19 +188,9 @@
 (function () {
   var header = document.getElementById('site-header');
   var menuBtn = document.getElementById('menu-toggle');
-  var searchBtn = document.getElementById('search-toggle');
   menuBtn.addEventListener('click', function () {
     var open = header.classList.toggle('open');
-    header.classList.remove('search-open');
     menuBtn.setAttribute('aria-expanded', open);
-    searchBtn.setAttribute('aria-expanded', false);
-  });
-  searchBtn.addEventListener('click', function () {
-    var open = header.classList.toggle('search-open');
-    header.classList.remove('open');
-    searchBtn.setAttribute('aria-expanded', open);
-    menuBtn.setAttribute('aria-expanded', false);
-    if (open) { document.getElementById('q').focus(); }
   });
   var drop = document.getElementById('resorts-drop');
   var dropBtn = document.getElementById('resorts-btn');
@@ -211,14 +198,11 @@
   dropBtn.addEventListener('click', function (e) { e.stopPropagation(); setDrop(!drop.classList.contains('open')); });
   document.addEventListener('click', function (e) { if (!drop.contains(e.target)) setDrop(false); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && drop.classList.contains('open')) { setDrop(false); dropBtn.focus(); } });
-  // Placeholder behaviour until the finder and the email service are built.
   var finder = document.getElementById('finder');
   if (finder) finder.addEventListener('submit', function (e) {
     e.preventDefault();
-    document.getElementById('finder-note').textContent = 'Matches will appear here once the resort guides are published.';
+    window.location.href = '/resorts/';
   });
-  var signup = document.getElementById('signup-form');
-  if (signup) signup.addEventListener('submit', function (e) { e.preventDefault(); });
 })();
 </script>
 </body>

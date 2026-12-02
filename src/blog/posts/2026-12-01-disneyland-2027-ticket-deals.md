@@ -1,5 +1,5 @@
 ---
-title: "Two California Park Ticket Deals Just Dropped. Which One Fits Your Family?"
+title: "Two California park ticket deals: which one fits a family?"
 date: 2026-12-01
 category: Disneyland news
 summary: "The $249 SoCal 3-day Park Hopper compared with 20% off 3- and 4-day one-park-per-day tickets, with the fine print side by side."

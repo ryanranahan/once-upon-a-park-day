@@ -1,5 +1,5 @@
 ---
-title: "Anaheim in 2027, Month by Month: When to Go for Every New Show"
+title: "Anaheim in 2027, month by month: when to go for new shows"
 date: 2026-12-01
 category: Disneyland news
 summary: "A month-by-month 2027 Disneyland calendar for the returning nighttime shows, new Muppets projection, Bluey meet-and-greet, festivals and after-hours nights."

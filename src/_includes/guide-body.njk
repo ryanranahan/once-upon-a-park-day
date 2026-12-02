@@ -2,37 +2,30 @@
 {% if g.take %}
     <h2>Ryan's take</h2>
     {{ g.take | safe }}
-{% endif %}
-{% if g.overview and not g.take %}
+{% elif g.overview %}
     <h2>Overview</h2>
     {{ g.overview | safe }}
-    <div class="callout callout-soft">
-      <strong>First-hand notes coming soon.</strong>
-      <p>This guide is put together from research, not a stay. A first-hand take, photos and tips will be added later. Check details with the hotel before you book.</p>
-    </div>
-{% elif not g.take and not g.overview %}
-    <h2>Ryan's take</h2>
-    <p><em class="coming-soon">Coming soon</em><!-- [YOUR FIRST-HAND TAKE: what it felt like to stay here, and the one thing a first-timer should know.] --></p>
+    <p class="firsthand-soon">First-hand notes coming soon. This guide is put together from research, not a stay.</p>
 {% endif %}
 
-{% if g.suits or not g.researched %}
+{% if g.suits %}
     <h2>Who it suits</h2>
-    {% if g.suits %}{{ g.suits | safe }}{% else %}<p><em class="coming-soon">Coming soon</em><!-- [WHO THIS RESORT IS BEST FOR, AND WHO SHOULD LOOK ELSEWHERE] --></p>{% endif %}
+    {{ g.suits | safe }}
 {% endif %}
 
-{% if g.rooms or not g.researched %}
+{% if g.rooms %}
     <h2>Rooms</h2>
-    {% if g.rooms %}{{ g.rooms | safe }}{% else %}<p><em class="coming-soon">Coming soon</em><!-- [ROOM TYPES, HOW MANY PEOPLE THEY SLEEP, AND WHICH SECTION TO REQUEST. CHECK AGAINST THE CURRENT LISTING.] --></p>{% endif %}
+    {{ g.rooms | safe }}
 {% endif %}
 
-{% if g.pools or not g.researched %}
+{% if g.pools %}
     <h2>Pools and things to do</h2>
-    {% if g.pools %}{{ g.pools | safe }}{% else %}<p><em class="coming-soon">Coming soon</em><!-- [POOLS, PLAY AREAS, AND ACTIVITIES] --></p>{% endif %}
+    {{ g.pools | safe }}
 {% endif %}
 
-{% if g.dining or not g.researched %}
+{% if g.dining %}
     <h2>Where to eat</h2>
-    {% if g.dining %}{{ g.dining | safe }}{% else %}<p><em class="coming-soon">Coming soon</em><!-- [RESTAURANTS AND QUICK-SERVICE SPOTS ON SITE, AND YOUR FAVORITE] --></p>{% endif %}
+    {{ g.dining | safe }}
 {% endif %}
 
     <h2 id="getting-around">Getting to the parks</h2>
@@ -40,15 +33,17 @@
       {% for t in resort.transport %}<li>{{ t }}</li>
       {% endfor %}
     </ul>
-    {% if g.gettingAround %}{{ g.gettingAround | safe }}{% elif not g.researched %}<p><em class="coming-soon">Coming soon</em><!-- [HOW LONG IT REALLY TOOK, AND ANY TIPS] --></p>{% endif %}
+    {% if g.gettingAround %}{{ g.gettingAround | safe }}{% endif %}
 
+{% if g.pros or g.cons %}
     <h2>Pros and cons</h2>
     <div class="proscons">
-      <div class="card"><h3>Love</h3><ul class="ticks">{% if g.pros %}{% for x in g.pros %}<li>{{ x }}</li>{% endfor %}{% else %}<li><em class="coming-soon">Coming soon</em><!-- [PRO] (×3) --></li>{% endif %}</ul></div>
-      <div class="card"><h3>Keep in mind</h3><ul class="ticks">{% if g.cons %}{% for x in g.cons %}<li>{{ x }}</li>{% endfor %}{% else %}<li><em class="coming-soon">Coming soon</em><!-- [CON] (×3) --></li>{% endif %}</ul></div>
+      {% if g.pros %}<div class="card"><h3>Love</h3><ul class="ticks">{% for x in g.pros %}<li>{{ x }}</li>{% endfor %}</ul></div>{% endif %}
+      {% if g.cons %}<div class="card"><h3>Keep in mind</h3><ul class="ticks">{% for x in g.cons %}<li>{{ x }}</li>{% endfor %}</ul></div>{% endif %}
     </div>
+{% endif %}
 
-{% if g.tips or not g.researched %}
+{% if g.tips %}
     <h2>First-timer tips</h2>
-    {% if g.tips %}<ul class="ticks">{% for x in g.tips %}<li>{{ x }}</li>{% endfor %}</ul>{% else %}<p><em class="coming-soon">Coming soon</em><!-- [TWO OR THREE PRACTICAL TIPS] --></p>{% endif %}
+    <ul class="ticks">{% for x in g.tips %}<li>{{ x }}</li>{% endfor %}</ul>
 {% endif %}

@@ -1,5 +1,5 @@
 ---
-title: "Holidays at Disneyland 2026: Dates, Highlights and a Hotel Offer"
+title: "Holidays at Disneyland 2026: dates and a hotel offer"
 date: 2026-11-23
 category: Disneyland news
 summary: "Holidays at the Disneyland Resort run Nov. 13, 2026 to Jan. 6, 2027. Here are the highlights, the hotel offer that ends Dec. 15, and how first-timers can plan."

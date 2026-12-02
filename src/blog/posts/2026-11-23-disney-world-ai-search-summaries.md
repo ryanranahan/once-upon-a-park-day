@@ -1,8 +1,8 @@
 ---
-title: "Disney World's New AI Search Summaries: What They Are and How to Use Them"
+title: "Disney World's new AI search summaries: what they are"
 date: 2026-11-23
 category: Walt Disney World news
-summary: "DisneyWorld.com is testing AI-generated Summary boxes above regular search results. Here's what the feature is, how to use it, and where it can go wrong — without fake test results."
+summary: "The Walt Disney World website is testing AI-generated Summary boxes above regular search results, and Disney warns the answers can be wrong. Here's how to use the feature."
 tldr: "Walt Disney World's website is rolling out a beta feature that can show an AI-generated Summary box above ordinary search results. Disney says the experience is powered by AI, can make mistakes, and saves summaries for quality assurance. Use it as a starting point, then open the official page or the My Disney Experience app before you act on hours, wait times, or menus. I have not been able to test the tool myself yet."
 keywords: [Disney World AI search, DisneyWorld.com search summaries, My Disney Experience]
 about: [Walt Disney World, DisneyWorld.com]

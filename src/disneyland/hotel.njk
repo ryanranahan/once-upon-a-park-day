@@ -8,7 +8,7 @@ pagination:
   alias: resort
 permalink: "/disneyland/hotels/{{ resort.slug }}/"
 eleventyComputed:
-  title: "{{ resort.name if resort.name.length <= 50 else resort.short }}: a first-timer's guide"
+  title: "{{ resort.name if (resort.name.length + 25) <= 60 else resort.short }}: a first-timer's guide"
   description: "{{ resort.theme }} First-timer's guide to rooms, pools, dining and park transport."
 ---
 {% set dest = disneyland %}

@@ -1,5 +1,5 @@
 ---
-title: "Disneyland After Dark 2027: Dates, Tickets and What's Included"
+title: "Disneyland After Dark 2027: dates, tickets, and what's in it"
 date: 2026-11-23
 category: Disneyland news
 summary: "Disneyland After Dark returns January to June 2027 with four nights, including the new Disneylandia Nite. Here are the dates, ticket sale days and tips."

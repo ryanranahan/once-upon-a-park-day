@@ -2,7 +2,7 @@
 layout: layouts/base.njk
 section: cruises
 title: Disney Cruise Line ships
-description: Every Disney Cruise Line ship explained for first-time cruisers, with a side-by-side comparison.
+description: Every Disney Cruise Line ship explained for first-time cruisers, with a side-by-side comparison of size, dining, and where each one sails.
 ---
 <section class="page-hero">
   <div class="wrap page-hero-row">
@@ -47,7 +47,6 @@ description: Every Disney Cruise Line ship explained for first-time cruisers, wi
           <tr><th scope="row">Water ride</th>{% for s in ships %}<td>{{ s.water }}</td>{% endfor %}</tr>
           <tr><th scope="row">Main dining rotation</th>{% for s in ships %}<td>{{ s.rotation | join("<br>") | safe }}</td>{% endfor %}</tr>
           <tr><th scope="row">Adult-only dining</th>{% for s in ships %}<td>{{ s.adult | join("<br>") | safe }}</td>{% endfor %}</tr>
-          <tr><th scope="row">Best for</th><td colspan="{{ ships.length }}"><em class="coming-soon">Coming soon</em><!-- [BEST FOR] (per ship) --></td></tr>
         </tbody>
       </table>
     </div>
@@ -57,9 +56,8 @@ description: Every Disney Cruise Line ship explained for first-time cruisers, wi
   <section class="section">
     <h2>New to cruising?</h2>
     <div class="grid-3">
-      <div class="card resort-card"><strong>Private islands</strong><small><em class="coming-soon">Coming soon</em><!-- [DISNEY'S PRIVATE ISLAND STOPS AND WHAT A DAY THERE IS LIKE] --></small></div>
-      <div class="card resort-card"><strong>What's included</strong><small><em class="coming-soon">Coming soon</em><!-- [WHAT THE FARE COVERS AND WHAT COSTS EXTRA. CHECK CURRENT DETAILS.] --></small></div>
-      <div class="card resort-card"><strong>Choosing a stateroom</strong><small><em class="coming-soon">Coming soon</em><!-- [INSIDE VS. OCEANVIEW VS. VERANDAH, IN PLAIN ENGLISH] --></small></div>
+      <a class="card resort-card" href="/cruises/first-cruise/"><strong>What's included</strong><small>What's in the fare, what costs extra, and the dates to put on your calendar.</small></a>
+      <a class="card resort-card" href="/cruises/inside-vs-verandah/"><strong>Choosing a stateroom</strong><small>Inside, oceanview, verandah, and Concierge, in plain English.</small></a>
     </div>
   </section>
 </div>

@@ -8,7 +8,7 @@ pagination:
   alias: resort
 permalink: "/resorts/{{ resort.slug }}/"
 eleventyComputed:
-  title: "{{ resort.name if resort.name.length <= 50 else resort.short }}: Quick facts"
+  title: "{{ resort.name if (resort.name.length + 14) <= 60 else resort.short }}: Quick facts"
   description: "{{ resort.theme }} Quick facts on rooms, pools, dining and park transport."
 ---
 {% set tier = tiers | findTierByName(resort.tier) %}
@@ -56,7 +56,7 @@ eleventyComputed:
         <dt>Category</dt><dd><a href="/resorts/#{{ tier.slug }}">{{ resort.tier }}</a></dd>
         <dt>Area</dt><dd>{{ resort.area }}</dd>
         <dt>Getting around</dt><dd>{{ resort.transport | first }}</dd>
-        <dt>Best for</dt>{% if g.bestFor %}<dd>{{ g.bestFor }}</dd>{% else %}<dd><em class="coming-soon">Coming soon</em><!-- [BEST FOR] --></dd>{% endif %}
+        {% if g.bestFor %}<dt>Best for</dt><dd>{{ g.bestFor }}</dd>{% endif %}
         <dt>Facts last checked</dt><dd>{{ g.checked or site.factsChecked }}</dd>
       </dl>
     </div>

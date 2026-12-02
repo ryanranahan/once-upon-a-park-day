@@ -1,5 +1,5 @@
 ---
-title: "Rainy Week in Orlando? What to Do When the Water Parks Shut Down"
+title: "Rainy week in Orlando: what to do when the water parks close"
 date: 2026-12-01
 category: Walt Disney World news
 summary: "A practical backup plan for indoor attractions, resort hopping and Disney Springs while Blizzard Beach is weather-closed and Typhoon Lagoon is in refurbishment."

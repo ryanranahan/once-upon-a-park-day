@@ -40,7 +40,7 @@
         <dt>Category</dt><dd><a href="{{ dest.url }}#{{ tier.slug }}">{{ resort.tier }}</a></dd>
         <dt>Destination</dt><dd><a href="{{ dest.url }}">{{ dest.name }}</a></dd>
         <dt>Getting around</dt><dd>{{ resort.transport | first }}</dd>
-        <dt>Best for</dt>{% if g.bestFor %}<dd>{{ g.bestFor }}</dd>{% else %}<dd><em class="coming-soon">Coming soon</em><!-- [BEST FOR] --></dd>{% endif %}
+        {% if g.bestFor %}<dt>Best for</dt><dd>{{ g.bestFor }}</dd>{% endif %}
         <dt>Facts last checked</dt><dd>{{ g.checked or site.factsChecked }}</dd>
       </dl>
     </div>

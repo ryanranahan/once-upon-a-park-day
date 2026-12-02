@@ -37,12 +37,15 @@ const stripTags = (s) => (s == null ? s : String(s).replace(/<[^>]+>/g, "").repl
 const hasPlaceholder = (s) => typeof s === "string" && /\[[A-Z][A-Z ,]*\]/.test(s);
 const clean = (s) => (s && !hasPlaceholder(s) ? String(s) : undefined);
 
-// "Title | Site" when it fits in a search result, otherwise just the title.
+// "Title | Site" when it fits in a search result (60 characters or fewer).
+// If the title already includes the site name, don't append it again.
 export function pageTitle(title, siteName, fallback) {
   if (!title) return fallback;
   title = plainText(title);
-  const full = `${title} | ${siteName}`;
-  return full.length <= 65 ? full : title;
+  const name = plainText(siteName);
+  if (name && title.toLowerCase().includes(name.toLowerCase())) return title;
+  const full = `${title} | ${name}`;
+  return full.length <= 60 ? full : title;
 }
 
 // Keep descriptions to about 160 characters: drop trailing sentences first,
@@ -51,13 +54,21 @@ export function metaDescription(text, max = 160) {
   if (!text) return text;
   let s = plainText(text).replace(/\s+/g, " ").trim();
   if (s.length <= max) return s;
-  const sentences = s.match(/[^.!?]+[.!?]+(\s|$)/g) || [s];
+  const sentences = s.match(/[^.!?]+(?:\.[^\s.!?]+)*[.!?]+(?:\s|$)/g) || [s];
   let out = "";
   for (const sentence of sentences) {
     if ((out + sentence).trim().length > max) break;
     out += sentence;
   }
   out = out.trim();
+  if (out && out.length < max - 12 && s.length > out.length) {
+    const leftover = s.slice(s.indexOf(out) + out.length).trim();
+    if (leftover) {
+      let extra = leftover.slice(0, max - out.length - 1);
+      extra = extra.replace(/\s+\S*$/, "").replace(/[.,;:]$/, "");
+      if (extra.length > 8) return (out + " " + extra + "…").replace(/\s+/g, " ").trim();
+    }
+  }
   if (out) return out;
   return s.slice(0, max - 1).replace(/\s+\S*$/, "") + "…";
 }

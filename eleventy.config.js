@@ -8,7 +8,16 @@ export default function (eleventyConfig) {
     return (this.page.outputPath || "").endsWith(".html") ? addPagePhotos(content, this.page.url) : content;
   });
 
-  eleventyConfig.addPassthroughCopy({ "src/images": "images", "src/css": "css", "src/favicon.svg": "favicon.svg" });
+  eleventyConfig.addPassthroughCopy({
+    "src/images": "images",
+    "src/css": "css",
+    "src/favicon.svg": "favicon.svg",
+    "src/favicon.ico": "favicon.ico",
+    "src/favicon-192.png": "favicon-192.png",
+    "src/favicon-512.png": "favicon-512.png",
+    "src/apple-touch-icon.png": "apple-touch-icon.png",
+    "src/site.webmanifest": "site.webmanifest",
+  });
 
   eleventyConfig.addCollection("post", (api) =>
     api.getFilteredByGlob("src/blog/posts/*.md").filter((p) => !p.data.draft).sort((a, b) => b.date - a.date)
