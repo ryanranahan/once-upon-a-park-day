@@ -5,7 +5,7 @@ section: blog
 <section class="page-hero">
   <div class="wrap page-hero-row">
     <div class="page-hero-copy">
-      <nav class="crumbs" aria-label="Breadcrumb"><a href="/blog/">Blog</a></nav>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/blog/">News &amp; Blog</a></nav>
       <p class="eyebrow">{{ category or "Blog" }}</p>
       <h1>{{ headline or title }}</h1>
       <p class="byline">By {{ author or "Ryan" }} · <time datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time>{% if updated %} · Updated <time datetime="{{ updated | isoDate }}">{{ updated | readableDate }}</time>{% endif %}</p>
