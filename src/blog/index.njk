@@ -21,24 +21,26 @@ description: News, planning notes, and first-timer guides from Once Upon A Park 
     <p>Each post sticks to what Disney has actually announced, flags what is still unconfirmed, and explains what it means if you are planning a first trip. Details are checked against Disney's official pages on the day a post goes up, so look at the date before you book anything.</p>
   </div>
 
-  {#- Featured: one post picked at random from the week before the newest post. The first candidate
-      (the newest) is shown by default; a small script swaps in a random one on each visit. -#}
+  {#- Featured: one post with its own photo, picked at random from the week before the newest post.
+      The first candidate is shown by default; a small script swaps in a random one on each visit. -#}
   {% set newest = collections.post[0] %}
   {% if newest %}
   <div class="featured-posts" data-featured>
+  {% set shown = 0 %}
   {% for post in collections.post %}
-    {% if (newest.date - post.date) <= 691200000 %}
-    {% set pp = photos[post.data.photo] if post.data.photo else null %}
-    <article class="card featured-post"{% if not loop.first %} hidden{% endif %}>
-      <a class="featured-img" href="{{ post.url }}" tabindex="-1" aria-hidden="true"><img src="{{ post.data.image or (pp.src if pp else '/images/planning-table.svg') }}" alt="" width="800" height="533" loading="lazy" decoding="async"></a>
-      <div class="featured-copy">
-        <span class="eyebrow">Featured · {{ post.data.category or "Blog" }}</span>
-        <h2><a href="{{ post.url }}">{{ post.data.title }}</a></h2>
-        <p class="meta"><time datetime="{{ post.date | isoDate }}">{{ post.date | readableDate }}</time></p>
-        {% if post.data.summary %}<p class="featured-summary">{{ post.data.summary }}</p>{% endif %}
-        <a class="btn btn-red" href="{{ post.url }}">Read the post</a>
+    {% if (newest.date - post.date) <= 691200000 and post.data.heroSrc %}
+    <article class="card post featured-post"{% if shown > 0 %} hidden{% endif %}>
+      <picture>
+        {% if post.data.heroSrcsetAvif %}<source type="image/avif" srcset="{{ post.data.heroSrcsetAvif }}" sizes="(max-width: 820px) 110px, 240px">{% endif %}
+        <img src="{{ post.data.heroSrc }}"{% if post.data.heroSrcset %} srcset="{{ post.data.heroSrcset }}" sizes="(max-width: 820px) 110px, 240px"{% endif %} alt="{{ post.data.imageAlt }}" width="1200" height="800" loading="lazy" decoding="async">
+      </picture>
+      <div>
+        <span class="eyebrow"><span class="featured-tag">Featured</span> {{ post.data.category or "Blog" }}</span>
+        <h3><a href="{{ post.url }}">{{ post.data.title }}</a></h3>
+        <p class="meta"><time datetime="{{ post.date | isoDate }}">{{ post.date | readableDate }}</time>{% if post.data.summary %} · {{ post.data.summary }}{% endif %}</p>
       </div>
     </article>
+    {% set shown = shown + 1 %}
     {% endif %}
   {% endfor %}
   </div>
