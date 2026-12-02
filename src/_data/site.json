@@ -1,10 +1,10 @@
 {
   "name": "Once Upon A Park Day",
-  "url": "https://once-upon-a-park-day.pages.dev",
+  "url": "https://onceuponaparkday.com",
   "domain": "onceuponaparkday.com",
   "description": "Plain-English guides to Disney and Universal resort hotels, Disney Cruise Line ships, and trip planning for first-time visitors.",
   "logo": "/images/logo-full.png",
   "ogImage": "/images/og-default.png",
-  "comingSoon": true,
+  "comingSoon": false,
   "factsChecked": "November 2026"
 }
