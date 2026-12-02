@@ -107,9 +107,6 @@
     <loc>https://once-upon-a-park-day.pages.dev/universal-orlando/</loc>
   </url>
   <url>
-    <loc>https://once-upon-a-park-day.pages.dev/blog/</loc>
-  </url>
-  <url>
     <loc>https://once-upon-a-park-day.pages.dev/cruises/first-cruise/</loc>
   </url>
   <url>
@@ -296,9 +293,6 @@
     <loc>https://once-upon-a-park-day.pages.dev/about/how-we-research/</loc>
   </url>
   <url>
-    <loc>https://once-upon-a-park-day.pages.dev/about/</loc>
-  </url>
-  <url>
     <loc>https://once-upon-a-park-day.pages.dev/contact/</loc>
   </url>
   <url>
@@ -333,9 +327,6 @@
   </url>
   <url>
     <loc>https://once-upon-a-park-day.pages.dev/resorts/beach-club-villas-resort/</loc>
-  </url>
-  <url>
-    <loc>https://once-upon-a-park-day.pages.dev/resorts/boardwalk-inn-resort/</loc>
   </url>
   <url>
     <loc>https://once-upon-a-park-day.pages.dev/resorts/boardwalk-villas-resort/</loc>
@@ -402,5 +393,14 @@
   </url>
   <url>
     <loc>https://once-upon-a-park-day.pages.dev/resorts/</loc>
+  </url>
+  <url>
+    <loc>https://once-upon-a-park-day.pages.dev/blog/</loc>
+  </url>
+  <url>
+    <loc>https://once-upon-a-park-day.pages.dev/resorts/boardwalk-inn-resort/</loc>
+  </url>
+  <url>
+    <loc>https://once-upon-a-park-day.pages.dev/about/</loc>
   </url>
 </urlset>
