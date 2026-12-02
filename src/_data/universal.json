@@ -67,25 +67,70 @@
         ]
       },
       "photo": {
-        "src": "/images/resorts/portofino-bay/hero-1600.webp",
+        "src": "/images/resorts/portofino-bay/hero-1500.webp",
         "small": "/images/resorts/portofino-bay/hero-800.webp",
-        "srcsetWebp": "/images/resorts/portofino-bay/hero-800.webp 800w, /images/resorts/portofino-bay/hero-1200.webp 1200w, /images/resorts/portofino-bay/hero-1600.webp 1600w, /images/resorts/portofino-bay/hero-2000.webp 2000w",
-        "srcsetAvif": "/images/resorts/portofino-bay/hero-800.avif 800w, /images/resorts/portofino-bay/hero-1200.avif 1200w, /images/resorts/portofino-bay/hero-1600.avif 1600w, /images/resorts/portofino-bay/hero-2000.avif 2000w",
-        "width": 1600,
-        "height": 1067,
-        "alt": "A guest room at Loews Portofino Bay Hotel, with a king bed, a sitting area by the window and patterned carpet.",
+        "srcsetWebp": "/images/resorts/portofino-bay/hero-800.webp 800w, /images/resorts/portofino-bay/hero-1200.webp 1200w, /images/resorts/portofino-bay/hero-1500.webp 1500w",
+        "srcsetAvif": "/images/resorts/portofino-bay/hero-800.avif 800w, /images/resorts/portofino-bay/hero-1200.avif 1200w, /images/resorts/portofino-bay/hero-1500.avif 1500w",
+        "width": 1500,
+        "height": 1125,
+        "alt": "Sunset over Loews Portofino Bay Hotel, with green awnings, an Italian flag and a pink sky above the harbor",
         "caption": "Photo: Ryan Ranahan"
       },
       "photos": {
         "hero": {
-          "src": "/images/resorts/portofino-bay/hero-1600.webp",
-          "fallback": "/images/resorts/portofino-bay/hero.jpg",
-          "width": 1600,
-          "height": 1067,
-          "alt": "A guest room at Loews Portofino Bay Hotel, with a king bed, a sitting area by the window and patterned carpet.",
+          "src": "/images/resorts/portofino-bay/hero-1500.webp",
+          "fallback": "/images/resorts/portofino-bay/og-1200.webp",
+          "width": 1500,
+          "height": 1125,
+          "alt": "Sunset over Loews Portofino Bay Hotel, with green awnings, an Italian flag and a pink sky above the harbor",
           "caption": "Photo: Ryan Ranahan"
         },
         "gallery": [
+          {
+            "src": "/images/resorts/portofino-bay/harbor-high-1500.webp",
+            "srcsetWebp": "/images/resorts/portofino-bay/harbor-high-800.webp 800w, /images/resorts/portofino-bay/harbor-high-1200.webp 1200w, /images/resorts/portofino-bay/harbor-high-1500.webp 1500w",
+            "srcsetAvif": "/images/resorts/portofino-bay/harbor-high-800.avif 800w, /images/resorts/portofino-bay/harbor-high-1200.avif 1200w, /images/resorts/portofino-bay/harbor-high-1500.avif 1500w",
+            "width": 1500,
+            "height": 2000,
+            "alt": "A high view of the harbor at Loews Portofino Bay Hotel, with rowboats on the water and the hotel buildings along the quay",
+            "caption": "Photo: Ryan Ranahan"
+          },
+          {
+            "src": "/images/resorts/portofino-bay/harbor-1500.webp",
+            "srcsetWebp": "/images/resorts/portofino-bay/harbor-800.webp 800w, /images/resorts/portofino-bay/harbor-1200.webp 1200w, /images/resorts/portofino-bay/harbor-1500.webp 1500w",
+            "srcsetAvif": "/images/resorts/portofino-bay/harbor-800.avif 800w, /images/resorts/portofino-bay/harbor-1200.avif 1200w, /images/resorts/portofino-bay/harbor-1500.avif 1500w",
+            "width": 1500,
+            "height": 2000,
+            "alt": "The harbor at Loews Portofino Bay Hotel, seen from the waterline, with a bollard and chain in the foreground and rowboats beyond",
+            "caption": "Photo: Ryan Ranahan"
+          },
+          {
+            "src": "/images/resorts/portofino-bay/dusk-1500.webp",
+            "srcsetWebp": "/images/resorts/portofino-bay/dusk-800.webp 800w, /images/resorts/portofino-bay/dusk-1200.webp 1200w, /images/resorts/portofino-bay/dusk-1500.webp 1500w",
+            "srcsetAvif": "/images/resorts/portofino-bay/dusk-800.avif 800w, /images/resorts/portofino-bay/dusk-1200.avif 1200w, /images/resorts/portofino-bay/dusk-1500.avif 1500w",
+            "width": 1500,
+            "height": 1125,
+            "alt": "The waterfront at Loews Portofino Bay Hotel at dusk, with lit windows, an Italian flag and boats on the harbor",
+            "caption": "Photo: Ryan Ranahan"
+          },
+          {
+            "src": "/images/resorts/portofino-bay/pool-1500.webp",
+            "srcsetWebp": "/images/resorts/portofino-bay/pool-800.webp 800w, /images/resorts/portofino-bay/pool-1200.webp 1200w, /images/resorts/portofino-bay/pool-1500.webp 1500w",
+            "srcsetAvif": "/images/resorts/portofino-bay/pool-800.avif 800w, /images/resorts/portofino-bay/pool-1200.avif 1200w, /images/resorts/portofino-bay/pool-1500.avif 1500w",
+            "width": 1500,
+            "height": 2000,
+            "alt": "Pool loungers and yellow-striped umbrellas at Loews Portofino Bay Hotel",
+            "caption": "Photo: Ryan Ranahan"
+          },
+          {
+            "src": "/images/resorts/portofino-bay/room-1600.webp",
+            "srcsetWebp": "/images/resorts/portofino-bay/room-800.webp 800w, /images/resorts/portofino-bay/room-1200.webp 1200w, /images/resorts/portofino-bay/room-1600.webp 1600w, /images/resorts/portofino-bay/room-2000.webp 2000w",
+            "srcsetAvif": "/images/resorts/portofino-bay/room-800.avif 800w, /images/resorts/portofino-bay/room-1200.avif 1200w, /images/resorts/portofino-bay/room-1600.avif 1600w, /images/resorts/portofino-bay/room-2000.avif 2000w",
+            "width": 1600,
+            "height": 1067,
+            "alt": "A guest room at Loews Portofino Bay Hotel, with a king bed, a sitting area by the window and patterned carpet.",
+            "caption": "Photo: Ryan Ranahan"
+          },
           {
             "src": "/images/resorts/portofino-bay/suite-door-1600.webp",
             "srcsetWebp": "/images/resorts/portofino-bay/suite-door-800.webp 800w, /images/resorts/portofino-bay/suite-door-1200.webp 1200w, /images/resorts/portofino-bay/suite-door-1600.webp 1600w",
@@ -183,6 +228,55 @@
         "Water taxi to Universal Studios Florida and Islands of Adventure",
         "Walking path to Volcano Bay"
       ],
+      "photo": {
+        "src": "/images/resorts/sapphire-falls/hero-1500.webp",
+        "small": "/images/resorts/sapphire-falls/hero-800.webp",
+        "srcsetWebp": "/images/resorts/sapphire-falls/hero-800.webp 800w, /images/resorts/sapphire-falls/hero-1200.webp 1200w, /images/resorts/sapphire-falls/hero-1500.webp 1500w",
+        "srcsetAvif": "/images/resorts/sapphire-falls/hero-800.avif 800w, /images/resorts/sapphire-falls/hero-1200.avif 1200w, /images/resorts/sapphire-falls/hero-1500.avif 1500w",
+        "width": 1500,
+        "height": 1125,
+        "alt": "Loews Sapphire Falls Resort across the lagoon, with the lobby building, a rock waterfall and the hotel tower under a blue sky",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "photos": {
+        "hero": {
+          "src": "/images/resorts/sapphire-falls/hero-1500.webp",
+          "fallback": "/images/resorts/sapphire-falls/og-1200.webp",
+          "width": 1500,
+          "height": 1125,
+          "alt": "Loews Sapphire Falls Resort across the lagoon, with the lobby building, a rock waterfall and the hotel tower under a blue sky",
+          "caption": "Photo: Ryan Ranahan"
+        },
+        "gallery": [
+          {
+            "src": "/images/resorts/sapphire-falls/park-view-1500.webp",
+            "srcsetWebp": "/images/resorts/sapphire-falls/park-view-800.webp 800w, /images/resorts/sapphire-falls/park-view-1200.webp 1200w, /images/resorts/sapphire-falls/park-view-1500.webp 1500w",
+            "srcsetAvif": "/images/resorts/sapphire-falls/park-view-800.avif 800w, /images/resorts/sapphire-falls/park-view-1200.avif 1200w, /images/resorts/sapphire-falls/park-view-1500.avif 1500w",
+            "width": 1500,
+            "height": 2000,
+            "alt": "A high view over the blue roofs of Loews Sapphire Falls Resort toward the Islands of Adventure coasters",
+            "caption": "Photo: Ryan Ranahan"
+          },
+          {
+            "src": "/images/resorts/sapphire-falls/stairs-1500.webp",
+            "srcsetWebp": "/images/resorts/sapphire-falls/stairs-800.webp 800w, /images/resorts/sapphire-falls/stairs-1200.webp 1200w, /images/resorts/sapphire-falls/stairs-1500.webp 1500w",
+            "srcsetAvif": "/images/resorts/sapphire-falls/stairs-800.avif 800w, /images/resorts/sapphire-falls/stairs-1200.avif 1200w, /images/resorts/sapphire-falls/stairs-1500.avif 1500w",
+            "width": 1500,
+            "height": 1125,
+            "alt": "Lantern-lit rock stairs at Loews Sapphire Falls Resort leading down to the lagoon, with the hotel tower lit at night",
+            "caption": "Photo: Ryan Ranahan"
+          },
+          {
+            "src": "/images/resorts/sapphire-falls/water-taxi-1500.webp",
+            "srcsetWebp": "/images/resorts/sapphire-falls/water-taxi-800.webp 800w, /images/resorts/sapphire-falls/water-taxi-1200.webp 1200w, /images/resorts/sapphire-falls/water-taxi-1500.webp 1500w",
+            "srcsetAvif": "/images/resorts/sapphire-falls/water-taxi-800.avif 800w, /images/resorts/sapphire-falls/water-taxi-1200.avif 1200w, /images/resorts/sapphire-falls/water-taxi-1500.avif 1500w",
+            "width": 1500,
+            "height": 1125,
+            "alt": "A water taxi at the gazebo dock on the lagoon at Loews Sapphire Falls Resort, with the hotel tower at dusk",
+            "caption": "Photo: Ryan Ranahan"
+          }
+        ]
+      },
       "guide": {
         "researched": true,
         "checked": "November 2026",

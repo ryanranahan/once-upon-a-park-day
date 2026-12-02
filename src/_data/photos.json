@@ -475,13 +475,13 @@
     "retired": "Replaced by Ryan's own photo in December 2026"
   },
   "uo/portofino-bay": {
-    "src": "/images/resorts/portofino-bay/hero-1600.webp",
+    "src": "/images/resorts/portofino-bay/hero-1500.webp",
     "small": "/images/resorts/portofino-bay/hero-800.webp",
-    "srcsetWebp": "/images/resorts/portofino-bay/hero-800.webp 800w, /images/resorts/portofino-bay/hero-1200.webp 1200w, /images/resorts/portofino-bay/hero-1600.webp 1600w, /images/resorts/portofino-bay/hero-2000.webp 2000w",
-    "srcsetAvif": "/images/resorts/portofino-bay/hero-800.avif 800w, /images/resorts/portofino-bay/hero-1200.avif 1200w, /images/resorts/portofino-bay/hero-1600.avif 1600w, /images/resorts/portofino-bay/hero-2000.avif 2000w",
-    "width": 1600,
-    "height": 1067,
-    "alt": "A guest room at Loews Portofino Bay Hotel, with a king bed, a sitting area by the window and patterned carpet.",
+    "srcsetWebp": "/images/resorts/portofino-bay/hero-800.webp 800w, /images/resorts/portofino-bay/hero-1200.webp 1200w, /images/resorts/portofino-bay/hero-1500.webp 1500w",
+    "srcsetAvif": "/images/resorts/portofino-bay/hero-800.avif 800w, /images/resorts/portofino-bay/hero-1200.avif 1200w, /images/resorts/portofino-bay/hero-1500.avif 1500w",
+    "width": 1500,
+    "height": 1125,
+    "alt": "Sunset over Loews Portofino Bay Hotel, with green awnings, an Italian flag and a pink sky above the harbor",
     "caption": "Photo: Ryan Ranahan",
     "place": "Loews Portofino Bay Hotel",
     "page": "/universal-orlando/hotels/portofino-bay/",
@@ -516,21 +516,28 @@
     "page": "/universal-orlando/hotels/royal-pacific/"
   },
   "uo/sapphire-falls": {
-    "src": "/images/commons/uo-sapphire-falls-1600.jpg",
-    "small": "/images/commons/uo-sapphire-falls-800.jpg",
-    "width": 1600,
-    "height": 1067,
-    "alt": "The white, Caribbean-style towers of Loews Sapphire Falls Resort behind tropical landscaping",
-    "credit": {
-      "author": "Farragutful",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Loews_Sapphire_Falls_Resort_02.jpg",
-      "file": "File:Loews Sapphire Falls Resort 02.jpg",
-      "changes": "cropped and resized"
-    },
+    "src": "/images/resorts/sapphire-falls/hero-1500.webp",
+    "small": "/images/resorts/sapphire-falls/hero-800.webp",
+    "srcsetWebp": "/images/resorts/sapphire-falls/hero-800.webp 800w, /images/resorts/sapphire-falls/hero-1200.webp 1200w, /images/resorts/sapphire-falls/hero-1500.webp 1500w",
+    "srcsetAvif": "/images/resorts/sapphire-falls/hero-800.avif 800w, /images/resorts/sapphire-falls/hero-1200.avif 1200w, /images/resorts/sapphire-falls/hero-1500.avif 1500w",
+    "width": 1500,
+    "height": 1125,
+    "alt": "Loews Sapphire Falls Resort across the lagoon, with the lobby building, a rock waterfall and the hotel tower under a blue sky",
+    "caption": "Photo: Ryan Ranahan",
     "place": "Loews Sapphire Falls Resort",
-    "page": "/universal-orlando/hotels/sapphire-falls/"
+    "page": "/universal-orlando/hotels/sapphire-falls/",
+    "replacedCommons": {
+      "src": "/images/commons/uo-sapphire-falls-1600.jpg",
+      "credit": {
+        "author": "Farragutful",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Loews_Sapphire_Falls_Resort_02.jpg",
+        "file": "File:Loews Sapphire Falls Resort 02.jpg",
+        "changes": "cropped and resized"
+      },
+      "retired": "Replaced by Ryan's own photo in December 2026"
+    }
   },
   "uo/helios-grand": {
     "src": "/images/commons/uo-helios-grand-1600.jpg",
