@@ -1212,7 +1212,49 @@
         "value": "Ol' Man Island is the main pool, with a 95-foot slide, a kiddie pool and a whirlpool spa. There are also 5 leisure pools. Guests can use Doubloon Lagoon at French Quarter too."
       }
     ],
-    "heads": "Official pages say guest rooms and select public areas are under refurbishment through mid-2027. Guests may see or hear daytime construction, and alternate paths of travel may be in place."
+    "heads": "Official pages say guest rooms and select public areas are under refurbishment through mid-2027. Guests may see or hear daytime construction, and alternate paths of travel may be in place.",
+    "photo": {
+      "src": "/images/resorts/port-orleans-riverside/hero-1200.webp",
+      "small": "/images/resorts/port-orleans-riverside/hero-800.webp",
+      "srcsetAvif": "/images/resorts/port-orleans-riverside/hero-800.avif 800w, /images/resorts/port-orleans-riverside/hero-1200.avif 1200w, /images/resorts/port-orleans-riverside/hero-1500.avif 1500w",
+      "srcsetWebp": "/images/resorts/port-orleans-riverside/hero-800.webp 800w, /images/resorts/port-orleans-riverside/hero-1200.webp 1200w, /images/resorts/port-orleans-riverside/hero-1500.webp 1500w",
+      "sizes": "(max-width: 820px) 100vw, 540px",
+      "width": 1200,
+      "height": 800,
+      "alt": "The Sassagoula River at Port Orleans Riverside with cypress trees and a mansion building",
+      "caption": "Photo: Ryan Ranahan"
+    },
+    "photos": {
+      "hero": {
+        "src": "/images/resorts/port-orleans-riverside/hero-1200.webp",
+        "fallback": "/images/resorts/port-orleans-riverside/og-1200.webp",
+        "srcsetAvif": "/images/resorts/port-orleans-riverside/hero-800.avif 800w, /images/resorts/port-orleans-riverside/hero-1200.avif 1200w, /images/resorts/port-orleans-riverside/hero-1500.avif 1500w",
+        "srcsetWebp": "/images/resorts/port-orleans-riverside/hero-800.webp 800w, /images/resorts/port-orleans-riverside/hero-1200.webp 1200w, /images/resorts/port-orleans-riverside/hero-1500.webp 1500w",
+        "sizes": "(max-width: 820px) 100vw, 800px",
+        "width": 1200,
+        "height": 800,
+        "alt": "The Sassagoula River at Port Orleans Riverside with cypress trees and a mansion building",
+        "caption": "The Sassagoula River at Port Orleans Riverside, with cypress trees and a mansion building. Photo: Ryan Ranahan"
+      },
+      "bridge": {
+        "src": "/images/resorts/port-orleans-riverside/bridge-1200.webp",
+        "srcsetAvif": "/images/resorts/port-orleans-riverside/bridge-800.avif 800w, /images/resorts/port-orleans-riverside/bridge-1200.avif 1200w, /images/resorts/port-orleans-riverside/bridge-1500.avif 1500w",
+        "srcsetWebp": "/images/resorts/port-orleans-riverside/bridge-800.webp 800w, /images/resorts/port-orleans-riverside/bridge-1200.webp 1200w, /images/resorts/port-orleans-riverside/bridge-1500.webp 1500w",
+        "width": 1200,
+        "height": 1600,
+        "alt": "The Sassagoula River at Port Orleans Riverside, seen from a bridge, with a mansion building in the trees",
+        "caption": "The Sassagoula River, seen from a bridge. Photo: Ryan Ranahan"
+      },
+      "canal": {
+        "src": "/images/resorts/port-orleans-riverside/canal-1200.webp",
+        "srcsetAvif": "/images/resorts/port-orleans-riverside/canal-800.avif 800w, /images/resorts/port-orleans-riverside/canal-1200.avif 1200w, /images/resorts/port-orleans-riverside/canal-1500.avif 1500w",
+        "srcsetWebp": "/images/resorts/port-orleans-riverside/canal-800.webp 800w, /images/resorts/port-orleans-riverside/canal-1200.webp 1200w, /images/resorts/port-orleans-riverside/canal-1500.webp 1500w",
+        "width": 1200,
+        "height": 1600,
+        "alt": "A straight canal at Port Orleans Riverside, with lawns on both sides and a bridge in the distance",
+        "caption": "A canal stretch at Port Orleans Riverside, with a bridge in the distance. Photo: Ryan Ranahan"
+      }
+    }
   },
   {
     "slug": "animal-kingdom-lodge",
