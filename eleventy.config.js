@@ -1,6 +1,8 @@
 import { jsonLd, metaDescription, pageTitle, plainText } from "./src/_lib/seo.js";
 
 import { execSync } from "node:child_process";
+import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
 import { addPagePhotos } from "./src/_lib/page-photos.js";
 
 const PAGEFIND_EXCLUDE = "header, footer, .tabbar, .crumbs, .guide-side, .pair-nav, .fg-hero-actions";
@@ -22,6 +24,11 @@ export default function (eleventyConfig) {
   eleventyConfig.addTransform("page-photos", function (content) {
     return (this.page.outputPath || "").endsWith(".html") ? addPagePhotos(content, this.page.url) : content;
   });
+
+  // Version the stylesheet URL by its contents, so a deploy never pairs new pages with a cached old stylesheet.
+  eleventyConfig.addGlobalData("cssVersion", () =>
+    createHash("md5").update(readFileSync("src/css/site.css")).digest("hex").slice(0, 10)
+  );
 
   eleventyConfig.addPassthroughCopy({
     "src/images": "images",
