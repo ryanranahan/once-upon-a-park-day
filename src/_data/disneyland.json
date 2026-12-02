@@ -60,6 +60,14 @@
           "If you want a character meal, look at Storytellers Cafe."
         ],
         "bestFor": "Families who want the shortest walk into the parks."
+      },
+      "photo": {
+        "src": "/images/resorts/grand-californian/quick.webp",
+        "small": "/images/resorts/grand-californian/quick-800.webp",
+        "width": 1600,
+        "height": 1067,
+        "alt": "The Grand Californian's Craftsman-style wings around the Redwood Pool at dusk, with cabanas, lounge chairs and lanterns lit along the stone deck",
+        "caption": "Photo: Ryan Ranahan"
       }
     },
     {
@@ -163,11 +171,20 @@
     }
   ],
   "hero": {
-    "src": "/images/disneyland/hub-hero-1200.webp",
-    "srcset": "/images/disneyland/hub-hero-800.webp 800w, /images/disneyland/hub-hero-1200.webp 1200w, /images/disneyland/hub-hero-2000.webp 2000w",
+    "src": "/images/disneyland/main-street-station-1200.webp",
+    "srcset": "/images/disneyland/main-street-station-800.webp 800w, /images/disneyland/main-street-station-1200.webp 1200w, /images/disneyland/main-street-station-2000.webp 2000w",
     "width": 1200,
     "height": 800,
-    "alt": "The sandstone buttes of Cars Land at Disney California Adventure under a clear blue sky."
+    "alt": "The Disneyland Railroad's Main Street station in the morning sun, with a giant Mickey Mouse face planted in purple and white flowers on the lawn below.",
+    "caption": "Photo: Ryan Ranahan"
   },
-  "photoKey": "dl"
+  "photoKey": "dl",
+  "parkPhoto": {
+    "src": "/images/disneyland/pixar-pier-sunset-1600.webp",
+    "srcset": "/images/disneyland/pixar-pier-sunset-800.webp 800w, /images/disneyland/pixar-pier-sunset-1600.webp 1600w",
+    "width": 1600,
+    "height": 1066,
+    "alt": "Pixar Pier at Disney California Adventure at sunset, with the Incredicoaster's red tracks and the Mickey face on Pixar Pal-A-Round reflected in the water.",
+    "caption": "Pixar Pier at sunset in Disney California Adventure. Every hotel here is a short walk from both parks. Photo: Ryan Ranahan"
+  }
 }

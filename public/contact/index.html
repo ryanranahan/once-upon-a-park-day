@@ -322,7 +322,7 @@
           if (subject) subject.value = "New message from Once Upon a Park Day";
           if (redirect) redirect.value = window.location.origin + "/contact/thanks/";
           if (replyto && replyto.parentNode) replyto.parentNode.removeChild(replyto);
-          showStatus("success", "Thanks — your message was sent. I'll get back to you as soon as I can.");
+          showStatus("success", "Thanks. Your message was sent. I'll get back to you as soon as I can.");
           resetButton();
         } else {
           var err = (result.data && (result.data.message || result.data.error)) || "Something went wrong. Please try again, or email hello@onceuponaparkday.com.";

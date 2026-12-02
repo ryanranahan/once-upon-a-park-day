@@ -92,7 +92,7 @@ This is a different product. It is a one-park-per-day ticket, not a Park Hopper,
 
 As quoted in planner materials and in reporting by The Disney Scoop and Disney Tourist Blog:
 
-- Sales began **December 1, 2026** (not January 4 — January 4 is when you can start using the tickets).
+- Sales began **December 1, 2026** (not January 4. January 4 is when you can start using the tickets).
 - A 3-day ticket is **$340**; a 4-day ticket is **$384**.
 - Tickets are valid from **January 4, 2027**, and expire **13 days after first use or on May 27, 2027**, whichever comes first.
 - Park reservations are required, limited in number, allocated specifically to this offer, and not guaranteed. Reservations for general tickets can still be open after this offer's reservation pool is full.
@@ -110,6 +110,6 @@ If you do not qualify for the resident offer, or you are visiting from outside t
 
 Either way, do not buy until you have looked at reservation availability for your dates. A cheap ticket without a reservation for the day you want to go is not a completed plan.
 
-A limited-time hotel offer is also in today's official announcement — up to 20% off Sunday–Thursday nights for select stays beginning January 4 through February 25, 2027, with booking through February 17, 2027, and other room-type and combinability limits. That is not a ticket deal, and it is not combinable with other hotel discounts. Our [Disneyland Resort hotels page](/disneyland/) explains the three on-site hotels in plain English.
+A limited-time hotel offer is also in today's official announcement: up to 20% off Sunday–Thursday nights for select stays beginning January 4 through February 25, 2027, with booking through February 17, 2027, and other room-type and combinability limits. That is not a ticket deal, and it is not combinable with other hotel discounts. Our [Disneyland Resort hotels page](/disneyland/) explains the three on-site hotels in plain English.
 
 If you're new here, I write these guides on [Once Upon a Park Day](/about/). The site is independent and is not affiliated with The Walt Disney Company. I do not sell these tickets.

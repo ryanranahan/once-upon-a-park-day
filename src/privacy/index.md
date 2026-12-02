@@ -12,7 +12,7 @@ This site is operated by Ryan Ranahan. There is no separate legal entity behind 
 
 ## Analytics
 
-The site uses Google Analytics to understand how people find and use the pages — for example, which guides are read most, and whether someone arrived from a search result. Google Analytics sets cookies on your browser and may collect information such as the pages you visit, the approximate area you are in, your browser and device type, and how you arrived here. I use this to improve the site, not to sell a list of visitors or to build advertising profiles.
+The site uses Google Analytics to understand how people find and use the pages, for example, which guides are read most, and whether someone arrived from a search result. Google Analytics sets cookies on your browser and may collect information such as the pages you visit, the approximate area you are in, your browser and device type, and how you arrived here. I use this to improve the site, not to sell a list of visitors or to build advertising profiles.
 
 You can opt out of Google Analytics with Google's [browser add-on](https://tools.google.com/dlpage/gaoptout). You can also block or delete cookies in your browser settings. If you do, some parts of the web may work differently, but the guides on this site do not require analytics cookies to be read.
 

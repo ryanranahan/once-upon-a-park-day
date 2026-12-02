@@ -6,7 +6,7 @@ summary: "A month-by-month 2027 Disneyland calendar for the returning nighttime 
 description: "Official 2027 Disneyland dates for nighttime shows, the new Muppets projection, Bluey and Bingo, festivals and after-hours events, as of December 1, 2026."
 image: /images/planning-table.svg
 imageAlt: "A simple illustrated travel-planning table with a map, compass and notebook."
-tldr: "As of December 1, 2026, Disneyland Resort has published its 2027 entertainment calendar. A refreshed Remember… Dreams Come True, an updated classic World of Color, and the new The Muppets Take Carthay Circle projection join the lineup beginning February 19, 2027, for a limited time. Magic Happens returns to Disneyland Park on May 25 with a new Encanto float, and Bluey and Bingo debut the same day at Stage 17 in Hollywood Land. Festivals, after-hours parties and a limited-time return of Hyperspace Mountain fill the rest of the year. Always confirm nightly schedules in the Disneyland app or on Disneyland.com — Disney has not published every showtime yet."
+tldr: "As of December 1, 2026, Disneyland Resort has published its 2027 entertainment calendar. A refreshed Remember… Dreams Come True, an updated classic World of Color, and the new The Muppets Take Carthay Circle projection join the lineup beginning February 19, 2027, for a limited time. Magic Happens returns to Disneyland Park on May 25 with a new Encanto float, and Bluey and Bingo debut the same day at Stage 17 in Hollywood Land. Festivals, after-hours parties and a limited-time return of Hyperspace Mountain fill the rest of the year. Always confirm nightly schedules in the Disneyland app or on Disneyland.com. Disney has not published every showtime yet."
 keywords: [Disneyland 2027 calendar, Remember Dreams Come True 2027, World of Color 2027, The Muppets Take Carthay Circle, Bluey Disneyland, Magic Happens parade 2027]
 about: [Disneyland Resort, Disney California Adventure, Disneyland Park]
 faq:
@@ -17,7 +17,7 @@ faq:
   - q: "When do Bluey and Bingo start meeting guests?"
     a: "Beginning May 25, 2027, Bluey and Bingo will greet guests for the first time at Stage 17 in Hollywood Land at Disney California Adventure Park. Disney says more details on that character experience will be shared later. Bluey's Best Day Ever continues at the Fantasyland Theatre in Disneyland Park on select days in 2027."
   - q: "Does 2027 include a new ride opening at Disneyland?"
-    a: "The official 2027 announcement focuses on nighttime spectaculars, entertainment, festivals and seasonal celebrations — not a new attraction opening. It does include a limited-time return of Hyperspace Mountain from April 1 through May 23, 2027."
+    a: "The official 2027 announcement focuses on nighttime spectaculars, entertainment, festivals and seasonal celebrations. Not a new attraction opening. It does include a limited-time return of Hyperspace Mountain from April 1 through May 23, 2027."
 sources:
   - title: "Disneyland Resort Unveils Must-See Experiences in 2027 with Nighttime Spectaculars, New Entertainment, Seasonal Celebrations and More"
     url: "https://www.prnewswire.com/news-releases/disneyland-resort-unveils-must-see-experiences-in-2027-with-nighttime-spectaculars-new-entertainment-seasonal-celebrations-and-more-302953920.html"
@@ -36,7 +36,7 @@ related:
     url: "/about/"
 ---
 
-Disneyland Resort published its 2027 entertainment calendar today, December 1, 2026. The official release is the source for every date in this post. Showtimes, parade routes and character locations can still change, and some experiences are described only in outline, so treat this as a planning calendar — then confirm the week's schedule in the Disneyland app or on [Disneyland.com](https://disneyland.disney.go.com/) before you go.
+Disneyland Resort published its 2027 entertainment calendar today, December 1, 2026. The official release is the source for every date in this post. Showtimes, parade routes and character locations can still change, and some experiences are described only in outline, so treat this as a planning calendar, then confirm the week's schedule in the Disneyland app or on [Disneyland.com](https://disneyland.disney.go.com/) before you go.
 
 The headline news is a limited-time return of two classic nighttime spectaculars beginning February 19, plus a new Muppets projection on Buena Vista Street. Summer planning starts on May 25, when Magic Happens comes back and Bluey and Bingo begin meeting guests. In between, the usual festival year and a full slate of separately ticketed after-hours events give you a reason to aim for almost any month.
 
@@ -44,7 +44,7 @@ If you're also comparing ticket prices, two admission offers for this same winte
 
 ## February 19: the nighttime shows that will shape spring trips
 
-Beginning February 19, 2027, for a limited time, Disneyland Park brings back a refreshed **Remember… Dreams Come True**. Disney describes it as a fireworks spectacular at Sleeping Beauty Castle on select nights, with projections — for the first time, the official release says — on Main Street, U.S.A., "it's a small world" and the Rivers of America.
+Beginning February 19, 2027, for a limited time, Disneyland Park brings back a refreshed **Remember… Dreams Come True**. Disney describes it as a fireworks spectacular at Sleeping Beauty Castle on select nights, with projections (for the first time, the official release says) on Main Street, U.S.A., "it's a small world" and the Rivers of America.
 
 The same date, also for a limited time, Disney California Adventure Park brings back an updated take on the original **World of Color** at Paradise Bay. Officially, it features scenes from *The Little Mermaid*, *The Lion King*, *Finding Nemo* and *Toy Story*, along with a special arrangement of the 1960s "Walt Disney's Wonderful World of Color" theme.
 
@@ -123,7 +123,7 @@ For more on the After Dark series, including what's included on those nights, se
 
 Downtown Disney District will add **Bopo Go!**, an Asian café concept, plus two new dining spots from chef Joe Isidori: **Arthur & Sons Steakhouse** and **Pearl's Roadside BBQ**. The official announcement does not give opening dates, so I am not attaching any here.
 
-The Hotels of the Disneyland Resort — Disneyland Hotel, Disney's Grand Californian Hotel & Spa and Pixar Place Hotel — are described in the same release as part of a 2027 visit, with a separate limited-time hotel offer (up to 20% off Sunday–Thursday nights for select stays beginning January 4 through February 25, 2027). Hotel differences are covered on our [Disneyland Resort hotels page](/disneyland/).
+The Hotels of the Disneyland Resort (Disneyland Hotel, Disney's Grand Californian Hotel & Spa and Pixar Place Hotel) are described in the same release as part of a 2027 visit, with a separate limited-time hotel offer (up to 20% off Sunday–Thursday nights for select stays beginning January 4 through February 25, 2027). Hotel differences are covered on our [Disneyland Resort hotels page](/disneyland/).
 
 I've spent a long time in travel marketing, which mostly means I read calendars like this for the limits: "limited time," "select nights," "stay tuned" and "separately ticketed" are doing a lot of work. The dates above are useful for choosing a month. They are not a promise that a given show will run on the night you visit.
 

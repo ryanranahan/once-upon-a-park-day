@@ -4,7 +4,7 @@ date: 2026-11-23
 updated: 2026-12-02
 category: Disneyland news
 summary: "The opening-weekend candy cane dates have passed. Here's how the wristband system works, and the remaining December dates at Candy Palace and Trolley Treats."
-tldr: "Handmade candy canes are still being sold on scheduled dates through Christmas. The first release was November 27 at Candy Palace and Candy Kitchen in Disneyland Park, then November 28 and 29 at Trolley Treats in Disney California Adventure. Disney is using wristbands — not a mobile waitlist — with a limit of one cane per guest per day. Get to the gates early, walk straight to the shop, and plan your day around the return time printed on the band."
+tldr: "Handmade candy canes are still being sold on scheduled dates through Christmas. The first release was November 27 at Candy Palace and Candy Kitchen in Disneyland Park, then November 28 and 29 at Trolley Treats in Disney California Adventure. Disney is using wristbands (not a mobile waitlist) with a limit of one cane per guest per day. Get to the gates early, walk straight to the shop, and plan your day around the return time printed on the band."
 keywords: [Disneyland candy canes 2026, candy cane wristbands, Candy Palace, Trolley Treats, Disneyland holidays]
 about: [Disneyland Park, Disney California Adventure, Disneyland holidays]
 faq:

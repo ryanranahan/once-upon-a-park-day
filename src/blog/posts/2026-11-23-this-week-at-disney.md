@@ -33,7 +33,7 @@ A few things moved at once this week, and they're easy to mix together. Here's w
 
 Members of the **Craft Maintenance Council** rejected Walt Disney World's latest contract offer on **Saturday, November 21**. The count, in a [release from the Southern Regional Council of Carpenters](https://southernrcc.org/2026/11/21/carpenters-union-members-vote-down-disney-contract/), was **231 yes and 735 no**.
 
-The council is a group of eight skilled-trade unions whose members include attraction mechanics, transportation maintenance, carpenters, painters, and other facilities roles — the people who keep the rides and the buildings running. Voting ran from 6 a.m. to 6 p.m. on Friday and Saturday at the Embassy Suites on International Drive.
+The council is a group of eight skilled-trade unions whose members include attraction mechanics, transportation maintenance, carpenters, painters, and other facilities roles: the people who keep the rides and the buildings running. Voting ran from 6 a.m. to 6 p.m. on Friday and Saturday at the Embassy Suites on International Drive.
 
 This was the **second** offer members have turned down. The current contract expired on **September 28, 2026**, and has been extended month to month while talks continue. A first offer was voted down on October 13. A strike-authorization vote that had been discussed for mid-November was set aside so members could vote on this revised proposal instead.
 
@@ -69,7 +69,7 @@ At **La Hacienda de San Angel**, several tacos and the Cowboy Ribeye for Two cam
 - **Porterhouse**, $125
 - **Volcan de Chocolate**, $16
 
-Guacamole dropped from $16 to $13. A number of other starters, sides, and desserts went up a dollar or two, and Carne Asada moved from $54 to $56. If you have a reservation, skim the current menu before you go — the old taco list is not what you'll be ordering from.
+Guacamole dropped from $16 to $13. A number of other starters, sides, and desserts went up a dollar or two, and Carne Asada moved from $54 to $56. If you have a reservation, skim the current menu before you go: the old taco list is not what you'll be ordering from.
 
 ## New merch at both coasts
 

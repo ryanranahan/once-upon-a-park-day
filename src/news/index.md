@@ -45,9 +45,9 @@ These are Disney's own published offers, summarized in plain English. Last check
 
 ## From the blog, December 1, 2026
 
-- [Anaheim in 2027, Month by Month: When to Go for Every New Show](/blog/anaheim-2027-month-by-month/) — official dates for the returning nighttime spectaculars, Bluey and Bingo, festivals and after-hours nights.
-- [Two California Park Ticket Deals Just Dropped. Which One Fits Your Family?](/blog/disneyland-2027-ticket-deals/) — the $249 SoCal 3-day Park Hopper compared with the 20% off 3- and 4-day one-park-per-day tickets, including the fine print.
-- [Rainy Week in Orlando? What to Do When the Water Parks Shut Down](/blog/orlando-rainy-week-water-parks/) — a backup plan while Blizzard Beach is weather-closed and Typhoon Lagoon is in refurbishment.
+- [Anaheim in 2027, Month by Month: When to Go for Every New Show](/blog/anaheim-2027-month-by-month/): official dates for the returning nighttime spectaculars, Bluey and Bingo, festivals and after-hours nights.
+- [Two California Park Ticket Deals Just Dropped. Which One Fits Your Family?](/blog/disneyland-2027-ticket-deals/): the $249 SoCal 3-day Park Hopper compared with the 20% off 3- and 4-day one-park-per-day tickets, including the fine print.
+- [Rainy Week in Orlando? What to Do When the Water Parks Shut Down](/blog/orlando-rainy-week-water-parks/): a backup plan while Blizzard Beach is weather-closed and Typhoon Lagoon is in refurbishment.
 
 ## 2027 news to know
 

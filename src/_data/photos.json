@@ -49,7 +49,8 @@
       "changes": "cropped and resized"
     },
     "place": "Disney's All-Star Movies Resort",
-    "page": "/resorts/all-star-movies/"
+    "page": "/resorts/all-star-movies/",
+    "retired": "Replaced by Ryan's own photo in December 2026"
   },
   "wdw/all-star-sports": {
     "src": "/images/commons/wdw-all-star-sports-1600.jpg",
@@ -66,7 +67,8 @@
       "changes": "cropped and resized"
     },
     "place": "Disney's All-Star Sports Resort",
-    "page": "/resorts/all-star-sports/"
+    "page": "/resorts/all-star-sports/",
+    "retired": "Replaced by Ryan's own photo in December 2026"
   },
   "wdw/animal-kingdom-lodge": {
     "src": "/images/commons/wdw-animal-kingdom-lodge-1600.jpg",
@@ -111,7 +113,7 @@
     "height": 1067,
     "alt": "Disney's Beach Club Resort reflected in a quiet waterway on a sunny day",
     "credit": {
-      "author": "Benoît Prieur",
+      "author": "Beno\u00eet Prieur",
       "license": "CC0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Disney%27s_Beach_Club_Resort_en_janvier_2022.JPG",
@@ -223,7 +225,8 @@
       "changes": "cropped and resized"
     },
     "place": "Island Tower at Disney's Polynesian Villas & Bungalows",
-    "page": "/resorts/island-tower/"
+    "page": "/resorts/island-tower/",
+    "retired": "Replaced by Ryan's own photo in December 2026"
   },
   "wdw/old-key-west": {
     "src": "/images/commons/wdw-old-key-west-1600.jpg",
@@ -256,7 +259,7 @@
       "file": "File:Giraffe (15399944624).jpg",
       "changes": "cropped and resized"
     },
-    "place": "Disney's Animal Kingdom Villas – Kidani Village",
+    "place": "Disney's Animal Kingdom Villas \u2013 Kidani Village",
     "page": "/resorts/kidani-village/"
   },
   "wdw/polynesian-village": {
@@ -327,7 +330,7 @@
       "file": "File:POFQ Resort Building 1.jpg",
       "changes": "cropped and resized"
     },
-    "place": "Disney's Port Orleans Resort – French Quarter",
+    "place": "Disney's Port Orleans Resort \u2013 French Quarter",
     "page": "/resorts/port-orleans-french-quarter/"
   },
   "wdw/port-orleans-riverside": {
@@ -344,7 +347,7 @@
       "file": "File:Orlando - Disney World - Disney's Port Orleans Resort - Riverside - Oak Manor (17011914267).jpg",
       "changes": "cropped and resized"
     },
-    "place": "Disney's Port Orleans Resort – Riverside",
+    "place": "Disney's Port Orleans Resort \u2013 Riverside",
     "page": "/resorts/port-orleans-riverside/"
   },
   "wdw/riviera": {
@@ -467,7 +470,8 @@
       "changes": "cropped and resized"
     },
     "place": "Disney's Grand Californian Hotel & Spa",
-    "page": "/disneyland/hotels/grand-californian/"
+    "page": "/disneyland/hotels/grand-californian/",
+    "retired": "Replaced by Ryan's own photo in December 2026"
   },
   "uo/portofino-bay": {
     "src": "/images/commons/uo-portofino-bay-1600.jpg",
@@ -739,7 +743,7 @@
       "file": "File:Universal's Endless Summer Resort 03.jpg",
       "changes": "cropped and resized"
     },
-    "place": "Universal Endless Summer Resort – Surfside Inn and Suites",
+    "place": "Universal Endless Summer Resort \u2013 Surfside Inn and Suites",
     "page": "/universal-orlando/hotels/endless-summer-surfside/"
   },
   "uo/endless-summer-dockside": {
@@ -756,7 +760,7 @@
       "file": "File:Universal's Endless Summer Resort 02.jpg",
       "changes": "cropped and resized"
     },
-    "place": "Universal Endless Summer Resort – Dockside Inn and Suites",
+    "place": "Universal Endless Summer Resort \u2013 Dockside Inn and Suites",
     "page": "/universal-orlando/hotels/endless-summer-dockside/"
   },
   "blog/dl-after-dark": {
