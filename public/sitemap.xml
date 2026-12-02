@@ -104,9 +104,6 @@
     <loc>https://once-upon-a-park-day.pages.dev/about/how-we-research/</loc>
   </url>
   <url>
-    <loc>https://once-upon-a-park-day.pages.dev/about/photo-credits/</loc>
-  </url>
-  <url>
     <loc>https://once-upon-a-park-day.pages.dev/contact/</loc>
   </url>
   <url>
@@ -201,9 +198,6 @@
   </url>
   <url>
     <loc>https://once-upon-a-park-day.pages.dev/resorts/beach-club-villas-resort/</loc>
-  </url>
-  <url>
-    <loc>https://once-upon-a-park-day.pages.dev/resorts/boardwalk-inn-resort/</loc>
   </url>
   <url>
     <loc>https://once-upon-a-park-day.pages.dev/resorts/boardwalk-villas-resort/</loc>
@@ -404,7 +398,7 @@
     <loc>https://once-upon-a-park-day.pages.dev/universal-orlando/</loc>
   </url>
   <url>
-    <loc>https://once-upon-a-park-day.pages.dev/about/</loc>
+    <loc>https://once-upon-a-park-day.pages.dev/about/photo-credits/</loc>
   </url>
   <url>
     <loc>https://once-upon-a-park-day.pages.dev/blog/</loc>
@@ -413,6 +407,12 @@
     <loc>https://once-upon-a-park-day.pages.dev/</loc>
   </url>
   <url>
+    <loc>https://once-upon-a-park-day.pages.dev/resorts/boardwalk-inn-resort/</loc>
+  </url>
+  <url>
     <loc>https://once-upon-a-park-day.pages.dev/resorts/port-orleans-riverside-resort/</loc>
+  </url>
+  <url>
+    <loc>https://once-upon-a-park-day.pages.dev/about/</loc>
   </url>
 </urlset>
