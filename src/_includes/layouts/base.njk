@@ -21,7 +21,7 @@
 {%- set heroPhoto = (ship.photo or photos["ship/" + ship.slug]) if ship else ((ogResort.photo or photos[photoPrefix + "/" + ogResort.slug]) if ogResort else (photos[photo] if (photo and photo.length) else null)) -%}
 {%- set resortHero = ogResort.photos.hero if (ogResort and ogResort.photos and ogResort.photos.hero) else none -%}
 {%- set shareImage = ogImage or image or heroSrc or (resortHero.fallback if resortHero else none) or (resortHero.src if resortHero else none) or (heroPhoto.src if heroPhoto else site.ogImage) -%}
-{%- set shareImageAlt = (resortHero.alt if resortHero else (heroPhoto.alt if heroPhoto else none)) -%}
+{%- set shareImageAlt = (resortHero.alt if resortHero else (heroPhoto.alt if heroPhoto else (imageAlt if imageAlt else none))) -%}
 <title>{{ metaTitle }}</title>
 <meta name="description" content="{{ metaDesc }}">
 {% if noindex %}<meta name="robots" content="noindex">

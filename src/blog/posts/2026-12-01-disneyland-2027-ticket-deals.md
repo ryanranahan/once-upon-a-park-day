@@ -4,8 +4,18 @@ date: 2026-12-01
 category: Disneyland news
 summary: "The $249 SoCal 3-day Park Hopper compared with 20% off 3- and 4-day one-park-per-day tickets, with the fine print side by side."
 description: "Compare the $249 SoCal 3-day Park Hopper with 20% off 3- and 4-day one-park-per-day tickets, including fine print, as of December 1, 2026."
-image: /images/planning-table.svg
-imageAlt: "A simple illustrated travel-planning table with a map, compass and notebook."
+image: /images/blog/disneyland-2027-ticket-deals/card-800.webp
+imageAlt: "Sleeping Beauty Castle at Disneyland, seen from the hub on a clear day."
+imageSrcsetAvif: "/images/blog/disneyland-2027-ticket-deals/card-400.avif 400w, /images/blog/disneyland-2027-ticket-deals/card-800.avif 800w"
+imageSrcsetWebp: "/images/blog/disneyland-2027-ticket-deals/card-400.webp 400w, /images/blog/disneyland-2027-ticket-deals/card-800.webp 800w"
+imageSizes: "(max-width: 820px) 92px, 170px"
+ogImage: /images/blog/disneyland-2027-ticket-deals/og-1200.webp
+heroSrc: /images/blog/disneyland-2027-ticket-deals/hero-1200.webp
+heroSrcset: "/images/blog/disneyland-2027-ticket-deals/hero-800.webp 800w, /images/blog/disneyland-2027-ticket-deals/hero-1200.webp 1200w, /images/blog/disneyland-2027-ticket-deals/hero-2000.webp 2000w"
+heroSrcsetAvif: "/images/blog/disneyland-2027-ticket-deals/hero-800.avif 800w, /images/blog/disneyland-2027-ticket-deals/hero-1200.avif 1200w, /images/blog/disneyland-2027-ticket-deals/hero-2000.avif 2000w"
+heroWidth: 1200
+heroHeight: 800
+photoCredit: "Photo: Ryan Ranahan"
 tldr: "As of December 1, 2026, two Disneyland Resort ticket offers are on sale for visits beginning January 4, 2027, and ending May 27, 2027. Eligible Southern California residents can buy a 3-day Park Hopper for $249, or $354 with Lightning Lane Multi Pass, directly under Disney's published offer. A separate 20% off promotion, sold through Authorized Disney Vacation Planners and travel agents rather than as a standard Disneyland.com checkout option, prices a 3-day one-park-per-day ticket at $340 and a 4-day one-park-per-day ticket at $384. Both require park reservations, which are limited and not guaranteed. The SoCal ticket can be used on nonconsecutive days through May 27. The 20% tickets expire 13 days after first use or on May 27, whichever comes first, and do not include Park Hopper."
 keywords: [Disneyland SoCal resident ticket 2027, Disneyland 20% off tickets, 3-day Park Hopper $249, Disneyland ticket deals 2027]
 about: [Disneyland Resort tickets, Southern California resident ticket offer]
