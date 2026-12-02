@@ -6,7 +6,7 @@ const SECTION_NAMES = {
   disneyland: "Disneyland Resort",
   "universal-orlando": "Universal Orlando",
   cruises: "Disney Cruise Line",
-  blog: "Blog",
+  blog: "News & Blog",
   planning: "Planning",
   news: "Deals and news",
   about: "About",

@@ -41,8 +41,10 @@ p{margin:0}
 .icon-btn:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
 .nav-search-link{display:none}
 .main-nav{display:flex;align-items:center;gap:4px}
-.main-nav a{padding:12px;text-decoration:none;font-weight:700;color:var(--navy)}
+.main-nav a{padding:12px;text-decoration:none;font-weight:700;color:var(--navy);white-space:nowrap}
 .main-nav a.btn{padding:0 20px;margin-left:8px;color:var(--navy)}
+@media (min-width:821px) and (max-width:1100px){.header-row{gap:12px}.logo img{height:44px}.main-nav{gap:0}.main-nav a{padding:10px 7px;font-size:15px}.main-nav a.btn{padding:0 14px;margin-left:4px;font-size:15px;min-height:44px}}
+@media (min-width:821px) and (max-width:900px){.logo img{height:40px}.main-nav a{padding:10px 5px;font-size:14px}.main-nav a.btn{padding:0 12px;font-size:14px}}
 .icon-btn{display:none;width:44px;height:44px;border:0;background:transparent;border-radius:12px;align-items:center;justify-content:center;cursor:pointer;color:var(--navy)}
 .awning{height:10px;background:repeating-linear-gradient(90deg,var(--red) 0 28px,var(--white) 28px 56px,var(--yellow) 56px 84px,var(--white) 84px 112px)}
 
@@ -90,8 +92,9 @@ p{margin:0}
 .latest-main{flex:2 1 520px;display:flex;flex-direction:column;gap:20px;align-items:flex-start}
 .latest-side{flex:1 1 300px;display:flex;flex-direction:column;gap:20px}
 .post{display:flex;gap:20px;padding:18px;width:100%}
-.post picture{flex:0 0 170px;width:170px;height:120px;display:block}
-.post img{width:100%;height:100%;object-fit:cover;border-radius:14px}
+.post picture,.post>img{flex:0 0 170px;width:170px;height:120px;display:block}
+.post img{object-fit:cover;border-radius:14px}
+.post picture img{width:100%;height:100%}
 .post h3{font-weight:600;font-size:23px;line-height:1.2;margin:6px 0}
 .post h3 a{color:var(--navy);text-decoration:none}
 .post .meta{font-size:15px;color:var(--muted)}
@@ -100,6 +103,8 @@ p{margin:0}
 .signup .field label{color:var(--white)}
 .deal h3{font-weight:600;font-size:24px}
 .deal small{font-size:14px}
+.news-callout{padding:24px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.news-callout h3{font-weight:600;font-size:24px}
 
 /* About, signup, footer */
 .about{display:flex;flex-wrap:wrap;align-items:center;gap:28px;padding:32px;border-radius:28px}
@@ -160,7 +165,7 @@ p{margin:0}
   .topic small{font-size:14px;padding:4px 12px 12px}
   .latest-row{gap:20px}
   .post{gap:12px;padding:12px}
-  .post picture{flex-basis:92px;width:92px;height:92px}
+  .post picture,.post>img{flex-basis:92px;width:92px;height:92px}
   .post img{border-radius:12px}
   .post h3{font-size:18px;margin:4px 0}
   .deal .btn{width:100%}
@@ -235,6 +240,22 @@ li.todo{list-style:none;margin:6px 0}
 .resort-card:hover{border-color:var(--red)}
 .fineprint{color:var(--muted);font-size:15px;margin-top:40px}
 .post-list{display:flex;flex-direction:column;gap:16px;max-width:820px}
+.blog-intro{max-width:820px;display:flex;flex-direction:column;gap:12px;margin-bottom:36px}
+.blog-intro h2{margin-bottom:0}
+.blog-intro p{font-size:18px;line-height:1.6}
+.featured-posts{max-width:820px;margin-bottom:48px}
+.featured-post{display:flex;flex-wrap:wrap;overflow:hidden;border-color:var(--yellow);box-shadow:0 8px 0 var(--yellow)}
+.featured-post[hidden]{display:none}
+.featured-img{flex:1 1 320px;min-height:240px;display:block}
+.featured-img img{width:100%;height:100%;object-fit:cover;display:block}
+.featured-copy{flex:1 1 320px;display:flex;flex-direction:column;gap:10px;align-items:flex-start;padding:28px}
+.section .featured-copy h2{font-size:30px;line-height:1.15;margin:0}
+.featured-copy h2 a{color:var(--navy);text-decoration:none}
+.featured-copy .meta{font-size:15px;color:var(--muted)}
+.featured-summary{font-size:17px;line-height:1.5}
+.featured-copy .btn{margin-top:8px}
+.section h2.blog-all{margin-bottom:20px}
+@media (max-width:820px){.featured-img{min-height:200px}.featured-copy{padding:20px}.section .featured-copy h2{font-size:24px}.blog-intro p{font-size:17px}}
 .prose h2{font-size:28px}
 .prose ul{padding-left:22px}
 .prose li{margin:6px 0}

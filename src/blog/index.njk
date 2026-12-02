@@ -1,20 +1,58 @@
 ---
 layout: layouts/base.njk
 section: blog
-title: Blog
+title: News & Blog
 description: News, planning notes, and first-timer guides from Once Upon A Park Day, covering Disney resorts, cruises, and park trips.
 ---
 <section class="page-hero">
   <div class="wrap page-hero-row">
     <div class="page-hero-copy">
-      <p class="eyebrow">The blog</p>
+      <p class="eyebrow">News &amp; Blog</p>
       <h1>Trip reports, news and tips</h1>
       <p class="lead">Shorter, more personal posts to go with the guides. Newest first.</p>
     </div>
   </div>
 </section>
 
-<div class="wrap section">
+<div class="wrap section blog-top">
+  <div class="blog-intro">
+    <h2>What you'll find here</h2>
+    <p>The guides cover every resort and ship in depth. The blog is for the things that change week to week: ticket deals, ride closures and reopenings, dining shake-ups, holiday events, and new cruise itineraries.</p>
+    <p>Each post sticks to what Disney has actually announced, flags what is still unconfirmed, and explains what it means if you are planning a first trip. Details are checked against Disney's official pages on the day a post goes up, so look at the date before you book anything.</p>
+  </div>
+
+  {#- Featured: one post picked at random from the week before the newest post. The first candidate
+      (the newest) is shown by default; a small script swaps in a random one on each visit. -#}
+  {% set newest = collections.post[0] %}
+  {% if newest %}
+  <div class="featured-posts" data-featured>
+  {% for post in collections.post %}
+    {% if (newest.date - post.date) <= 691200000 %}
+    {% set pp = photos[post.data.photo] if post.data.photo else null %}
+    <article class="card featured-post"{% if not loop.first %} hidden{% endif %}>
+      <a class="featured-img" href="{{ post.url }}" tabindex="-1" aria-hidden="true"><img src="{{ post.data.image or (pp.src if pp else '/images/planning-table.svg') }}" alt="" width="800" height="533" loading="lazy" decoding="async"></a>
+      <div class="featured-copy">
+        <span class="eyebrow">Featured · {{ post.data.category or "Blog" }}</span>
+        <h2><a href="{{ post.url }}">{{ post.data.title }}</a></h2>
+        <p class="meta"><time datetime="{{ post.date | isoDate }}">{{ post.date | readableDate }}</time></p>
+        {% if post.data.summary %}<p class="featured-summary">{{ post.data.summary }}</p>{% endif %}
+        <a class="btn btn-red" href="{{ post.url }}">Read the post</a>
+      </div>
+    </article>
+    {% endif %}
+  {% endfor %}
+  </div>
+  <script>
+    (function () {
+      var items = document.querySelectorAll('[data-featured] .featured-post');
+      if (items.length < 2) return;
+      var pick = Math.floor(Math.random() * items.length);
+      for (var i = 0; i < items.length; i++) items[i].hidden = i !== pick;
+    })();
+  </script>
+  {% endif %}
+
+  <h2 class="blog-all">All posts</h2>
   <div class="post-list">
   {% for post in collections.post %}
     <article class="card post">
