@@ -51,6 +51,13 @@ eleventyComputed:
     {% elif ship.overview %}<p class="firsthand-soon">First-hand notes coming soon. This ship guide is put together from research.</p>{% endif %}
     {% endif %}
 
+    {% if ship.photos and (ship.photos.stern or ship.photos.palms) %}
+    <div class="photo-row">
+      {% if ship.photos and ship.photos.stern %}{% set photo = ship.photos.stern %}{% include "guide-responsive-photo.njk" %}{% endif %}
+      {% if ship.photos and ship.photos.palms %}{% set photo = ship.photos.palms %}{% include "guide-responsive-photo.njk" %}{% endif %}
+    </div>
+    {% endif %}
+
     <h2 id="facts">Ship facts</h2>
     <div class="card facts facts-inline">
       <dl>
@@ -101,6 +108,10 @@ eleventyComputed:
     {% if ship.itineraries %}
     <h2 id="itineraries">Itineraries and ports</h2>
     <p>Where the {{ ship.name }} is scheduled to sail, from now through Disney's latest published schedule. Dates and ports can change, so always check Disney's site before you book.</p>
+    {% if ship.photos and ship.photos.rope %}
+    {% set photo = ship.photos.rope %}
+    {% include "guide-responsive-photo.njk" %}
+    {% endif %}
     <div class="itins">
       {% for it in ship.itineraries %}
       <section class="card itin">
