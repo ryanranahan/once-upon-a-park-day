@@ -3,8 +3,8 @@ title: "The Cinnamon Roll Line Just Got Shorter: How to Mobile Order Magic Kingd
 headline: "The Cinnamon Roll Line Just Got Shorter: How to Mobile Order Magic Kingdom's Most Famous Pastry"
 date: 2026-12-03
 category: Walt Disney World news
-summary: "Gaston's Tavern in Fantasyland now lists Mobile Orders on Disney's site. Here is how to mobile order the warm cinnamon roll and LeFou's Brew, what is reported about pickup windows and hours, and a rope drop plan."
-description: "Gaston's Tavern at Magic Kingdom now takes mobile orders. How to order the warm cinnamon roll and LeFou's Brew in the My Disney Experience app, what is reported about 15-minute pickup windows and hours, and a rope drop pickup tip."
+summary: "Gaston's Tavern in Fantasyland now lists Mobile Orders on Disney's site. Here is how to mobile order the warm cinnamon roll and LeFou's Brew in the My Disney Experience app, and a rope drop plan."
+description: "Gaston's Tavern at Magic Kingdom now takes mobile orders. How to order the warm cinnamon roll and LeFou's Brew in the My Disney Experience app, and a rope drop pickup tip."
 image: /images/blog/gastons-tavern-mobile-order-cinnamon-roll/card-800.webp
 imageAlt: "Cinderella Castle at Magic Kingdom at night, lit in color, with the hub fountain in the foreground."
 imageSrcsetAvif: "/images/blog/gastons-tavern-mobile-order-cinnamon-roll/card-400.avif 400w, /images/blog/gastons-tavern-mobile-order-cinnamon-roll/card-800.avif 800w"
@@ -17,7 +17,7 @@ heroSrcsetAvif: "/images/blog/gastons-tavern-mobile-order-cinnamon-roll/hero-800
 heroWidth: 1200
 heroHeight: 800
 photoCredit: "Photo: Ryan Ranahan"
-tldr: "As of December 3, 2026, Disney's official Gaston's Tavern page lists Mobile Orders as a feature of the Fantasyland snack spot, which serves warm cinnamon rolls and LeFou's Brew, described as the tavern's signature non-alcoholic drink. To order, open the My Disney Experience app, choose Order Food, pick Gaston's Tavern, set an arrival time, pay, tap I'm Here, Prepare My Order when you reach the location, and collect your order at the Mobile Order Pick Up counter when the app notifies you. As reported by WDWMAGIC, Gaston's Tavern uses 15-minute pickup windows and the app lists hours of 8 a.m. to 8 p.m. Disney's page showed 9:00 a.m. to 6:00 p.m. for December 3, so hours depend on the date. Disney says mobile ordering is meant to cut time spent in line, but it does not promise any particular wait."
+tldr: "As of December 3, 2026, Disney's official Gaston's Tavern page lists Mobile Orders as a feature of the Fantasyland snack spot, which serves warm cinnamon rolls and LeFou's Brew, described as the tavern's signature non-alcoholic drink. To order, open the My Disney Experience app, choose Order Food, pick Gaston's Tavern, set an arrival time, pay, tap I'm Here, Prepare My Order when you reach the location, and collect your order at the Mobile Order Pick Up counter when the app notifies you. Disney's page showed 9:00 a.m. to 6:00 p.m. for December 3. Hours and the arrival times you can pick can vary by date, so check the Gaston's Tavern page and the My Disney Experience app for the day you visit. Disney says mobile ordering is meant to cut time spent in line, but it does not promise any particular wait."
 keywords: [Gaston's Tavern mobile order, Gaston's Tavern cinnamon roll, LeFou's Brew, Magic Kingdom mobile order, My Disney Experience mobile order, Magic Kingdom rope drop breakfast]
 about: [Gaston's Tavern, Magic Kingdom, Walt Disney World mobile order]
 faq:
@@ -26,9 +26,9 @@ faq:
   - q: "How do you mobile order at Gaston's Tavern?"
     a: "Per Disney's mobile ordering guide, open the My Disney Experience app, tap the plus button and choose Order Food, pick an available mobile order location and set your arrival time, choose your items and pay. When you are at the location during your arrival time, tap I'm Here, Prepare My Order so the kitchen can start. Disney's app then notifies you when your order is ready at the counter with the Mobile Order Pick Up sign."
   - q: "How long are the pickup windows at Gaston's Tavern?"
-    a: "As reported by WDWMAGIC, the windows run in 15-minute blocks. Disney's own mobile ordering guide says you set an arrival time and does not give a window length for each location."
+    a: "Disney's mobile ordering guide says you set an arrival time when you place the order. It does not publish a window length for each location. Open the My Disney Experience app for your date and use the arrival times it offers."
   - q: "What are Gaston's Tavern hours?"
-    a: "Disney's official page listed 9:00 a.m. to 6:00 p.m. for Thursday, December 3, 2026. As reported by WDWMAGIC, the app lists hours of 8 a.m. to 8 p.m. Hours can vary by date, so check the page and the app for the day you visit."
+    a: "Disney's official page listed 9:00 a.m. to 6:00 p.m. for Thursday, December 3, 2026. Hours can vary by date, so check the page and the My Disney Experience app for the day you visit."
   - q: "Is LeFou's Brew alcoholic?"
     a: "No. Disney describes LeFou's Brew as the restaurant's signature non-alcoholic drink."
   - q: "Do I need a park reservation to go to Gaston's Tavern?"
@@ -48,7 +48,6 @@ sources:
   - title: "Hours & Events Calendar"
     url: "https://disneyworld.disney.go.com/calendars/"
     site: Walt Disney World
-  - title: "Reported by WDWMAGIC: 15-minute pickup windows at Gaston's Tavern and app hours of 8 a.m. to 8 p.m."
 related:
   - title: "Magic Kingdom in December: closures and reopenings"
     url: "/blog/magic-kingdom-december-refurbishments/"
@@ -60,7 +59,7 @@ related:
     url: "/about/"
 ---
 
-Gaston's Tavern, the snack spot in Magic Kingdom's Fantasyland, now lists Mobile Orders on Disney's website. The tavern is known for its warm cinnamon roll and LeFou's Brew, and until now getting either meant standing at the counter. This post covers how to order ahead, what Disney confirms and what is only reported, and a plan for using it on a rope drop morning.
+Gaston's Tavern, the snack spot in Magic Kingdom's Fantasyland, now lists Mobile Orders on Disney's website. The tavern is known for its warm cinnamon roll and LeFou's Brew, and until now getting either meant standing at the counter. This post covers how to order ahead, what Disney confirms on its site, and a plan for using it on a rope drop morning.
 
 Disney's page describes Gaston's Tavern as serving "satisfying snacks, including warm cinnamon rolls," plus refreshing beverages like LeFou's Brew, "the restaurant's signature non-alcoholic drink." Once Upon a Park Day does not sell food or tickets, and there are no booking or affiliate links here. The site is independent and is not affiliated with The Walt Disney Company. Menus, hours and ordering features can change, so confirm them in the My Disney Experience app on the day you visit.
 
@@ -77,9 +76,7 @@ On [Disney's Gaston's Tavern page](https://disneyworld.disney.go.com/dining/magi
 
 I could not load the menu page's prices or the ordering screens, so I am not quoting prices here. Check the menu in the app before you order.
 
-## What is only reported
-
-As reported by WDWMAGIC, Gaston's Tavern mobile order is live with **15-minute pickup windows** for the cinnamon roll and LeFou's Brew, and the app lists the tavern's hours as **8 a.m. to 8 p.m.** Disney's own page showed shorter hours for December 3, so those two things do not line up. I could not check the app screens myself. Treat the pickup window length and the 8 a.m. to 8 p.m. hours as reported, and look at what the app shows for your date.
+Arrival times, the menu for your date, and the hours the tavern is open can differ from what a single day's page shows, so check the My Disney Experience app before you order.
 
 ## How to mobile order at Gaston's Tavern
 
@@ -109,7 +106,7 @@ If you would rather have the pastry later, the same steps work at other times of
 ## What I could not confirm
 
 - **Prices and the menu in the app.** I did not load the ordering screens.
-- **The 15-minute windows and the 8 a.m. to 8 p.m. hours.** They come from WDWMAGIC's report, not from a Disney page that I could read.
+- **The arrival times and hours the app shows for a given date.** Those can differ from the hours on Disney's Gaston's Tavern page, so check the app for the morning you go.
 - **How much shorter the line is.** Disney does not publish wait times for the pickup counter or order line, so I am not claiming a number.
 
 If you are new here, I write these guides on [Once Upon a Park Day](/about/). The site is independent and is not affiliated with The Walt Disney Company. I do not sell food or tickets.

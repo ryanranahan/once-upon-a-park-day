@@ -312,6 +312,9 @@ td.todo,th.todo{border-radius:0;border-left:0;padding:12px 14px}
 .hero-figure{margin:0}
 .hero-figure picture{display:block}
 .hero-figure .hero-img{display:block;max-width:none}
+.hero-figure.hero-portrait{max-width:400px}
+.hero-figure.hero-portrait .hero-img{aspect-ratio:auto;object-fit:contain;height:auto}
+
 .photo-credit{margin-top:18px;font-size:12.5px;line-height:1.4;color:inherit;opacity:.8}
 .photo-credit a{color:inherit}
 .soon-img{display:block;width:100%;height:auto;border-radius:22px;box-shadow:0 12px 0 var(--red)}

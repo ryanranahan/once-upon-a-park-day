@@ -83,7 +83,7 @@ If any of those rules matter to your plan, read the current terms at checkout. I
 </figure>
 
 <figure class="post-photo">
-  <img src="/images/blog/109-ticket-skips-magic-kingdom/hollywood-studios-1200.webp" srcset="/images/blog/109-ticket-skips-magic-kingdom/hollywood-studios-800.webp 800w, /images/blog/109-ticket-skips-magic-kingdom/hollywood-studios-1200.webp 1200w" sizes="(max-width: 820px) 100vw, 800px" width="1200" height="800" alt="A Hollywood Boulevard building at Disney's Hollywood Studios at dusk, with a lit tower, palms and a Once Upon a Time theater marquee." loading="lazy">
+  <img src="/images/blog/109-ticket-skips-magic-kingdom/hollywood-studios-1200.webp" srcset="/images/blog/109-ticket-skips-magic-kingdom/hollywood-studios-800.webp 800w, /images/blog/109-ticket-skips-magic-kingdom/hollywood-studios-1200.webp 1200w" sizes="(max-width: 820px) 100vw, 800px" width="1200" height="1799" alt="A Hollywood Boulevard building at Disney's Hollywood Studios at dusk, with a lit tower, palms and a Once Upon a Time theater marquee." loading="lazy">
   <figcaption>Hollywood Boulevard at Disney's Hollywood Studios. Photo: Ryan Ranahan</figcaption>
 </figure>
 
