@@ -43,9 +43,10 @@
         "Walking paths to the parks"
       ],
       "guide": {
-        "researched": true,
+        "author": "Ryan",
+        "experience": "I've stayed here multiple times",
         "checked": "November 2026",
-        "overview": "<p>Portofino Bay recreates an Italian harbor town, with pastel buildings around a bay. It's one of three hotels that include free Universal Express Unlimited.</p>",
+        "overview": "<p>I've stayed at Loews Portofino Bay Hotel multiple times.</p><p>Portofino Bay recreates an Italian harbor town, with pastel buildings around a bay. It's one of three hotels that include free Universal Express Unlimited.</p>",
         "suits": "<p>Families and couples who want the full set of perks and a quieter, more elegant setting.</p>",
         "pros": [
           "Free Express Unlimited",
@@ -278,9 +279,10 @@
         ]
       },
       "guide": {
-        "researched": true,
+        "author": "Ryan",
+        "experience": "I've stayed here multiple times",
         "checked": "November 2026",
-        "overview": "<p>Sapphire Falls has a Caribbean theme with waterfalls and a lagoon. It's in the Signature Collection but doesn't include Express Unlimited, which usually makes it cheaper than the three hotels that do.</p>",
+        "overview": "<p>I've stayed at Loews Sapphire Falls Resort multiple times.</p><p>Sapphire Falls has a Caribbean theme with waterfalls and a lagoon. It's in the Signature Collection but doesn't include Express Unlimited, which usually makes it cheaper than the three hotels that do.</p>",
         "suits": "<p>Families who want a Signature-level hotel and water taxi but don't need Express.</p>",
         "pros": [
           "Water taxi to the parks",

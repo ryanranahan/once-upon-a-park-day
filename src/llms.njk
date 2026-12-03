@@ -25,7 +25,7 @@ Each resort guide covers who the hotel suits, rooms, pools, dining, getting to t
 
 ## Universal Orlando Resort hotel guides
 {% for r in universal.hotels %}
-- [{{ r.name | safe }}]({{ site.url | safe }}/universal-orlando/hotels/{{ r.slug | safe }}/): {{ r.tier | safe }}. {{ r.theme | safe }}
+- [{{ r.name | safe }}]({{ site.url | safe }}/universal-orlando/hotels/{{ r.slug | safe }}/): {{ r.tier | safe }}. {{ r.theme | safe }}{% if r.guide.experience %} ({{ r.guide.experience }}){% endif %}
 {%- endfor %}
 
 ## Disney Cruise Line ship guides

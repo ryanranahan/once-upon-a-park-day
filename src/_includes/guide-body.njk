@@ -5,7 +5,9 @@
 {% elif g.overview %}
     <h2>Overview</h2>
     {{ g.overview | safe }}
+    {%- if not g.author %}
     <p class="firsthand-soon">First-hand notes coming soon. This guide is put together from research, not a stay.</p>
+    {%- endif %}
 {% endif %}
 
 {% if g.suits %}
