@@ -28,6 +28,8 @@ The site uses [Eleventy](https://www.11ty.dev/), which turns templates and Markd
 
 **Add a blog post:** copy `src/blog/posts/_TEMPLATE.md.txt` to a new file named like `2026-12-01-my-post.md`, fill in the top section, and write the post in Markdown. It appears at `/blog/my-post/`.
 
+**Link-preview images:** LinkedIn and many chat apps don't show WebP or AVIF previews. After adding a post or page with a new WebP/AVIF share image, build, run `python3 scripts/make-share-jpegs.py` (needs Pillow), then build again. It saves a `-share.jpg` copy next to the original in `src/images/`, and the page's `og:image` switches to it automatically.
+
 **Run it locally:** `npm install`, then `npm start` and open http://localhost:8080.
 
 ## Coming soon splash page (real domain only)
