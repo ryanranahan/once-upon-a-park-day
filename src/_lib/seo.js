@@ -1,3 +1,5 @@
+import { existsSync } from "node:fs";
+
 // Search engine and AI-assistant helpers: page titles, meta descriptions and
 // schema.org structured data (JSON-LD). Used by src/_includes/layouts/base.njk.
 
@@ -71,6 +73,20 @@ export function metaDescription(text, max = 160) {
   }
   if (out) return out;
   return s.slice(0, max - 1).replace(/\s+\S*$/, "") + "…";
+}
+
+// The image link previews use (og:image, twitter:image). LinkedIn and many
+// chat apps don't show WebP/AVIF previews and nothing shows SVG ones, so use
+// the "<name>-share.jpg" copy when it exists (scripts/make-share-jpegs.py
+// makes them), and the site's default PNG instead of an SVG.
+export function shareImage(path, fallback) {
+  if (!path) return fallback;
+  if (/\.svg$/i.test(path)) return fallback;
+  if (/\.(webp|avif)$/i.test(path)) {
+    const jpg = path.replace(/\.(webp|avif)$/i, "-share.jpg");
+    if (existsSync("src" + jpg)) return jpg;
+  }
+  return path;
 }
 
 // "November 2026" -> "2026-11" (ISO 8601), anything unparseable -> undefined.

@@ -21,27 +21,32 @@
 {%- set heroPhoto = (ship.photo or photos["ship/" + ship.slug]) if ship else ((ogResort.photo or photos[photoPrefix + "/" + ogResort.slug]) if ogResort else (photos[photo] if (photo and photo.length) else null)) -%}
 {%- set resortHero = ogResort.photos.hero if (ogResort and ogResort.photos and ogResort.photos.hero) else none -%}
 {%- set shareImage = ogImage or image or heroSrc or (resortHero.fallback if resortHero else none) or (resortHero.src if resortHero else none) or (heroPhoto.src if heroPhoto else site.ogImage) -%}
+{%- set shareUrl = shareImage | shareImage(site.ogImage) -%}
 {%- set shareImageAlt = (resortHero.alt if resortHero else (heroPhoto.alt if heroPhoto else (imageAlt if imageAlt else none))) -%}
 <title>{{ metaTitle }}</title>
 <meta name="description" content="{{ metaDesc }}">
 {% if noindex %}<meta name="robots" content="noindex">
-{% else %}<link rel="canonical" href="{{ canonical }}">
+{% else %}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<link rel="canonical" href="{{ canonical }}">
 {% endif %}<meta property="og:site_name" content="{{ site.name }}">
 <meta property="og:type" content="{{ 'article' if (resort or ship or category or isArticle or resortSlug) else 'website' }}">
 <meta property="og:title" content="{{ (title or site.name) | plainText }}">
 <meta property="og:description" content="{{ metaDesc }}">
 <meta property="og:url" content="{{ canonical }}">
-<meta property="og:image" content="{{ site.url }}{{ shareImage }}">
-{% if shareImageAlt %}<meta property="og:image:alt" content="{{ shareImageAlt }}">
+<meta property="og:image" content="{{ site.url }}{{ shareUrl }}">
+{% if shareImageAlt and shareUrl != site.ogImage %}<meta property="og:image:alt" content="{{ shareImageAlt }}">
 {% endif %}<meta property="og:locale" content="en_US">
 {% if "/blog/posts/" in page.inputPath %}<meta property="article:published_time" content="{{ page.date | isoDate }}">
-<meta property="article:author" content="{{ author or 'Ryan' }}">
+{% if updated %}<meta property="article:modified_time" content="{{ updated | isoDate }}">
+{% endif %}<meta property="article:author" content="{{ author or 'Ryan' }}">
 {% if category %}<meta property="article:section" content="{{ category }}">
 {% endif %}{% endif %}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ (title or site.name) | plainText }}">
 <meta name="twitter:description" content="{{ metaDesc }}">
-<meta name="twitter:image" content="{{ site.url }}{{ shareImage }}">
+<meta name="twitter:image" content="{{ site.url }}{{ shareUrl }}">
+{% if shareImageAlt and shareUrl != site.ogImage %}<meta name="twitter:image:alt" content="{{ shareImageAlt }}">
+{% endif %}
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">

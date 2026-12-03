@@ -85,7 +85,7 @@ description: "The full guide to Disney's Riviera Resort: a Skyliner station of i
     <p>Accessible rooms exist, but we haven't confirmed their layouts or bed options yet <!-- [verify] -->.</p>
     {% if resort.photos.room %}
     <figure class="guide-photo">
-      <img src="{{ resort.photos.room.src }}" alt="{{ resort.photos.room.alt }}" width="1600" height="1067">
+      <img src="{{ resort.photos.room.src }}" alt="{{ resort.photos.room.alt }}" width="1600" height="1067" loading="lazy" decoding="async">
       <figcaption>A Deluxe Studio, photographed in January 2021, with the queen bed, the sitting area and the balcony. Photo: Ryan Ranahan</figcaption>
     </figure>
     {% endif %}
@@ -134,7 +134,7 @@ description: "The full guide to Disney's Riviera Resort: a Skyliner station of i
     </ul>
     {% if resort.photos.pool %}
     <figure class="guide-photo">
-      <img src="{{ resort.photos.pool.src }}" alt="{{ resort.photos.pool.alt }}" width="1600" height="1509">
+      <img src="{{ resort.photos.pool.src }}" alt="{{ resort.photos.pool.alt }}" width="1600" height="1509" loading="lazy" decoding="async">
       <figcaption>Beau Soleil Pool at night, with the fountain jets on and the deck empty. Photo: Ryan Ranahan</figcaption>
     </figure>
     {% endif %}
