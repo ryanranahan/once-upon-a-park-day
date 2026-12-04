@@ -101,28 +101,7 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://onceuponaparkday.com/blog/annual-pass-blockouts-2027-florida-locals/</loc>
-    <lastmod>2026-12-03</lastmod>
-  </url>
-  <url>
-    <loc>https://onceuponaparkday.com/blog/gastons-tavern-mobile-order-cinnamon-roll/</loc>
-    <lastmod>2026-12-03</lastmod>
-  </url>
-  <url>
-    <loc>https://onceuponaparkday.com/blog/jonascon-at-sea-booking-day-which-sailing/</loc>
-    <lastmod>2026-12-03</lastmod>
-  </url>
-  <url>
     <loc>https://onceuponaparkday.com/about/how-we-research/</loc>
-  </url>
-  <url>
-    <loc>https://onceuponaparkday.com/about/</loc>
-  </url>
-  <url>
-    <loc>https://onceuponaparkday.com/about/photo-credits/</loc>
-  </url>
-  <url>
-    <loc>https://onceuponaparkday.com/blog/</loc>
   </url>
   <url>
     <loc>https://onceuponaparkday.com/contact/</loc>
@@ -179,9 +158,6 @@
     <loc>https://onceuponaparkday.com/disneyland/</loc>
   </url>
   <url>
-    <loc>https://onceuponaparkday.com/</loc>
-  </url>
-  <url>
     <loc>https://onceuponaparkday.com/news/</loc>
   </url>
   <url>
@@ -224,9 +200,6 @@
     <loc>https://onceuponaparkday.com/resorts/beach-club-villas-resort/</loc>
   </url>
   <url>
-    <loc>https://onceuponaparkday.com/resorts/boardwalk-inn-resort/</loc>
-  </url>
-  <url>
     <loc>https://onceuponaparkday.com/resorts/boardwalk-villas-resort/</loc>
   </url>
   <url>
@@ -251,9 +224,6 @@
     <loc>https://onceuponaparkday.com/resorts/fort-wilderness-resort/</loc>
   </url>
   <url>
-    <loc>https://onceuponaparkday.com/resorts/grand-floridian-resort/</loc>
-  </url>
-  <url>
     <loc>https://onceuponaparkday.com/resorts/grand-floridian-villas-resort/</loc>
   </url>
   <url>
@@ -266,9 +236,6 @@
     <loc>https://onceuponaparkday.com/resorts/old-key-west-resort/</loc>
   </url>
   <url>
-    <loc>https://onceuponaparkday.com/resorts/polynesian-village-resort/</loc>
-  </url>
-  <url>
     <loc>https://onceuponaparkday.com/resorts/polynesian-villas-resort/</loc>
   </url>
   <url>
@@ -278,12 +245,6 @@
     <loc>https://onceuponaparkday.com/resorts/port-orleans-french-quarter-resort/</loc>
   </url>
   <url>
-    <loc>https://onceuponaparkday.com/resorts/port-orleans-riverside-resort/</loc>
-  </url>
-  <url>
-    <loc>https://onceuponaparkday.com/resorts/riviera-resort/</loc>
-  </url>
-  <url>
     <loc>https://onceuponaparkday.com/resorts/saratoga-springs-resort/</loc>
   </url>
   <url>
@@ -291,9 +252,6 @@
   </url>
   <url>
     <loc>https://onceuponaparkday.com/resorts/yacht-club-resort/</loc>
-  </url>
-  <url>
-    <loc>https://onceuponaparkday.com/resorts/</loc>
   </url>
   <url>
     <loc>https://onceuponaparkday.com/resorts/all-star-movies/</loc>
@@ -426,5 +384,50 @@
   </url>
   <url>
     <loc>https://onceuponaparkday.com/universal-orlando/</loc>
+  </url>
+  <url>
+    <loc>https://onceuponaparkday.com/blog/annual-pass-blockouts-2027-florida-locals/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://onceuponaparkday.com/blog/gastons-tavern-mobile-order-cinnamon-roll/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://onceuponaparkday.com/blog/jonascon-at-sea-booking-day-which-sailing/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://onceuponaparkday.com/about/</loc>
+  </url>
+  <url>
+    <loc>https://onceuponaparkday.com/about/photo-credits/</loc>
+  </url>
+  <url>
+    <loc>https://onceuponaparkday.com/blog/</loc>
+  </url>
+  <url>
+    <loc>https://onceuponaparkday.com/</loc>
+  </url>
+  <url>
+    <loc>https://onceuponaparkday.com/resorts/boardwalk-inn-resort/</loc>
+  </url>
+  <url>
+    <loc>https://onceuponaparkday.com/resorts/grand-floridian-resort/</loc>
+  </url>
+  <url>
+    <loc>https://onceuponaparkday.com/resorts/polynesian-village-resort/</loc>
+  </url>
+  <url>
+    <loc>https://onceuponaparkday.com/resorts/port-orleans-riverside-resort/</loc>
+  </url>
+  <url>
+    <loc>https://onceuponaparkday.com/resorts/riviera-resort/</loc>
+  </url>
+  <url>
+    <loc>https://onceuponaparkday.com/resorts/</loc>
+  </url>
+  <url>
+    <loc>https://onceuponaparkday.com/about/editorial-standards/</loc>
   </url>
 </urlset>

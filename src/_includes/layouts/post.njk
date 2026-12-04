@@ -8,7 +8,11 @@ section: blog
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/blog/">News &amp; Blog</a></nav>
       <p class="eyebrow">{{ category or "Blog" }}</p>
       <h1>{{ headline or title }}</h1>
-      <p class="byline">By {{ author or "Ryan" }} · <time datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time>{% if updated %} · Updated <time datetime="{{ updated | isoDate }}">{{ updated | readableDate }}</time>{% endif %}</p>
+      <p class="byline">By <a href="/about/" rel="author">{{ author or "Ryan Ranahan" }}</a> · Published <time datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time>{% if updated %} · Updated <time datetime="{{ updated | isoDate }}">{{ updated | readableDate }}</time>{% endif %}</p>
+      {%- set parksBlog = [] %}{% for s in sources or [] %}{% if s.url and "parks blog" in (s.site or "") | lower %}{% set parksBlog = (parksBlog.push(s), parksBlog) %}{% endif %}{% endfor %}
+      {%- if parksBlog.length %}
+      <p class="byline source-credit">Based on reporting from the Disney Parks Blog: {% for s in parksBlog %}<a href="{{ s.url }}" rel="noopener">{{ s.title }}</a>{% if not loop.last %}; {% endif %}{% endfor %}</p>
+      {%- endif %}
     </div>
     {%- if heroSrc %}
     <figure class="hero-figure{% if heroHeight and heroWidth and heroHeight > heroWidth %} hero-portrait{% endif %}">
@@ -31,6 +35,10 @@ section: blog
       <p class="eyebrow">The short answer</p>
       <p>{{ tldr }}</p>
     </div>{% endif %}
+    {% if firsthand %}<aside class="firsthand-note card">
+      <p class="eyebrow">From Ryan's own trips</p>
+      {{ firsthand | safe }}
+    </aside>{% endif %}
     {{ content | safe }}
     {% if faq %}<section class="post-faq" aria-labelledby="faq-heading">
       <h2 id="faq-heading">Quick questions</h2>
@@ -38,6 +46,14 @@ section: blog
       <p>{{ item.a }}</p>
       {% endfor %}
     </section>{% endif %}
+    {% if corrections %}<section class="post-corrections" aria-labelledby="corrections-heading">
+      <h2 id="corrections-heading">Corrections</h2>
+      <ul>
+        {% for c in corrections %}<li><time datetime="{{ c.date | isoDate }}">{{ c.date | readableDate }}</time>: {{ c.text }}</li>
+        {% endfor %}
+      </ul>
+    </section>{% endif %}
+    {% if isNews %}<p class="post-editorial-note"><strong>About this post:</strong> it adds {{ author or "Ryan Ranahan" }}'s own commentary and planning advice to the official news, written in our own words. Every source we used{% if parksBlog.length %}, including the Disney Parks Blog story it builds on,{% endif %} is credited and linked below. See our <a href="/about/editorial-standards/">editorial standards</a>, or <a href="/contact/">tell us about a mistake</a>.</p>{% endif %}
     {% if sources %}<section class="post-sources" aria-labelledby="sources-heading">
       <h2 id="sources-heading">Where these facts come from</h2>
       <p>We checked the details in this post against Disney's own announcements on {{ page.date | readableDate }}. Dates, menus and sailings change, so confirm on Disney's site before you book.</p>

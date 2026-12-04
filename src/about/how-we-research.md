@@ -29,6 +29,10 @@ Some guides cover places we haven't stayed yet. Those pages carry a **Researched
 - **No guessing.** If we can't confirm something, we don't publish it as fact. Anything still being checked is marked on the page.
 - **No invented prices.** Prices change constantly, so we point you to the official booking page instead of quoting numbers we can't stand behind.
 
+## News posts
+
+News & Blog posts follow our [editorial standards](/about/editorial-standards/), which cover how news is sourced and credited and how we handle corrections.
+
 ## Keeping it current
 
 Every guide shows when its facts were last checked. Hours, menus, rides, refurbishments and itineraries change often, so always confirm the details with Disney, Universal or Disney Cruise Line before you book.
