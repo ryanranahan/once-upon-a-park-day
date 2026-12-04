@@ -4,3 +4,4 @@ Allow: /
 Disallow: /404.html
 
 Sitemap: https://onceuponaparkday.com/sitemap.xml
+Sitemap: https://onceuponaparkday.com/sitemap-news.xml

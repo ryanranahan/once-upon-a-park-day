@@ -38,7 +38,7 @@
 {% endif %}<meta property="og:locale" content="en_US">
 {% if "/blog/posts/" in page.inputPath %}<meta property="article:published_time" content="{{ page.date | isoDate }}">
 {% if updated %}<meta property="article:modified_time" content="{{ updated | isoDate }}">
-{% endif %}<meta property="article:author" content="{{ author or 'Ryan' }}">
+{% endif %}<meta property="article:author" content="{{ author or 'Ryan Ranahan' }}">
 {% if category %}<meta property="article:section" content="{{ category }}">
 {% endif %}{% endif %}
 <meta name="twitter:card" content="summary_large_image">
@@ -64,9 +64,9 @@
 {% if not noindex %}<script type="application/ld+json">{{ {
   site: site, url: page.url, title: title, description: metaDesc, section: section,
   resort: ogResort or resort, ship: ship, guide: guide, author: author, isArticle: isArticle, isAbout: isAbout, faq: faq, checked: checked,
-  isPost: ("/blog/posts/" in page.inputPath), date: (page.date | isoDate),
+  isPost: ("/blog/posts/" in page.inputPath), isNews: isNews, date: (page.date | isoDate),
   updated: (updated | isoDate if updated else undefined), category: category, keywords: keywords,
-  about: about, sources: sources, tldr: tldr, image: (ogImage or image or heroSrc or shareImage), photo: photo, photos: photos, heroSrc: heroSrc,
+  about: about, sources: sources, tldr: tldr, image: (ogImage or image or heroSrc or shareImage), photo: photo, photos: photos, heroSrc: heroSrc, ogImage: ogImage,
   resorts: resorts, disneyland: disneyland, universal: universal, ships: ships, posts: collections.post
 } | jsonLd | safe }}</script>{% endif %}
 </head>
@@ -118,6 +118,7 @@
         <a href="/blog/">News &amp; Blog</a>
         <a href="/search/"{% if section == "search" %} aria-current="page"{% endif %}>Search</a>
         <a href="/about/"{% if section == "about" %} aria-current="page"{% endif %}>About</a>
+        <a href="/about/editorial-standards/"{% if page.url == "/about/editorial-standards/" %} aria-current="page"{% endif %}>Editorial standards</a>
         <a href="/about/photo-credits/">Photo credits</a>
         <a href="/contact/"{% if section == "contact" %} aria-current="page"{% endif %}>Contact</a>
         <a href="/privacy/"{% if section == "privacy" %} aria-current="page"{% endif %}>Privacy policy</a>

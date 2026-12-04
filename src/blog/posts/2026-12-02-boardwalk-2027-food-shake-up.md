@@ -3,6 +3,7 @@ title: "BoardWalk's 2027 Food Shake-Up, and Where to Eat"
 headline: "BoardWalk's 2027 Food Shake-Up: What's Leaving, What's Coming, and Where to Eat Now"
 date: 2026-12-02
 category: Walt Disney World dining
+news: true
 summary: "Shoreline Dogs & Sweets is slated for early 2027, and Blue Ribbon Corn Dogs is set to become The Crispy Cluck later in the year. Here is what is confirmed, what is still TBA, and where to eat on the BoardWalk now."
 description: "Shoreline Dogs & Sweets is planned for early 2027 at Disney's BoardWalk, and Blue Ribbon Corn Dogs will become The Crispy Cluck later in 2027. What's confirmed, what's TBA, and where to eat in the EPCOT resort area now."
 image: /images/blog/boardwalk-2027-food-shake-up/card-800.webp
