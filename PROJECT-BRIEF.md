@@ -12,7 +12,7 @@ Read this before making any change to the site. It records what has been decided
 ## How it makes money
 
 - Display ads: start with Google AdSense, move to Journey by Mediavine at about 1,000 monthly sessions, then Raptive or full Mediavine as traffic grows.
-- Affiliate links: theme park tickets (Undercover Tourist, Get Away Today), hotel and car booking sites, Amazon Associates for gear.
+- The live site does not use affiliate or booking links.
 - Cruise content earns poorly through affiliate links; a "request a quote" referral is the usual route.
 - Commission rates have not been verified. Check each program when applying.
 

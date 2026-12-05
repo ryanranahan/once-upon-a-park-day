@@ -3,8 +3,8 @@ title: "Magic Kingdom in December: Closures and Reopenings"
 headline: "Reopening Watch: Planning a Magic Kingdom Day Around December Refurbishments"
 date: 2026-12-02
 category: Walt Disney World news
-summary: "Tiana's Bayou Adventure is expected back in December. Disney's official page does not yet name a day; as reported by WDW News Today, a December 18 reopen is in play, with testing already underway. Here is what else is closed, which dates are unconfirmed, and how to aim a park day."
-description: "Tiana's Bayou Adventure is expected to reopen in December 2026; a December 18 date is reported but not yet on Disney's attraction page. Carousel of Progress, the railroad, party nights, and how to plan a Magic Kingdom day."
+summary: "Tiana's Bayou Adventure is expected back in December. Disney's official page does not yet name a day, so check that page for hours before you plan around it. Here is what else is closed, and how to aim a park day around party nights."
+description: "Tiana's Bayou Adventure is expected to reopen in December 2026; Disney's official page does not yet name a day. Carousel of Progress, the railroad, party nights, and how to plan a Magic Kingdom day."
 image: /images/blog/magic-kingdom-december-refurbishments/card-800.webp
 imageAlt: "Cinderella Castle at Magic Kingdom at night, lit in color, with the hub fountain in the foreground."
 imageSrcsetAvif: "/images/blog/magic-kingdom-december-refurbishments/card-400.avif 400w, /images/blog/magic-kingdom-december-refurbishments/card-800.avif 800w"
@@ -17,12 +17,12 @@ heroSrcsetAvif: "/images/blog/magic-kingdom-december-refurbishments/hero-800.avi
 heroWidth: 1200
 heroHeight: 800
 photoCredit: "Photo: Ryan Ranahan"
-tldr: "As of December 2, 2026, Disney's official Tiana's Bayou Adventure page says the ride closed November 2 for routine refurbishment and is expected to reopen in December 2026. It does not yet list a reopening date or operating hours. As reported by WDW News Today on December 1, the flume has been refilled, vehicles were testing as of November 30, and the attraction is still scheduled to stay closed through December 17, with a December 18 reopen. Treat that exact date as reported, not officially confirmed on the attraction page. Walt Disney's Carousel of Progress remains closed, with an official target of late spring 2027. The Walt Disney World Railroad is running as a Main Street–Fantasyland shuttle only; Disney has not given a date for the Frontierland station or the full loop to return."
+tldr: "As of December 2, 2026, Disney's official Tiana's Bayou Adventure page says the ride closed November 2 for routine refurbishment and is expected to reopen in December 2026. It does not yet list a reopening date or operating hours, so check that page before you plan a day around the ride. Walt Disney's Carousel of Progress remains closed, with an official target of late spring 2027. The Walt Disney World Railroad is running as a Main Street to Fantasyland shuttle only; Disney has not given a date for the Frontierland station or the full loop to return."
 keywords: [Tiana's Bayou Adventure reopen December 2026, Magic Kingdom refurbishments December 2026, Carousel of Progress closed, Walt Disney World Railroad Frontierland]
 about: [Magic Kingdom refurbishments, Tiana's Bayou Adventure]
 faq:
   - q: "When does Tiana's Bayou Adventure reopen?"
-    a: "Disney's official attraction page, checked December 2, 2026, says it is expected to reopen in December 2026, without naming a day. As reported by WDW News Today, a December 18 reopen, with the ride remaining closed through December 17. That exact date is unconfirmed on the official page."
+    a: "Disney's official attraction page, checked December 2, 2026, says it is expected to reopen in December 2026, without naming a day. Check the official page for hours before you plan a day around the ride."
   - q: "Is Walt Disney's Carousel of Progress open in December?"
     a: "No. Disney's official page says it became temporarily unavailable beginning July 6, 2026, and is expected to reopen in late spring 2027."
   - q: "Can I ride the Walt Disney World Railroad all the way around the park?"
@@ -33,7 +33,6 @@ sources:
   - title: "Tiana's Bayou Adventure"
     url: "https://disneyworld.disney.go.com/attractions/magic-kingdom/tianas-bayou-adventure/"
     site: Disney World
-  - title: "Reported by WDW News Today: flume refilled, testing as of November 30, closed through December 17, a December 18 reopen, and Tiana's Bayou General Store closed with the ride"
   - title: "Walt Disney's Carousel of Progress"
     url: "https://disneyworld.disney.go.com/attractions/magic-kingdom/walt-disney-carousel-of-progress/"
     site: Disney World
@@ -66,15 +65,13 @@ This is a researched snapshot as of December 2, 2026. I am marking any date that
 
 Disney's official [Tiana's Bayou Adventure page](https://disneyworld.disney.go.com/attractions/magic-kingdom/tianas-bayou-adventure/), checked December 2, 2026, says the attraction temporarily closed for routine refurbishment on November 2 and is **expected to reopen in December 2026**. When I checked, the page still showed "No times available" and did not name a reopening date.
 
-As reported by WDW News Today on December 1, crews had refilled the flume, an empty vehicle was testing on the drop as of November 30, and the ride was still scheduled to remain closed through December 17, with a **December 18** reopen for guests. The same report says Tiana's Bayou General Store has been closed with the ride since November 2. I have not confirmed the store's status on a standalone official page.
+I am not quoting a calendar day for the reopen, because Disney's official page does not name one. Opening day after a refurbishment can also mean extra downtime or later-than-expected hours. If Tiana's is the reason you picked a date, wait until the official page shows operating hours, then build the day around that.
 
-Treat **December 18 as a reported date**, not as something Disney has posted on the attraction page yet. Opening day after a refurbishment can also mean extra downtime or later-than-expected hours. If Tiana's is the reason you picked a date, wait until the official page shows operating hours, then build the day around that.
-
-December 18 is also an official Mickey's Very Merry Christmas Party night, which matters for how long a regular ticket gets you in the park. More on that below.
+If that reopen falls on a Mickey's Very Merry Christmas Party night, a regular ticket is likely a shorter day. More on party nights below.
 
 ## What else is closed through December
 
-These are the Magic Kingdom closures I could confirm on official pages today. I am not listing attractions that simply happened to be down at a fan site's latest check, because that is not the same as a published refurbishment.
+These are the Magic Kingdom closures I could confirm on official pages today. I am not listing attractions that simply happened to be down on a given day, because that is not the same as a published refurbishment.
 
 **Walt Disney's Carousel of Progress** is closed. Disney's official page says the attraction became temporarily unavailable beginning July 6, 2026, to prepare the next version of the show, and that it is **expected to reopen in late spring 2027**. It will not be part of a December visit. The late-spring date is Disney's current official target, not a day on the calendar.
 
@@ -91,7 +88,7 @@ On party nights, regular daytime park hours are usually shorter, because the par
 If Tiana's is your priority:
 
 - Do not count on a reopen until Disney's official page lists hours.
-- If the reported December 18 date holds, remember it is also a sold-out party night, so a regular ticket is likely a shorter day.
+- If the official reopen date falls on a sold-out party night, a regular ticket is likely a shorter day. Check both the attraction page and the party calendar.
 - A **non-party day after the official hours appear**, including dates after the last party on December 22 if the ride is open by then, is the cleaner way to get both the ride and evening hours.
 - I would not assume opening day will run perfectly. Have a backup plan for Frontierland if the ride is delayed.
 
