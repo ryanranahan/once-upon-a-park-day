@@ -53,5 +53,6 @@
       <h2>Other {{ dest.short }} hotels</h2>
       <ul>{% for n in dest.hotels %}{% if n.slug != resort.slug %}<li><a href="{{ dest.url }}hotels/{{ n.slug }}/">{{ n.short }}</a> <small>{{ n.tier }}</small></li>{% endif %}{% endfor %}</ul>
     </div>
+    {% include "checklist-side.njk" %}
   </aside>
 </div>

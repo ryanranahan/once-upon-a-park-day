@@ -37,7 +37,13 @@ export default function (eleventyConfig) {
     createHash("md5").update(readFileSync("src/css/site.css")).digest("hex").slice(0, 10)
   );
 
+  eleventyConfig.addGlobalData("signupJsVersion", () =>
+    createHash("md5").update(readFileSync("src/js/signup.js")).digest("hex").slice(0, 10)
+  );
+
   eleventyConfig.addPassthroughCopy({
+    "src/downloads": "downloads",
+    "src/_headers": "_headers",
     "src/images": "images",
     "src/css": "css",
     "src/js": "js",

@@ -20,6 +20,7 @@ isArticle: true
       <dl>{% for f in faq %}<dt>{{ f.q }}</dt><dd>{{ f.a }}</dd>{% endfor %}</dl>
     </section>{% endif %}
     {{ content | safe }}
+    {% if not noSignup %}{% set signupId = "guide-signup" %}{% set signupLocation = "after-article" %}{% include "checklist-signup.njk" %}{% endif %}
   </article>
   <aside class="guide-side">
     <div class="card nearby">

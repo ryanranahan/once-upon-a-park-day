@@ -1,4 +1,5 @@
 ---
+noSignup: true
 layout: layouts/article.njk
 title: "How we research our guides"
 short: How we research

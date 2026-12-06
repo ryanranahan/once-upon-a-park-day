@@ -588,3 +588,57 @@ ul.benefits li{margin:8px 0}
 .search-page-results .search-hit{border:2px solid var(--line);padding:16px 18px;border-radius:16px;background:var(--white)}
 .search-page-results .search-hit:hover,.search-page-results .search-hit.is-active,.search-page-results .search-hit:focus{border-color:var(--navy);background:var(--yellow-soft)}
 #search-status{max-width:44rem;margin:0 0 16px}
+
+/* Checklist email signup (src/_includes/checklist-signup.njk) */
+.checklist-signup .signup-copy{display:flex;flex-direction:column;gap:8px}
+.checklist-signup .signup-copy h2{margin:0}
+.checklist-signup.signup{align-items:flex-start}
+.checklist-signup.signup .eyebrow{color:var(--yellow)}
+.checklist-signup.signup .signup-copy p:not(.eyebrow){color:#E3E8F2;font-size:18px}
+.signup-form{display:flex;flex-direction:column;gap:12px}
+.checklist-signup.signup form.signup-form{flex-direction:column;flex-wrap:nowrap;align-items:stretch}
+.signup-form .field{flex:0 0 auto}
+.signup-form .optional{font-weight:400;opacity:.85}
+.signup-form .hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+.signup-form .field input:focus{outline:3px solid var(--yellow-soft);border-color:var(--navy)}
+.signup-form .field-consent{display:grid;grid-template-columns:auto 1fr;column-gap:10px;row-gap:6px;align-items:start}
+.signup-form .field-consent input[type="checkbox"]{width:20px;height:20px;margin:3px 0 0;accent-color:var(--navy);flex-shrink:0}
+.signup-form .field-consent label{font-weight:600;line-height:1.4;font-size:15px}
+.signup-form .field-consent .field-error{grid-column:1 / -1}
+.signup-form .field-error{margin:0;color:#8A1F17;font-size:.95rem;font-weight:600}
+.signup-form .field.is-invalid input{border-color:#8A1F17}
+.signup-form .field-consent.is-invalid input[type="checkbox"]{outline:2px solid #8A1F17;outline-offset:2px}
+.signup-form .btn{align-self:flex-start}
+.signup-form .btn[disabled]{opacity:.7;cursor:wait}
+.signup-small{font-size:14px;color:var(--muted);margin:0}
+.signup-form .form-status.pending:empty{display:none}
+.checklist-signup.signup .field-consent label,.checklist-signup.signup .signup-small{color:#E3E8F2}
+.checklist-signup.signup .field-consent a{color:var(--yellow)}
+.checklist-signup.signup .field-error{color:#FFD9D3}
+.checklist-signup.signup .field.is-invalid input{border-color:#FFB4A9}
+.checklist-signup.signup .field-consent input[type="checkbox"]{accent-color:var(--yellow)}
+.signup-done{display:flex;flex-direction:column;gap:10px;align-items:flex-start;flex:1 1 100%}
+.signup-done:focus{outline:none}
+.signup-done h3{font-size:26px;font-weight:600}
+.checklist-signup.signup .signup-done p{color:#E3E8F2}
+.signup-card{padding:28px;margin:36px 0 8px;display:grid;grid-template-columns:1fr 1fr;gap:20px 28px;border-color:var(--yellow);background:var(--yellow-soft)}
+.signup-card .signup-copy h2{font-size:26px}
+.signup-card .signup-copy p:not(.eyebrow){color:var(--muted)}
+.signup-card .field input{border-color:var(--dash)}
+.signup-card .signup-done{grid-column:1 / -1}
+.prose .signup-card h2{margin-top:0}
+.checklist-side{padding:22px;background:var(--yellow-soft);border-color:var(--yellow)}
+.checklist-side h2{font-size:22px;margin:4px 0 8px}
+.checklist-side p{color:var(--muted)}
+.checklist-side .btn{margin-top:14px}
+.checklist-inside{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin:8px 0 24px;padding:0;list-style:none}
+.checklist-inside li{padding:18px 20px}
+.checklist-inside strong{display:block;font-family:var(--display);font-size:19px;margin-bottom:4px}
+.checklist-preview{display:flex;flex-wrap:wrap;gap:16px;margin:8px 0 28px}
+.checklist-preview img{width:calc(50% - 8px);min-width:240px;flex:1 1 240px;height:auto;border:2px solid var(--line);border-radius:12px;background:#fff}
+@media (max-width:820px){
+  .signup-card{grid-template-columns:1fr;padding:22px}
+  .signup-form .btn,.signup-done .btn{width:100%}
+}
+.prose .checklist-inside{padding-left:0}
+.prose .checklist-inside li{margin:0}

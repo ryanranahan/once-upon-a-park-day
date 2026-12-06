@@ -1,0 +1,49 @@
+{#- Email signup for the free "First Disney trip checklist" PDF.
+    Before including, set signupId (unique on the page) and optionally signupStyle:
+    "band" (navy panel, homepage and /checklist/) or "card" (light card after a guide or post).
+    Where signups go is set in site.newsletter.provider ("kit" or "web3forms"); see src/js/signup.js. -#}
+{%- set nl = site.newsletter -%}
+{%- set sid = signupId or "signup" -%}
+<section class="checklist-signup {{ 'signup' if signupStyle == 'band' else 'card signup-card' }}" aria-labelledby="{{ sid }}-h" data-pagefind-ignore="all">
+  <div class="signup-copy">
+    <p class="eyebrow">Free printable</p>
+    <h2 id="{{ sid }}-h">{{ signupHeading or "Get the first Disney trip checklist" }}</h2>
+    <p>{{ signupLead or "Every date that matters, from booking your room to the 7:00 AM Lightning Lane alarm, plus a park bag packing list. Two pages, plain English, free." }}</p>
+  </div>
+  <form class="signup-form" id="{{ sid }}-form" data-signup data-provider="{{ nl.provider }}" data-location="{{ signupLocation or sid }}" novalidate
+    action="{{ '/api/subscribe' if nl.provider == 'kit' else 'https://api.web3forms.com/submit' }}" method="POST">
+    {%- if nl.provider != "kit" %}
+    <input type="hidden" name="access_key" value="{{ nl.web3formsKey }}">
+    <input type="hidden" name="subject" value="New checklist signup on Once Upon A Park Day">
+    <input type="hidden" name="from_name" value="Once Upon A Park Day checklist signup">
+    {%- endif %}
+    <input type="hidden" name="signup_page" value="{{ page.url }}">
+    <div class="hp" aria-hidden="true">
+      <label for="{{ sid }}-botcheck">Leave this blank</label>
+      <input type="checkbox" name="botcheck" id="{{ sid }}-botcheck" tabindex="-1" autocomplete="off">
+    </div>
+    <div class="field">
+      <label for="{{ sid }}-name">First name <span class="optional">(optional)</span></label>
+      <input id="{{ sid }}-name" type="text" name="first_name" autocomplete="given-name" maxlength="100">
+    </div>
+    <div class="field">
+      <label for="{{ sid }}-email">Email</label>
+      <input id="{{ sid }}-email" type="email" name="email" autocomplete="email" inputmode="email" required maxlength="200" aria-describedby="{{ sid }}-email-error">
+      <p class="field-error" id="{{ sid }}-email-error" hidden></p>
+    </div>
+    <div class="field field-consent">
+      <input id="{{ sid }}-consent" type="checkbox" name="consent" value="Agreed to get emails and the privacy policy" required aria-describedby="{{ sid }}-consent-error">
+      <label for="{{ sid }}-consent">Send me the checklist and occasional trip-planning emails. I agree to the <a href="/privacy/#email-list">privacy policy</a>.</label>
+      <p class="field-error" id="{{ sid }}-consent-error" hidden></p>
+    </div>
+    <button class="btn {{ 'btn-yellow' if signupStyle == 'band' else 'btn-red' }}" type="submit">Send me the checklist</button>
+    <p class="signup-small">About one short email every two weeks. Unsubscribe any time.</p>
+    <p class="form-status" role="status" aria-live="polite" hidden></p>
+  </form>
+  <div class="signup-done" hidden tabindex="-1">
+    <h3>You're in. Here's your checklist.</h3>
+    <p>Download it below, print it, and tick things off as you go.{{ " Kit will also email you a confirm link. Tap it so my emails reach your inbox." if nl.provider == "kit" }}</p>
+    <a class="btn {{ 'btn-yellow' if signupStyle == 'band' else 'btn-red' }}" href="{{ nl.checklistPdf }}" download data-checklist-download>Download the checklist (PDF)</a>
+  </div>
+</section>
+<script src="/js/signup.js?v={{ signupJsVersion }}" defer></script>

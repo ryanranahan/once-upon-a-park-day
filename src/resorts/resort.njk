@@ -67,5 +67,6 @@ eleventyComputed:
       <ul>{% for n in nearby %}<li><a href="/resorts/{{ n.slug }}/">{{ n.short }}</a> <small>{{ n.tier }}</small></li>{% endfor %}</ul>
     </div>
     {% endif %}
+    {% include "checklist-side.njk" %}
   </aside>
 </div>

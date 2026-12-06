@@ -158,5 +158,6 @@ eleventyComputed:
       <h2>Other ships</h2>
       <ul>{% for s in ships %}{% if s.slug != ship.slug %}<li><a href="/cruises/{{ s.slug }}/">{{ s.name }}</a> {% if s.cls %}<small>{{ s.cls }}</small>{% endif %}</li>{% endif %}{% endfor %}</ul>
     </div>
+    {% include "checklist-side.njk" %}
   </aside>
 </div>

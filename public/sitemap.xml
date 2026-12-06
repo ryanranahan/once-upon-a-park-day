@@ -209,9 +209,6 @@
     <loc>https://onceuponaparkday.com/planning/when-to-book/</loc>
   </url>
   <url>
-    <loc>https://onceuponaparkday.com/privacy/</loc>
-  </url>
-  <url>
     <loc>https://onceuponaparkday.com/resorts/all-star-movies-resort/</loc>
   </url>
   <url>
@@ -438,5 +435,11 @@
   </url>
   <url>
     <loc>https://onceuponaparkday.com/universal-orlando/</loc>
+  </url>
+  <url>
+    <loc>https://onceuponaparkday.com/privacy/</loc>
+  </url>
+  <url>
+    <loc>https://onceuponaparkday.com/checklist/</loc>
   </url>
 </urlset>
