@@ -128,11 +128,8 @@
     <h2 id="checklist-signup-h">Send me the checklist</h2>
     <p>Pop in your email and you can download it straight away. You&#39;ll also get a short planning email about every two weeks: a new guide, a deal worth knowing, or a photo from a real stay.</p>
   </div>
-  <form class="signup-form" id="checklist-signup-form" data-signup data-provider="web3forms" data-location="checklist-page" novalidate
-    action="https://api.web3forms.com/submit" method="POST">
-    <input type="hidden" name="access_key" value="4c61d1f9-4061-4d5d-8b19-73b1f6f54c4f">
-    <input type="hidden" name="subject" value="New checklist signup on Once Upon A Park Day">
-    <input type="hidden" name="from_name" value="Once Upon A Park Day checklist signup">
+  <form class="signup-form" id="checklist-signup-form" data-signup data-provider="kit" data-location="checklist-page" novalidate
+    action="/api/subscribe" method="POST">
     <input type="hidden" name="signup_page" value="/checklist/">
     <div class="hp" aria-hidden="true">
       <label for="checklist-signup-botcheck">Leave this blank</label>
@@ -158,7 +155,7 @@
   </form>
   <div class="signup-done" hidden tabindex="-1">
     <h3>You're in. Here's your checklist.</h3>
-    <p>Download it below, print it, and tick things off as you go.</p>
+    <p>Download it below, print it, and tick things off as you go. Kit will also email you a confirm link. Tap it so my emails reach your inbox.</p>
     <a class="btn btn-yellow" href="/downloads/first-disney-trip-checklist.pdf" download data-checklist-download>Download the checklist (PDF)</a>
   </div>
 </section>

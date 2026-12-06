@@ -3,7 +3,7 @@
 // Kit accepts a plain form post to https://app.kit.com/forms/<form id>/subscriptions
 // (the same address its own embed code uses), so no API key is needed: only the form ID,
 // which is public anyway. Set it here, or as the KIT_FORM_ID variable in Cloudflare Pages.
-const KIT_FORM_ID = "";
+const KIT_FORM_ID = "10290456";
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 

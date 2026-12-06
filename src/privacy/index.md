@@ -28,7 +28,7 @@ You can also email me directly at [hello@onceuponaparkday.com](mailto:hello@once
 
 You can sign up for the free first Disney trip checklist with your email address and, if you like, your first name. Signing up means you agree to get the checklist and occasional trip-planning emails from me, usually about one every two weeks. I record that you ticked the box, the page you signed up on, and when.
 
-The list is run with Kit (kit.com), an email service. Kit stores your email address and name so it can send my emails, and may ask you to confirm your address first. Every email has an unsubscribe link, and you can also ask me to remove you at [hello@onceuponaparkday.com](mailto:hello@onceuponaparkday.com). I don't sell or share the list. While the Kit list is being set up, signups are emailed to me through Web3Forms, the same service as the contact form, and added to Kit once it's ready.
+The list is run with Kit (kit.com), an email service. Kit stores your email address and name so it can send my emails, and may ask you to confirm your address first. Every email has an unsubscribe link, and you can also ask me to remove you at [hello@onceuponaparkday.com](mailto:hello@onceuponaparkday.com). I don't sell or share the list.
 
 ## Hosting and email
 

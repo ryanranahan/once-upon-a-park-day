@@ -176,11 +176,8 @@
     <h2 id="guide-signup-h">Get the first Disney trip checklist</h2>
     <p>Every date that matters, from booking your room to the 7:00 AM Lightning Lane alarm, plus a park bag packing list. Two pages, plain English, free.</p>
   </div>
-  <form class="signup-form" id="guide-signup-form" data-signup data-provider="web3forms" data-location="after-article" novalidate
-    action="https://api.web3forms.com/submit" method="POST">
-    <input type="hidden" name="access_key" value="4c61d1f9-4061-4d5d-8b19-73b1f6f54c4f">
-    <input type="hidden" name="subject" value="New checklist signup on Once Upon A Park Day">
-    <input type="hidden" name="from_name" value="Once Upon A Park Day checklist signup">
+  <form class="signup-form" id="guide-signup-form" data-signup data-provider="kit" data-location="after-article" novalidate
+    action="/api/subscribe" method="POST">
     <input type="hidden" name="signup_page" value="/blog/disney-jollywood-nights-food-2026/">
     <div class="hp" aria-hidden="true">
       <label for="guide-signup-botcheck">Leave this blank</label>
@@ -206,7 +203,7 @@
   </form>
   <div class="signup-done" hidden tabindex="-1">
     <h3>You're in. Here's your checklist.</h3>
-    <p>Download it below, print it, and tick things off as you go.</p>
+    <p>Download it below, print it, and tick things off as you go. Kit will also email you a confirm link. Tap it so my emails reach your inbox.</p>
     <a class="btn btn-red" href="/downloads/first-disney-trip-checklist.pdf" download data-checklist-download>Download the checklist (PDF)</a>
   </div>
 </section>
