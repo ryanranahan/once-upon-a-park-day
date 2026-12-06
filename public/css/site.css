@@ -126,6 +126,9 @@ p{margin:0}
 .footer-nav{display:flex;flex-wrap:wrap;gap:8px}
 .footer-nav a{color:var(--white);padding:12px 10px}
 .site-footer p{font-size:15px;max-width:52rem}
+.footer-social{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.footer-social a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid rgba(255,255,255,.35);border-radius:999px;color:var(--white)}
+.footer-social a:hover{border-color:var(--white)}
 .tabbar{display:none}
 
 /* Phone and small tablet */
