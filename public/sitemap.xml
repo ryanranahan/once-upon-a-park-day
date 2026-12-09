@@ -290,9 +290,6 @@
     <loc>https://onceuponaparkday.com/resorts/yacht-club-resort/</loc>
   </url>
   <url>
-    <loc>https://onceuponaparkday.com/resorts/</loc>
-  </url>
-  <url>
     <loc>https://onceuponaparkday.com/resorts/all-star-movies/</loc>
   </url>
   <url>
@@ -450,5 +447,14 @@
   </url>
   <url>
     <loc>https://onceuponaparkday.com/cruises/disney-believe/</loc>
+  </url>
+  <url>
+    <loc>https://onceuponaparkday.com/resorts/</loc>
+  </url>
+  <url>
+    <loc>https://onceuponaparkday.com/resorts/walt-disney-world-swan/</loc>
+  </url>
+  <url>
+    <loc>https://onceuponaparkday.com/resorts/walt-disney-world-dolphin/</loc>
   </url>
 </urlset>

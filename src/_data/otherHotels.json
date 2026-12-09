@@ -1,0 +1,324 @@
+[
+ {
+  "slug": "walt-disney-world-swan",
+  "name": "Walt Disney World Swan",
+  "short": "Swan",
+  "area": "Epcot area",
+  "checked": "December 2026",
+  "officialUrl": "https://www.swandolphin.com/our-resorts/swan/",
+  "sister": {
+   "name": "Walt Disney World Dolphin",
+   "short": "Dolphin",
+   "url": "/resorts/walt-disney-world-dolphin/"
+  },
+  "card": "Crowned by two 47-foot swan statues, across Crescent Lake from the Dolphin in the EPCOT area.",
+  "lead": "A Marriott-managed hotel on Disney property, across Crescent Lake from the Dolphin, with a walk or a water taxi to EPCOT and Hollywood Studios and Disney's early entry and Extended Evening Hours.",
+  "photo": {
+   "src": "/images/resorts/swan/hero-1500.webp",
+   "small": "/images/resorts/swan/hero-800.webp",
+   "srcsetWebp": "/images/resorts/swan/hero-800.webp 800w, /images/resorts/swan/hero-1200.webp 1200w, /images/resorts/swan/hero-1500.webp 1500w",
+   "srcsetAvif": "/images/resorts/swan/hero-800.avif 800w, /images/resorts/swan/hero-1200.avif 1200w, /images/resorts/swan/hero-1500.avif 1500w",
+   "width": 1500,
+   "height": 913,
+   "alt": "The Walt Disney World Swan and Dolphin across the lake at sunset, with the Swan's teal pyramid roof and swan statues on the left and the Dolphin with its rooftop dolphin statues on the right",
+   "caption": "The Swan (left) and the Dolphin (right) across the lake at sunset. Photo: Ryan Ranahan"
+  },
+  "photos": {
+   "hero": {
+    "src": "/images/resorts/swan/hero-1500.webp",
+    "fallback": "/images/resorts/swan/og-1200.webp",
+    "width": 1500,
+    "height": 913,
+    "alt": "The Walt Disney World Swan and Dolphin across the lake at sunset, with the Swan's teal pyramid roof and swan statues on the left and the Dolphin with its rooftop dolphin statues on the right"
+   }
+  },
+  "secondPhoto": {
+   "src": "/images/resorts/swan/night-1500.webp",
+   "srcsetWebp": "/images/resorts/swan/night-800.webp 800w, /images/resorts/swan/night-1200.webp 1200w, /images/resorts/swan/night-1500.webp 1500w",
+   "srcsetAvif": "/images/resorts/swan/night-800.avif 800w, /images/resorts/swan/night-1200.avif 1200w, /images/resorts/swan/night-1500.avif 1500w",
+   "width": 1500,
+   "height": 1000,
+   "alt": "The Walt Disney World Swan and Dolphin at night, with colorful lights and reflections on the lake",
+   "caption": "The Swan and the Dolphin at night. Photo: Ryan Ranahan"
+  },
+  "glance": [
+   {
+    "label": "Hotel type",
+    "value": "An official Walt Disney World hotel on Disney property, managed by Marriott. Not one of the Disney-owned resorts."
+   },
+   {
+    "label": "Location",
+    "value": "EPCOT resort area, across Crescent Lake from the Dolphin. 1200 Epcot Resorts Boulevard, Lake Buena Vista, FL 32830"
+   },
+   {
+    "label": "Size",
+    "value": "12 stories, 756 guest rooms including 55 suites"
+   },
+   {
+    "label": "Rooms",
+    "value": "Traditional, Deluxe (with a private balcony) and Family rooms, plus suites. Traditional and Deluxe rooms are about 340 sq ft."
+   },
+   {
+    "label": "Getting around",
+    "value": "Walk or take a water taxi to EPCOT and Hollywood Studios. Shuttle buses to Magic Kingdom, Animal Kingdom and Disney Springs."
+   },
+   {
+    "label": "Disney perks",
+    "value": "Early Theme Park Entry and Extended Evening Hours, both listed for the Swan on Disney's official pages."
+   },
+   {
+    "label": "Fees to budget",
+    "value": "A mandatory $50 per night resort service package, plus tax, and paid parking at the hotel."
+   }
+  ],
+  "overview": [
+   "I've been to both the Swan and the Dolphin. The two hotels face each other across Crescent Lake, and a third hotel, the Swan Reserve, is part of the same complex.",
+   "The Swan is one of the official Walt Disney World hotels. It's on Disney property, but Marriott manages it, so it isn't one of the Disney-owned resorts. The hotel's official site says guests get Disney Resort guest benefits along with Marriott Bonvoy points on eligible stays."
+  ],
+  "rooms": [
+   {
+    "type": "Traditional Room",
+    "size": "340 sq ft",
+    "beds": "2 queen beds or 1 king, or 1 king and 1 sofa bed",
+    "occupancy": "2 adults and 2 children"
+   },
+   {
+    "type": "Deluxe Room (private balcony)",
+    "size": "340 sq ft",
+    "beds": "2 queen beds or 1 king, or 1 king and 1 sofa bed",
+    "occupancy": "2 adults and 2 children"
+   },
+   {
+    "type": "Family Room",
+    "size": "500 sq ft",
+    "beds": "1 king and 1 sofa bed, or 1 king",
+    "occupancy": "2 adults and 2 children"
+   }
+  ],
+  "roomsNote": "Room types, sizes, beds and occupancy come from the Swan's official room pages, which also list suites from an Executive Suite up to a Presidential Suite. Those pages say room location is assigned based on availability across the three hotels in the complex. Official pages say there's an extra charge for the third and fourth adult in a room at the Swan.",
+  "dining": [
+   {
+    "name": "Il Mulino",
+    "text": "Italian dishes, handmade pastas and wood-fired pizzas"
+   },
+   {
+    "name": "Kimonos",
+    "text": "sushi and Japanese favorites, with a lounge next door known for karaoke"
+   },
+   {
+    "name": "Garden Grove",
+    "text": "a casual, garden-inspired spot for breakfast"
+   },
+   {
+    "name": "Splash Pool Bar and Grill",
+    "text": "a poolside cafe near the white sand beach"
+   },
+   {
+    "name": "Java and Chill",
+    "text": "quick breakfast, frozen treats, snacks and drinks"
+   }
+  ],
+  "diningNote": "The hotel's official site lists 8 restaurants and lounges at the Swan. More restaurants and lounges are a short walk away at the Dolphin, including Todd English's Bluezoo and Michael Mina's Bourbon Steak.",
+  "pools": [
+   "The hotel's official site lists six pools across the Swan and Dolphin complex, including a grotto pool with tropical waterfalls and a water slide, two lap pools, a kiddie pool and four whirlpools.",
+   "The Swan's own page lists an open-air pool area with private cabanas.",
+   "There's a white sand beach, and swan paddle boats on Crescent Lake. The daily resort service package includes swan paddle boat rentals."
+  ],
+  "nearbyDisney": [
+   {
+    "name": "BoardWalk Inn",
+    "url": "/resorts/boardwalk-inn-resort/",
+    "tier": "Deluxe"
+   },
+   {
+    "name": "Yacht Club",
+    "url": "/resorts/yacht-club-resort/",
+    "tier": "Deluxe"
+   },
+   {
+    "name": "Beach Club",
+    "url": "/resorts/beach-club-resort/",
+    "tier": "Deluxe"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is the Walt Disney World Swan a Disney-owned resort?",
+    "a": "No. The Swan is an official Walt Disney World hotel on Disney property, but Marriott manages it. Guests still get Disney's Early Theme Park Entry and Extended Evening Hours."
+   },
+   {
+    "q": "How do you get from the Swan to EPCOT and Hollywood Studios?",
+    "a": "You can walk along the walkways or take a water taxi from the resort dock. Shuttle buses go to Magic Kingdom, Animal Kingdom and Disney Springs."
+   },
+   {
+    "q": "Is there a resort fee at the Swan?",
+    "a": "Yes. The hotel's official site lists a mandatory $50 per night resort service package, plus tax, that includes Wi-Fi and some activities. Parking at the hotel is also charged separately."
+   }
+  ]
+ },
+ {
+  "slug": "walt-disney-world-dolphin",
+  "name": "Walt Disney World Dolphin",
+  "short": "Dolphin",
+  "area": "Epcot area",
+  "checked": "December 2026",
+  "officialUrl": "https://www.swandolphin.com/our-resorts/dolphin/",
+  "sister": {
+   "name": "Walt Disney World Swan",
+   "short": "Swan",
+   "url": "/resorts/walt-disney-world-swan/"
+  },
+  "card": "A 27-story tower topped by two 56-foot dolphin statues, across Crescent Lake from the Swan in the EPCOT area.",
+  "lead": "A Marriott-managed hotel on Disney property, across Crescent Lake from the Swan, with a walk or a water taxi to EPCOT and Hollywood Studios, four pools of its own and Disney's early entry and Extended Evening Hours.",
+  "photo": {
+   "src": "/images/resorts/dolphin/hero-1500.webp",
+   "small": "/images/resorts/dolphin/hero-800.webp",
+   "srcsetWebp": "/images/resorts/dolphin/hero-800.webp 800w, /images/resorts/dolphin/hero-1200.webp 1200w, /images/resorts/dolphin/hero-1500.webp 1500w",
+   "srcsetAvif": "/images/resorts/dolphin/hero-800.avif 800w, /images/resorts/dolphin/hero-1200.avif 1200w, /images/resorts/dolphin/hero-1500.avif 1500w",
+   "width": 1500,
+   "height": 1000,
+   "alt": "The Walt Disney World Dolphin at night, with its rooftop dolphin statues and lit tower, next to the Swan with its teal pyramid roof, and colorful reflections on the lake",
+   "caption": "The Dolphin (right) and the Swan (left) at night. Photo: Ryan Ranahan"
+  },
+  "photos": {
+   "hero": {
+    "src": "/images/resorts/dolphin/hero-1500.webp",
+    "fallback": "/images/resorts/dolphin/og-1200.webp",
+    "width": 1500,
+    "height": 1000,
+    "alt": "The Walt Disney World Dolphin at night, with its rooftop dolphin statues and lit tower, next to the Swan with its teal pyramid roof, and colorful reflections on the lake"
+   }
+  },
+  "secondPhoto": {
+   "src": "/images/resorts/dolphin/sunset-1500.webp",
+   "srcsetWebp": "/images/resorts/dolphin/sunset-800.webp 800w, /images/resorts/dolphin/sunset-1200.webp 1200w, /images/resorts/dolphin/sunset-1500.webp 1500w",
+   "srcsetAvif": "/images/resorts/dolphin/sunset-800.avif 800w, /images/resorts/dolphin/sunset-1200.avif 1200w, /images/resorts/dolphin/sunset-1500.avif 1500w",
+   "width": 1500,
+   "height": 913,
+   "alt": "The Walt Disney World Swan and Dolphin across the lake at sunset, with the Swan's teal pyramid roof on the left and the Dolphin with its rooftop dolphin statues on the right",
+   "caption": "The Swan and the Dolphin across the lake at sunset. Photo: Ryan Ranahan"
+  },
+  "glance": [
+   {
+    "label": "Hotel type",
+    "value": "An official Walt Disney World hotel on Disney property, managed by Marriott. Not one of the Disney-owned resorts."
+   },
+   {
+    "label": "Location",
+    "value": "EPCOT resort area, across Crescent Lake from the Swan. 1500 Epcot Resorts Boulevard, Lake Buena Vista, FL 32830"
+   },
+   {
+    "label": "Size",
+    "value": "27 stories, 1,514 guest rooms including 124 suites"
+   },
+   {
+    "label": "Rooms",
+    "value": "Traditional, Deluxe (with a private balcony) and Family rooms, plus suites. Traditional and Deluxe rooms are about 360 sq ft."
+   },
+   {
+    "label": "Getting around",
+    "value": "Walk or take a water taxi to EPCOT and Hollywood Studios. Shuttle buses to Magic Kingdom, Animal Kingdom and Disney Springs."
+   },
+   {
+    "label": "Disney perks",
+    "value": "Early Theme Park Entry and Extended Evening Hours, both listed for the Dolphin on Disney's official pages."
+   },
+   {
+    "label": "Fees to budget",
+    "value": "A mandatory $50 per night resort service package, plus tax, and paid parking at the hotel."
+   }
+  ],
+  "overview": [
+   "I've been to both the Dolphin and the Swan. The two hotels face each other across Crescent Lake, and a third hotel, the Swan Reserve, is part of the same complex.",
+   "The Dolphin is one of the official Walt Disney World hotels. It's on Disney property, but Marriott manages it, so it isn't one of the Disney-owned resorts. The hotel's official site calls the 27-story Dolphin the centerpiece of the complex and says guests get Disney Resort guest benefits along with Marriott Bonvoy points on eligible stays."
+  ],
+  "rooms": [
+   {
+    "type": "Traditional Room",
+    "size": "360 sq ft",
+    "beds": "2 double beds or 1 king, 1 king and 1 sofa bed, or 1 king (rollaway available)",
+    "occupancy": "2 adults and 3 children"
+   },
+   {
+    "type": "Deluxe Room (private balcony)",
+    "size": "360 sq ft",
+    "beds": "2 double beds or 1 king, 1 king and 1 sofa bed, or 1 king (rollaway available)",
+    "occupancy": "2 adults and 3 children"
+   },
+   {
+    "type": "Family Room",
+    "size": "480 sq ft",
+    "beds": "2 double beds or 1 king, 1 king and 1 sofa bed, or 1 king (rollaway available)",
+    "occupancy": "2 adults and 3 children"
+   }
+  ],
+  "roomsNote": "Room types, sizes, beds and occupancy come from the Dolphin's official room pages, which also list suites from a Grand Suite up to a Presidential Suite. Those pages say room location is assigned based on availability across the three hotels in the complex. Official pages say there's an extra charge for the third, fourth and fifth adult in a room at the Dolphin.",
+  "dining": [
+   {
+    "name": "Todd English's Bluezoo",
+    "text": "seafood and coastal dishes"
+   },
+   {
+    "name": "Michael Mina's Bourbon Steak",
+    "text": "a steakhouse"
+   },
+   {
+    "name": "Rosa Mexicano",
+    "text": "Mexican dishes"
+   },
+   {
+    "name": "The Fountain",
+    "text": "burgers, sandwiches and shakes"
+   },
+   {
+    "name": "Cabana Bar and Beach Club",
+    "text": "poolside salads, flatbreads and drinks"
+   },
+   {
+    "name": "Phins",
+    "text": "the lobby lounge"
+   },
+   {
+    "name": "Fuel",
+    "text": "sandwiches, snacks and drinks to go"
+   }
+  ],
+  "diningNote": "The hotel's official site lists 11 restaurants and lounges at the Dolphin. More are a short walk away at the Swan, including Il Mulino and Kimonos.",
+  "pools": [
+   "The Dolphin's own page lists 4 pools, including a grotto pool, a waterfall, a white sand beach area and private pool cabanas.",
+   "Across the whole Swan and Dolphin complex, the official site lists six pools, including a grotto pool with tropical waterfalls and a water slide, two lap pools, a kiddie pool and four whirlpools.",
+   "There's a beachside playground, sand volleyball and swan paddle boats on Crescent Lake. The daily resort service package includes swan paddle boat rentals."
+  ],
+  "nearbyDisney": [
+   {
+    "name": "BoardWalk Inn",
+    "url": "/resorts/boardwalk-inn-resort/",
+    "tier": "Deluxe"
+   },
+   {
+    "name": "Yacht Club",
+    "url": "/resorts/yacht-club-resort/",
+    "tier": "Deluxe"
+   },
+   {
+    "name": "Beach Club",
+    "url": "/resorts/beach-club-resort/",
+    "tier": "Deluxe"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is the Walt Disney World Dolphin a Disney-owned resort?",
+    "a": "No. The Dolphin is an official Walt Disney World hotel on Disney property, but Marriott manages it. Guests still get Disney's Early Theme Park Entry and Extended Evening Hours."
+   },
+   {
+    "q": "How do you get from the Dolphin to EPCOT and Hollywood Studios?",
+    "a": "You can walk along the walkways or take a water taxi from the resort dock. Shuttle buses go to Magic Kingdom, Animal Kingdom and Disney Springs."
+   },
+   {
+    "q": "Is there a resort fee at the Dolphin?",
+    "a": "Yes. The hotel's official site lists a mandatory $50 per night resort service package, plus tax, that includes Wi-Fi and some activities. Parking at the hotel is also charged separately."
+   }
+  ]
+ }
+]
