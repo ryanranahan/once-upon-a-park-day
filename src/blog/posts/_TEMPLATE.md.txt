@@ -6,6 +6,16 @@ summary: One sentence that shows under the title on the blog page.
 image: /images/resort-day.svg
 # photo: wdw/contemporary   # instead of image: a key from src/_data/photos.json, for a credited hero photo and list thumbnail
 draft: true
+# news: true          # a category with "news" in it already counts as news; use this to force it on or off
+# sources:            # every source you used; a "Disney Parks Blog" source is also credited at the top of the post
+#   - title: "Headline of the original story"
+#     url: "https://disneyparksblog.com/..."
+#     site: Disney Parks Blog
+# firsthand: "<p>What you saw, ate or did yourself, in a sentence or two.</p>"   # shown in a "From Ryan's own trips" box. Google ranks first-hand angle above rewritten news.
+# updated: 2026-12-02 # add when you change the facts of a post
+# corrections:        # shown at the end of the post; see /about/editorial-standards/
+#   - date: 2026-12-02
+#     text: "An earlier version said X. It is Y."
 ---
 
 Write the post here in Markdown. Remove "draft: true" when it's ready to publish.

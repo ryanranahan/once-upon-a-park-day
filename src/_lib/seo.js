@@ -266,8 +266,13 @@ export function jsonLd(d) {
       });
     }
   } else if (d.isPost) {
+    // Google News and Discover prefer several images, the widest first
+    // (1200px or more). Use every distinct size the post has.
+    const photoSrc = d.photo && d.photos && d.photos[d.photo] ? d.photos[d.photo].src : undefined;
+    const images = [...new Set([d.ogImage, d.heroSrc, d.image, photoSrc].filter((src) => src && !/\.svg$/i.test(src)))];
+    const parksBlog = (d.sources || []).filter((s) => s.url && /parks blog/i.test(s.site || ""));
     main = {
-      "@type": "BlogPosting",
+      "@type": d.isNews ? "NewsArticle" : "BlogPosting",
       "@id": pageUrl + "#post",
       headline: d.title,
       description: d.description,
@@ -277,7 +282,9 @@ export function jsonLd(d) {
       publisher: org,
       isPartOf: { "@id": siteId },
       mainEntityOfPage: pageUrl,
-      image: site.url + (d.image || d.heroSrc || ((d.photo && d.photos && d.photos[d.photo]) ? d.photos[d.photo].src : site.ogImage)),
+      url: pageUrl,
+      image: images.length ? images.map((src) => site.url + src) : [site.url + site.ogImage],
+      ...(parksBlog.length ? { isBasedOn: parksBlog.map((s) => ({ "@type": "CreativeWork", name: s.title, url: s.url, publisher: { "@type": "Organization", name: "Disney Parks Blog" } })) } : {}),
       inLanguage: "en-US",
       ...(clean(d.category) ? { articleSection: d.category } : {}),
       ...(d.keywords && d.keywords.length ? { keywords: d.keywords.join(", ") } : {}),
