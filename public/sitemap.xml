@@ -374,6 +374,9 @@
     <loc>https://onceuponaparkday.com/resorts/yacht-club-resort/</loc>
   </url>
   <url>
+    <loc>https://onceuponaparkday.com/blog/</loc>
+  </url>
+  <url>
     <loc>https://onceuponaparkday.com/resorts/all-star-movies/</loc>
   </url>
   <url>
@@ -465,8 +468,5 @@
   </url>
   <url>
     <loc>https://onceuponaparkday.com/resorts/fort-wilderness/</loc>
-  </url>
-  <url>
-    <loc>https://onceuponaparkday.com/blog/</loc>
   </url>
 </urlset>

@@ -108,7 +108,7 @@ function monthDate(text) {
 // The guides listed on each index page, for an ItemList.
 function indexItems(d) {
   const hotels = (dest, base) => (dest && dest.hotels ? dest.hotels.map((h) => ({ name: h.name, url: `${base}${h.slug}/` })) : []);
-  const wdw = (d.resorts || []).map((r) => ({ name: r.name, url: `/resorts/${r.slug}/` }));
+  const wdw = (d.resorts || []).map((r) => ({ name: r.name, url: r.fullGuide || `/resorts/${r.slug}/` }));
   switch (d.url) {
     case "/resorts/":
       return [...wdw, ...hotels(d.disneyland, "/disneyland/hotels/"), ...hotels(d.universal, "/universal-orlando/hotels/")];

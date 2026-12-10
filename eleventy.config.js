@@ -84,6 +84,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("jsonLd", jsonLd);
   eleventyConfig.addFilter("plainText", plainText);
   eleventyConfig.addFilter("shareImage", shareImage);
+  // The main page for a Walt Disney World resort: its Full Guide when it has one, else its Quick facts page.
+  eleventyConfig.addFilter("resortLink", (r) => (r && r.fullGuide) || `/resorts/${r.slug}/`);
   eleventyConfig.addFilter("resortUrl", (slug) => `/resorts/${slug}/`);
   eleventyConfig.addFilter("isoDate", (d) => new Date(d).toISOString().slice(0, 10));
   eleventyConfig.addFilter("isSearchIndexed", isSearchIndexed);
