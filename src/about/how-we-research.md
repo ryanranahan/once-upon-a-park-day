@@ -25,7 +25,7 @@ Some guides cover places we haven't stayed yet. Those pages carry a **Researched
 ## Where the facts come from
 
 - **Official pages are what we link.** Disney's, Universal's and Disney Cruise Line's own websites and announcements come first, and those are the pages we link to.
-- **Unconfirmed details stay labeled.** When an official page doesn't say, we may check well-known planning and news sites and compare them. If a detail still isn't confirmed officially, we may note it as “reported by” that outlet in plain text, without a link. If they disagree, we say so or leave the detail out.
+- **If it is not on an official page, we do not treat it as confirmed.** We rely on official Disney, Universal, Loews and Hard Rock sources where those apply, and on Ryan's own visits. Details those sources have not published are left out, or we point you to the official page to check for your dates.
 - **No guessing.** If we can't confirm something, we don't publish it as fact. Anything still being checked is marked on the page.
 - **No invented prices.** Prices change constantly, so we point you to the official booking page instead of quoting numbers we can't stand behind.
 

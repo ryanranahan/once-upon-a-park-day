@@ -53,7 +53,6 @@ sources:
     site: The Walt Disney Company
   - title: "Canaveral Port Authority directions page: Orlando International Airport is approximately 45 minutes west of Port Canaveral"
   - title: "Port Everglades location page: Orlando is 215 miles north, and the port is near the Fort Lauderdale-Hollywood International Airport"
-  - title: "Reported by WDWMAGIC: booking rules for these sailings, including a nonrefundable deposit due by midnight on the day you book, a requirement that the primary guest stay on the reservation, and no early booking access for Castaway Club members"
 related:
   - title: "Disney Fantasy ship guide"
     url: "/cruises/disney-fantasy/"
@@ -126,7 +125,7 @@ Disney has said when booking opens, not exactly how the day will run. These step
 2. **Settle your group.** Know how many guests, how many staterooms and your rough budget per room.
 3. **Have your guest details ready.** You will need each traveler's information as it appears on their travel documents. Check Disney Cruise Line's current document requirements for a Bahamas itinerary.
 4. **Sign in to DisneyCruise.com ahead of time,** and make sure your login works, so you are not resetting a password at the start.
-5. **Watch for the booking terms.** As reported by WDWMAGIC, these sailings carry a nonrefundable deposit due by midnight on the day you book, the primary guest must stay on the reservation, and Castaway Club members do not get early access. I could not confirm those terms on a Disney page that I could read, so read the terms on screen before you pay.
+5. **Read the booking terms on screen before you pay.** I could not confirm deposit, cancellation or early-access rules on a Disney page I could read. Look for the deposit amount and due date, cancellation rules, and whether any club or membership gets earlier access.
 6. **Plan for the concert.** Disney says concert times and seating will be shared closer to sailing. If anyone in your group needs accessible seating or other help, ask Disney Cruise Line directly instead of waiting.
 7. **Look for a backup.** If your first stateroom category disappears, know the next one you would take, or whether the other ship works.
 
@@ -136,6 +135,6 @@ Fares, availability and terms can change in minutes on a launch day, so keep the
 
 - **Fares and availability.** Disney had not published prices in the announcement.
 - **The booking start time on December 7.** Disney says the date, not the hour.
-- **The booking terms above.** They come from WDWMAGIC's report, not from a Disney page I could read.
+- **Deposit, cancellation and early-access rules.** I could not confirm them on a Disney page I could read. Check the terms on DisneyCruise.com when you book.
 
 If you are new here, I write these guides on [Once Upon a Park Day](/about/). The site is independent and is not affiliated with The Walt Disney Company. I do not sell cruises.

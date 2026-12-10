@@ -18,7 +18,7 @@ heroSrcsetAvif: "/images/blog/boardwalk-2027-food-shake-up/hero-800.avif 800w, /
 heroWidth: 1200
 heroHeight: 800
 photoCredit: "Photo: Ryan Ranahan"
-tldr: "On December 1, 2026, Disney Eats announced two BoardWalk dining changes for 2027. Shoreline Dogs & Sweets, from Levy Restaurants, is slated to open early 2027 with signature franks, fries and gourmet s'mores. As reported by WDW Magic and by journalist Scott Gustin, it is planned for the former Big River Grille & Brewing Works space. Later in 2027, Blue Ribbon Corn Dogs is slated to become The Crispy Cluck, a made-from-scratch shareable fried-chicken kiosk. Exact opening dates, last days, menus and prices have not been released. As of December 2, 2026, Disney still lists Blue Ribbon Corn Dogs, Trattoria al Forno, Flying Fish, The Cake Bake Shop, BoardWalk Deli and Pizza Window as open."
+tldr: "On December 1, 2026, Disney Eats announced two BoardWalk dining changes for 2027. Shoreline Dogs & Sweets, from Levy Restaurants, is slated to open early 2027 with signature franks, fries and gourmet s'mores. Disney has not posted a standalone official page for Shoreline yet, so check Disney's BoardWalk dining pages for the location as more details are published. Later in 2027, Blue Ribbon Corn Dogs is slated to become The Crispy Cluck, a made-from-scratch shareable fried-chicken kiosk. Exact opening dates, last days, menus and prices have not been released. As of December 2, 2026, Disney still lists Blue Ribbon Corn Dogs, Trattoria al Forno, Flying Fish, The Cake Bake Shop, BoardWalk Deli and Pizza Window as open."
 keywords: [BoardWalk 2027 dining, Shoreline Dogs & Sweets, The Crispy Cluck, Blue Ribbon Corn Dogs closing, where to eat BoardWalk]
 about: [Disney's BoardWalk dining, EPCOT resort area restaurants]
 faq:
@@ -27,7 +27,7 @@ faq:
   - q: "Is Blue Ribbon Corn Dogs closing?"
     a: "The same announcement says Blue Ribbon Corn Dogs will become The Crispy Cluck later in 2027. Disney has not published a last day for Blue Ribbon or an opening date for The Crispy Cluck. As of December 2, 2026, Disney's official Blue Ribbon page was still listing hours of 11:00 a.m. to 10:00 p.m."
   - q: "Where is Shoreline Dogs & Sweets going?"
-    a: "As reported by WDW Magic and by journalist Scott Gustin, Shoreline is planned for the former Big River Grille & Brewing Works location on the BoardWalk. Big River's last day of operation was January 21, 2024. Disney has not posted a standalone official page for Shoreline yet."
+    a: "Disney has not posted a standalone official page for Shoreline yet, and the December 1 announcement I read does not name a location. Check Disney's BoardWalk dining pages as more details are published."
   - q: "Is The Cake Bake Shop open now?"
     a: "Yes. Disney's official page lists breakfast, lunch and dinner hours, plus afternoon tea. I have not eaten there yet."
 sources:
@@ -55,7 +55,6 @@ sources:
   - title: "Special Dietary Requests"
     url: "https://disneyworld.disney.go.com/guest-services/special-dietary-requests/"
     site: Disney World
-  - title: "Reported by WDW Magic and by journalist Scott Gustin: Shoreline Dogs & Sweets is planned for the former Big River Grille & Brewing Works space"
 related:
   - title: "BoardWalk Inn full guide"
     url: "/resorts/boardwalk-inn-resort/"
@@ -84,9 +83,9 @@ Exact opening dates, last operating days, full menus and prices have not been re
 
 Disney Eats described Shoreline Dogs & Sweets as a Levy Restaurants concept slated to open at Disney's BoardWalk in **early 2027**. The announced food is signature franks, flavorful fries and gourmet s'mores.
 
-As reported by WDW Magic and by journalist Scott Gustin, Shoreline is planned for the **former Big River Grille & Brewing Works** space. Big River's last day was January 21, 2024. That location has been closed since then; I am not inventing a construction timeline beyond what those reports describe.
+Disney has not posted a standalone official page for Shoreline yet, and the December 1 announcement I read does not name a location. Check Disney's BoardWalk dining pages as more details are published.
 
-I liked Big River, and I have been waiting to see what comes in next. I have not eaten at Shoreline (it is not open yet), and I do not have a menu, price list or opening day to share.
+I liked Big River Grille & Brewing Works, and I have been waiting to see what comes in next on the BoardWalk. I have not eaten at Shoreline (it is not open yet), and I do not have a menu, price list, location or opening day to share.
 
 ## What's leaving, later: Blue Ribbon Corn Dogs becomes The Crispy Cluck
 
