@@ -13,7 +13,8 @@
 
   gtag('config', 'G-QR7PQJGKXN');
 </script>
-{% set metaTitle = title | pageTitle(site.name, site.name + ": Disney resort and cruise guides") -%}
+{#- seoTitle: an optional shorter title for search results; the page and link previews keep the full title. -#}
+{% set metaTitle = (seoTitle or title) | pageTitle(site.name, site.name + ": Disney resort and cruise guides") -%}
 {%- set metaDesc = (description or site.description) | metaDescription -%}
 {%- set canonical = site.url + page.url -%}
 {%- set ogResort = (resorts | findResort(resortSlug) if resortSlug else none) or resort or none -%}

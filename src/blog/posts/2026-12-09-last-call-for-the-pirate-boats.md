@@ -1,5 +1,6 @@
 ---
 title: "Last Call for the Pirate Boats: Riding Pirates of the Caribbean Before Its 2027 Refurbishment"
+seoTitle: "Riding Pirates of the Caribbean Before the 2027 Refurb"
 headline: "Last Call for the Pirate Boats: Riding Pirates of the Caribbean Before Its 2027 Refurbishment"
 date: 2026-12-09
 author: Ryan

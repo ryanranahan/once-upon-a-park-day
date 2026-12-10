@@ -486,7 +486,9 @@ ul.benefits li{margin:8px 0}
 .qf-cta .btn{min-height:54px;font-size:18px}
 .qf-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:0;padding:0;list-style:none}
 .qf-item{padding:20px}
-.qf-item h2{font-size:20px;font-weight:600;margin-bottom:6px}
+.qf-item h2,.qf-item h3{font-size:20px;font-weight:600;margin-bottom:6px}
+.qf-item h3{margin-top:0}
+.qf-section{margin:8px 0 28px;display:flex;flex-direction:column;gap:16px}
 .qf-item p{color:var(--muted)}
 .qf-heads{padding:18px 20px;border-left:6px solid var(--red)}
 .resort-card.has-guide{display:flex;flex-direction:column;gap:6px}

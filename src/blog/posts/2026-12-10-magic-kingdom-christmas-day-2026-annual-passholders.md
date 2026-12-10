@@ -1,5 +1,6 @@
 ---
 title: "Getting Into Magic Kingdom on Christmas Day 2026 as an Annual Passholder"
+seoTitle: "Magic Kingdom on Christmas Day 2026 for Annual Passholders"
 headline: "Getting Into Magic Kingdom on Christmas Day 2026 as an Annual Passholder"
 date: 2026-12-10
 author: Ryan

@@ -1,5 +1,6 @@
 ---
 title: "The Cinnamon Roll Line Just Got Shorter: How to Mobile Order Magic Kingdom's Most Famous Pastry"
+seoTitle: "How to Mobile Order the Gaston's Tavern Cinnamon Roll"
 headline: "The Cinnamon Roll Line Just Got Shorter: How to Mobile Order Magic Kingdom's Most Famous Pastry"
 date: 2026-12-03
 category: Walt Disney World news
