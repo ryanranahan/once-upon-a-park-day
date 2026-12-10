@@ -10,7 +10,7 @@ const PAGEFIND_EXCLUDE = "header, footer, .tabbar, .crumbs, .guide-side, .pair-n
 
 function isSearchIndexed(url) {
   if (!url) return false;
-  if (url === "/about/" || url === "/about/how-we-research/") return true;
+  if (url === "/about/" || url === "/about/how-we-research/" || url === "/about/editorial-standards/") return true;
   if (url.startsWith("/blog/") && url !== "/blog/") return true;
   if (url.startsWith("/planning/")) return true;
   if (url.startsWith("/resorts/") && url !== "/resorts/") return true;
@@ -89,6 +89,14 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("resortUrl", (slug) => `/resorts/${slug}/`);
   eleventyConfig.addFilter("isoDate", (d) => new Date(d).toISOString().slice(0, 10));
   eleventyConfig.addFilter("isSearchIndexed", isSearchIndexed);
+  // News posts published in the last two calendar days (UTC) of this build,
+  // for /sitemap-news.xml. Google News only reads articles from the last
+  // 48 hours, so the list refreshes each time the site is rebuilt.
+  eleventyConfig.addFilter("recentNews", (posts, days = 2) => {
+    const today = new Date(new Date().toISOString().slice(0, 10) + "T00:00:00Z");
+    const cutoff = today.getTime() - days * 86400000;
+    return (posts || []).filter((p) => p.data.isNews && !p.data.draft && new Date(p.date).getTime() >= cutoff);
+  });
 
   eleventyConfig.on("eleventy.after", () => {
     execSync(`npx pagefind --site public --exclude-selectors "${PAGEFIND_EXCLUDE}"`, {
