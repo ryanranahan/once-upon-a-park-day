@@ -1,0 +1,20 @@
+---
+permalink: /sitemap-news.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="utf-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+{%- for p in collections.post | recentNews %}
+  <url>
+    <loc>{{ site.url }}{{ p.url }}</loc>
+    <lastmod>{{ (p.data.updated or p.date) | isoDate }}</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>{{ site.name }}</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>{{ p.date | isoDate }}</news:publication_date>
+      <news:title>{{ (p.data.headline or p.data.title) | plainText | escape }}</news:title>
+    </news:news>
+  </url>{% endfor %}
+</urlset>
