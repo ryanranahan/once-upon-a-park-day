@@ -863,5 +863,29 @@
     "caption": "Photo: Ryan Ranahan",
     "place": "Walt Disney World Dolphin",
     "page": "/resorts/walt-disney-world-dolphin/"
+  },
+  "wdw/magic-kingdom-main-street-balloons": {
+    "src": "/images/blog/magic-kingdom-christmas-day-2026-annual-passholders/hero-1200.webp",
+    "small": "/images/blog/magic-kingdom-christmas-day-2026-annual-passholders/hero-800.webp",
+    "srcsetWebp": "/images/blog/magic-kingdom-christmas-day-2026-annual-passholders/hero-800.webp 800w, /images/blog/magic-kingdom-christmas-day-2026-annual-passholders/hero-1200.webp 1200w, /images/blog/magic-kingdom-christmas-day-2026-annual-passholders/hero-2000.webp 2000w",
+    "srcsetAvif": "/images/blog/magic-kingdom-christmas-day-2026-annual-passholders/hero-800.avif 800w, /images/blog/magic-kingdom-christmas-day-2026-annual-passholders/hero-1200.avif 1200w, /images/blog/magic-kingdom-christmas-day-2026-annual-passholders/hero-2000.avif 2000w",
+    "width": 1200,
+    "height": 800,
+    "alt": "A bunch of Mickey, Minnie and character balloons on Main Street, U.S.A. at Magic Kingdom at night, with a holiday wreath glowing behind.",
+    "caption": "Photo: Ryan Ranahan",
+    "place": "Magic Kingdom: Main Street, U.S.A. Christmas balloons",
+    "page": "/blog/magic-kingdom-christmas-day-2026-annual-passholders/"
+  },
+  "wdw/magic-kingdom-main-street-balloons-night": {
+    "src": "/images/blog/magic-kingdom-christmas-day-2026-annual-passholders/balloons-night-1200.webp",
+    "small": "/images/blog/magic-kingdom-christmas-day-2026-annual-passholders/balloons-night-800.webp",
+    "srcsetWebp": "/images/blog/magic-kingdom-christmas-day-2026-annual-passholders/balloons-night-480.webp 480w, /images/blog/magic-kingdom-christmas-day-2026-annual-passholders/balloons-night-800.webp 800w, /images/blog/magic-kingdom-christmas-day-2026-annual-passholders/balloons-night-1200.webp 1200w, /images/blog/magic-kingdom-christmas-day-2026-annual-passholders/balloons-night-1600.webp 1600w",
+    "srcsetAvif": "/images/blog/magic-kingdom-christmas-day-2026-annual-passholders/balloons-night-480.avif 480w, /images/blog/magic-kingdom-christmas-day-2026-annual-passholders/balloons-night-800.avif 800w, /images/blog/magic-kingdom-christmas-day-2026-annual-passholders/balloons-night-1200.avif 1200w, /images/blog/magic-kingdom-christmas-day-2026-annual-passholders/balloons-night-1600.avif 1600w",
+    "width": 1200,
+    "height": 800,
+    "alt": "Character balloons floating in front of a holiday wreath and decorated storefronts on Main Street, U.S.A. at Magic Kingdom at night.",
+    "caption": "Photo: Ryan Ranahan",
+    "place": "Magic Kingdom: Main Street, U.S.A. after dark at Christmas",
+    "page": "/blog/magic-kingdom-christmas-day-2026-annual-passholders/"
   }
 }
