@@ -65,6 +65,15 @@ The entertainment is a big part of the charm. Disney lists the **Holiday Storyte
 
 There's also a new PhotoPass Magic Shot. Look for the photographer holding a cookie-tray prop near the big Christmas tree at the World Showcase entrance.
 
+<figure class="post-photo">
+  <picture>
+    <source type="image/avif" srcset="/images/blog/epcot-festival-of-the-holidays-2026/monorail-flower-beds-480.avif 480w, /images/blog/epcot-festival-of-the-holidays-2026/monorail-flower-beds-800.avif 800w, /images/blog/epcot-festival-of-the-holidays-2026/monorail-flower-beds-1200.avif 1200w, /images/blog/epcot-festival-of-the-holidays-2026/monorail-flower-beds-1600.avif 1600w, /images/blog/epcot-festival-of-the-holidays-2026/monorail-flower-beds-2000.avif 2000w" sizes="(max-width: 820px) 100vw, 800px">
+    <source type="image/webp" srcset="/images/blog/epcot-festival-of-the-holidays-2026/monorail-flower-beds-480.webp 480w, /images/blog/epcot-festival-of-the-holidays-2026/monorail-flower-beds-800.webp 800w, /images/blog/epcot-festival-of-the-holidays-2026/monorail-flower-beds-1200.webp 1200w, /images/blog/epcot-festival-of-the-holidays-2026/monorail-flower-beds-1600.webp 1600w, /images/blog/epcot-festival-of-the-holidays-2026/monorail-flower-beds-2000.webp 2000w" sizes="(max-width: 820px) 100vw, 800px">
+    <img src="/images/blog/epcot-festival-of-the-holidays-2026/monorail-flower-beds-1200.webp" width="2000" height="1334" alt="A white monorail with an orange stripe passing over colorful EPCOT flower beds and a lagoon on a blue-sky day." loading="lazy" decoding="async">
+  </picture>
+  <figcaption>A monorail glides over the flower beds at EPCOT. Photo: Ryan Ranahan</figcaption>
+</figure>
+
 ## How should a first-timer plan an EPCOT holiday day?
 
 Here's the simple plan we'd suggest:

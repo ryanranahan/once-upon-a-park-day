@@ -57,7 +57,21 @@ description: Guides to every on-site hotel at Walt Disney World, Disneyland Reso
   </section>
   {% endfor %}
 
-  <p class="fineprint">Hotels on Disney property that Disney does not run, such as the Swan, Dolphin and Swan Reserve, Shades of Green, and the Disney Springs area hotels, will get their own guides later.</p>
+  <section class="section tier" id="other-hotels">
+    <h2>Other hotels on Disney property</h2>
+    <p class="tier-blurb">Hotels on Walt Disney World property that Disney does not run. The Swan and the Dolphin are official Walt Disney World hotels managed by Marriott, across Crescent Lake from each other in the EPCOT area. Their guests get Disney's Early Theme Park Entry and Extended Evening Hours.</p>
+    <div class="grid-3">
+      {% for r in otherHotels %}
+      <a class="card resort-card" href="/resorts/{{ r.slug }}/" data-area="{{ r.area }}">
+        <span class="eyebrow">{{ r.area }}</span>
+        <strong>{{ r.short }}</strong>
+        <small>{{ r.card }}</small>
+      </a>
+      {% endfor %}
+    </div>
+  </section>
+
+  <p class="fineprint">Other hotels on Disney property that Disney does not run, such as the Swan Reserve, Shades of Green and the Disney Springs area hotels, will get their own guides later.</p>
 </div>
 
 <script>

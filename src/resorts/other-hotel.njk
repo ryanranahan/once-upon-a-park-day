@@ -1,0 +1,165 @@
+---js
+{
+  layout: "layouts/base.njk",
+  section: "resorts",
+  pagination: {
+    data: "otherHotels",
+    size: 1,
+    addAllPagesToCollections: true,
+    alias: "resort"
+  },
+  permalink: "/resorts/{{ resort.slug }}/",
+  eleventyComputed: {
+    title: (data) => data.resort.name + ": guide for first-timers",
+    description: (data) => "Guide to the " + data.resort.name + ", a Marriott-managed hotel on Disney property by EPCOT and Hollywood Studios: rooms, pools, dining, park transport, Disney perks and fees.",
+    faq: (data) => (data.resort ? data.resort.faq : data.faq)
+  }
+}
+---
+<section class="page-hero">
+  <div class="wrap page-hero-row">
+    <div class="page-hero-copy">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/resorts/">Resorts</a> <span aria-hidden="true">›</span> <a href="/resorts/#walt-disney-world">Walt Disney World</a> <span aria-hidden="true">›</span> <a href="/resorts/#other-hotels">Other hotels on Disney property</a></nav>
+      <p class="eyebrow">Walt Disney World · Other hotels on Disney property</p>
+      <h1>{{ resort.name }}: <em>The Guide</em></h1>
+      <p class="lead">{{ resort.lead }}</p>
+      <p class="byline">By Ryan</p>
+      <p class="guide-status"><span class="gs-badge gs-tour">Visited, not a stay</span> I've been to both the Swan and the Dolphin. The facts below come from official pages, not from an overnight stay.</p>
+      <div class="fg-hero-actions">
+        <span class="verified"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Last verified: {{ resort.checked }}</span>
+      </div>
+    </div>
+    {% set photo = resort.photo %}
+    {% include "hero-media.njk" %}
+  </div>
+</section>
+
+<div class="wrap section guide-layout">
+<article class="guide-main">
+
+  <section class="card glance" id="glance" aria-labelledby="glance-h">
+    <h2 id="glance-h">At a glance</h2>
+    <dl>
+      {% for row in resort.glance %}<dt>{{ row.label }}</dt><dd>{{ row.value }}</dd>
+      {% endfor %}
+    </dl>
+  </section>
+
+  <section id="overview">
+    <h2>Overview</h2>
+    {% for p in resort.overview %}<p>{{ p }}</p>
+    {% endfor %}
+    {#- Video slot: Ryan has video from his visits to the Swan and Dolphin. Add an embed here once it is edited. -#}
+    <p class="note">Video from my visits is coming later.</p>
+  </section>
+
+  <section id="rooms">
+    <h2>Rooms</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">Room type</th><th scope="col">Size</th><th scope="col">Beds</th><th scope="col">Listed occupancy</th></tr></thead>
+        <tbody>
+          {% for r in resort.rooms %}<tr><td><strong>{{ r.type }}</strong></td><td>{{ r.size }}</td><td>{{ r.beds }}</td><td>{{ r.occupancy }}</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    <p class="note">{{ resort.roomsNote }}</p>
+  </section>
+
+  <section id="transport">
+    <h2>Getting to the parks</h2>
+    <p>The hotel's official site describes the Swan and Dolphin as EPCOT resort hotels, between EPCOT and Disney's Hollywood Studios.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">To</th><th scope="col">How</th></tr></thead>
+        <tbody>
+          <tr><td><strong>EPCOT</strong></td><td>Walk along the walkways, or a water taxi from the resort dock, about every 20 to 25 minutes</td></tr>
+          <tr><td><strong>Hollywood Studios</strong></td><td>Walk along the walkways, or a water taxi from the resort dock, about every 20 to 25 minutes</td></tr>
+          <tr><td><strong>Magic Kingdom</strong></td><td>Shuttle bus, about every 20 to 25 minutes. Guests are dropped off at the Transportation and Ticket Center.</td></tr>
+          <tr><td><strong>Animal Kingdom</strong></td><td>Shuttle bus, about every 20 to 25 minutes</td></tr>
+          <tr><td><strong>Disney Springs</strong></td><td>Shuttle bus, about every 20 to 25 minutes</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Official pages say the boats don't run in bad weather and that transportation can change, so check the hotel's app for current hours.</p>
+  </section>
+
+  <section id="benefits">
+    <h2>Disney perks for guests</h2>
+    <ul>
+      <li><strong>Early Theme Park Entry.</strong> Disney's official Early Theme Park Entry page lists the {{ resort.name }} among the hotels whose guests can enter any of the four theme parks 30 minutes early, every day of the stay, including check-in and check-out days. Disney says this benefit continues through 2027.</li>
+      <li><strong>Extended Evening Hours.</strong> Disney's official Extended Evening Hours page also lists the {{ resort.name }}. These are extra hours on select nights in select parks, a perk Disney otherwise gives to its Deluxe and Deluxe Villa resorts.</li>
+      <li><strong>Lightning Lane passes 7 days ahead.</strong> The hotel's official site says guests can buy Lightning Lane passes starting 7 days before their stay.</li>
+      <li><strong>Free parking at the theme parks.</strong> The hotel's official site says registered guests get complimentary standard parking at the Walt Disney World theme parks.</li>
+      <li><strong>Disney Planning Center.</strong> There are Disney Planning Centers at the resort for tickets, dining reservations and planning help.</li>
+      <li><strong>Marriott Bonvoy.</strong> Guests can earn and redeem Marriott Bonvoy points on eligible stays.</li>
+    </ul>
+    <p class="note">You need valid park admission for early entry and Extended Evening Hours. Check <a href="https://disneyworld.disney.go.com/guest-services/early-entry/">Disney's Early Theme Park Entry page</a> and <a href="https://disneyworld.disney.go.com/guest-services/extended-evening/">Disney's Extended Evening Hours page</a> for current details.</p>
+  </section>
+
+  <section id="dining">
+    <h2>Dining</h2>
+    <ul>
+      {% for d in resort.dining %}<li><strong>{{ d.name }}</strong>: {{ d.text }}</li>
+      {% endfor %}
+    </ul>
+    <p class="note">{{ resort.diningNote }}</p>
+  </section>
+
+  <section id="pools">
+    <h2>Pools and things to do</h2>
+    <ul>
+      {% for p in resort.pools %}<li>{{ p }}</li>
+      {% endfor %}
+    </ul>
+    {% set photo = resort.secondPhoto %}
+    {% include "guide-responsive-photo.njk" %}
+  </section>
+
+  <section id="fees">
+    <h2>Fees to budget for</h2>
+    <ul>
+      <li><strong>Resort service package.</strong> The hotel's official site lists a mandatory $50 per night resort service package, plus tax. It lists in-room Wi-Fi, swan paddle boat rentals and instructor-led fitness classes among the daily benefits, for two guests.</li>
+      <li><strong>Parking at the hotel.</strong> The hotel's official site lists self-parking at $40 plus tax per day for registered guests, and valet from $51 to $61 plus tax per day. Prices can change.</li>
+      <li><strong>Parking at the theme parks.</strong> Standard theme park parking is complimentary for registered guests.</li>
+    </ul>
+    <div class="fg-callout">
+      <p style="margin:0">Parking at the hotel itself is charged separately from the room rate. Check <a href="{{ resort.officialUrl }}">the {{ resort.short }}'s official site</a> for current fees before you book.</p>
+    </div>
+  </section>
+
+  {% include "quick-answers.njk" %}
+
+  <p class="note">Last verified: {{ resort.checked }} · Researched and written by Ryan · Spot an error? <a href="/contact/">Write to me</a></p>
+
+  <aside class="card disclaimer">
+    <strong>Not affiliated with Disney or Marriott.</strong> Once Upon A Park Day is an independent guide. It is not affiliated with, endorsed by, or sponsored by The Walt Disney Company or Marriott International. Resort, attraction and company names are used only to identify them. Prices, hours and policies change; check the hotel's official site and Disney's official site before you book.
+  </aside>
+
+</article>
+
+<aside class="fg-side">
+  <nav class="card toc" aria-label="On this page">
+    <h2>On this page</h2>
+    <ol>
+      <li><a href="#glance">At a glance</a></li>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#rooms">Rooms</a></li>
+      <li><a href="#transport">Getting to the parks</a></li>
+      <li><a href="#benefits">Disney perks</a></li>
+      <li><a href="#dining">Dining</a></li>
+      <li><a href="#pools">Pools and things to do</a></li>
+      <li><a href="#fees">Fees</a></li>
+    </ol>
+  </nav>
+  <div class="card nearby">
+    <h2>Across the lake</h2>
+    <ul><li><a href="{{ resort.sister.url }}">{{ resort.sister.name }}</a> <small>Other hotel on Disney property</small></li></ul>
+  </div>
+  <div class="card nearby">
+    <h2>Disney-owned resorts in the EPCOT area</h2>
+    <ul>{% for n in resort.nearbyDisney %}<li><a href="{{ n.url }}">{{ n.name }}</a> <small>{{ n.tier }}</small></li>{% endfor %}</ul>
+  </div>
+</aside>
+</div>
