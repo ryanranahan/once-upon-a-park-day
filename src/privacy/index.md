@@ -4,11 +4,11 @@ title: Privacy policy
 short: Privacy policy
 section: privacy
 permalink: /privacy/
-description: "How Once Upon a Park Day uses Google Analytics, the contact form, and Cloudflare, and how to reach Ryan Ranahan."
+description: "How Once Upon a Park Day uses Google Analytics, the contact form, the email list, and Cloudflare, and how to reach Ryan Ranahan."
 lead: "This page explains what information this site collects, why, and how to reach me. It is written in plain English."
 ---
 
-This site is operated by Ryan Ranahan. There is no separate legal entity behind it. This policy is effective December 1, 2026.
+This site is operated by Ryan Ranahan. There is no separate legal entity behind it. This policy is effective December 6, 2026.
 
 ## Analytics
 
@@ -23,6 +23,12 @@ The [contact page](/contact/) has a form you can use to send me a message. If yo
 The form is provided by Web3Forms, a third-party service. Web3Forms sends the message to me by email. When you include your email address, replies can be sent directly back to you. I do not sell this information, and I do not use it for marketing lists.
 
 You can also email me directly at [hello@onceuponaparkday.com](mailto:hello@onceuponaparkday.com). I do not need the form if you'd rather write that address yourself.
+
+<h2 id="email-list">Email list</h2>
+
+You can sign up for the free first Disney trip checklist with your email address and, if you like, your first name. Signing up means you agree to get the checklist and occasional trip-planning emails from me, usually about one every two weeks. I record that you ticked the box, the page you signed up on, and when.
+
+The list is run with Kit (kit.com), an email service. Kit stores your email address and name so it can send my emails, and may ask you to confirm your address first. Every email has an unsubscribe link, and you can also ask me to remove you at [hello@onceuponaparkday.com](mailto:hello@onceuponaparkday.com). I don't sell or share the list.
 
 ## Hosting and email
 

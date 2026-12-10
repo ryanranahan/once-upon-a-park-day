@@ -1,4 +1,5 @@
 ---
+noSignup: true
 layout: layouts/article.njk
 title: "Disney deals and news for 2026 and 2027"
 short: Deals and news

@@ -1,0 +1,4 @@
+# Cloudflare Pages headers. Keep the checklist PDF out of search results,
+# so people land on /checklist/ (where the signup is) instead of the bare file.
+/downloads/*
+  X-Robots-Tag: noindex

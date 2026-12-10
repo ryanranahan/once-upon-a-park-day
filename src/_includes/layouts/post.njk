@@ -40,6 +40,7 @@ section: blog
       {{ firsthand | safe }}
     </aside>{% endif %}
     {{ content | safe }}
+    {% if not noSignup %}{% set signupId = "guide-signup" %}{% set signupLocation = "after-article" %}{% include "checklist-signup.njk" %}{% endif %}
     {% if faq %}<section class="post-faq" aria-labelledby="faq-heading">
       <h2 id="faq-heading">Quick questions</h2>
       {% for item in faq %}<h3>{{ item.q }}</h3>

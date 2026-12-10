@@ -41,7 +41,7 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap"></noscript>
-<link rel="stylesheet" href="/css/site.css?v=af307b8ae4">
+<link rel="stylesheet" href="/css/site.css?v=71863b2791">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://onceuponaparkday.com/#organization","name":"Once Upon A Park Day","url":"https://onceuponaparkday.com/","logo":{"@type":"ImageObject","url":"https://onceuponaparkday.com/images/logo-full.png"},"description":"Plain-English guides to Disney and Universal resort hotels, Disney Cruise Line ships, and trip planning for first-time visitors."},{"@type":"WebSite","@id":"https://onceuponaparkday.com/#website","name":"Once Upon A Park Day","url":"https://onceuponaparkday.com/","description":"Plain-English guides to Disney and Universal resort hotels, Disney Cruise Line ships, and trip planning for first-time visitors.","publisher":{"@id":"https://onceuponaparkday.com/#organization"},"inLanguage":"en-US"},{"@type":"WebPage","@id":"https://onceuponaparkday.com/","url":"https://onceuponaparkday.com/","name":"Once Upon A Park Day","description":"Plain-English guides to Disney and Universal resort hotels, Disney Cruise Line ships, and trip planning for first-time visitors.","isPartOf":{"@id":"https://onceuponaparkday.com/#website"},"inLanguage":"en-US"}]}</script>
 </head>
 <body>
@@ -163,6 +163,48 @@
     <li class="card step"><span class="step-num">2</span><div><a href="/resorts/">Choose where to stay</a><p>Resort tiers and staterooms, explained simply.</p><small>Every hotel, by category</small></div></li>
     <li class="card step"><span class="step-num">3</span><div><a href="/planning/budget-and-booking/">Set a budget and book</a><p>Real costs, when to book, where to save.</p><small>3 min read</small></div></li>
   </ol>
+</section>
+
+<section class="section wrap">
+  <section class="checklist-signup signup" aria-labelledby="home-signup-h" data-pagefind-ignore="all">
+  <div class="signup-copy">
+    <p class="eyebrow">Free printable</p>
+    <h2 id="home-signup-h">Get the first Disney trip checklist</h2>
+    <p>Every date that matters, from booking your room to the 7:00 AM Lightning Lane alarm, plus a park bag packing list. Two pages, plain English, free.</p>
+  </div>
+  <form class="signup-form" id="home-signup-form" data-signup data-provider="kit" data-location="homepage" novalidate
+    action="/api/subscribe" method="POST">
+    <input type="hidden" name="signup_page" value="/">
+    <div class="hp" aria-hidden="true">
+      <label for="home-signup-botcheck">Leave this blank</label>
+      <input type="checkbox" name="botcheck" id="home-signup-botcheck" tabindex="-1" autocomplete="off">
+    </div>
+    <div class="field">
+      <label for="home-signup-name">First name <span class="optional">(optional)</span></label>
+      <input id="home-signup-name" type="text" name="first_name" autocomplete="given-name" maxlength="100">
+    </div>
+    <div class="field">
+      <label for="home-signup-email">Email</label>
+      <input id="home-signup-email" type="email" name="email" autocomplete="email" inputmode="email" required maxlength="200" aria-describedby="home-signup-email-error">
+      <p class="field-error" id="home-signup-email-error" hidden></p>
+    </div>
+    <div class="field field-consent">
+      <input id="home-signup-consent" type="checkbox" name="consent" value="Agreed to get emails and the privacy policy" required aria-describedby="home-signup-consent-error">
+      <label for="home-signup-consent">Send me the checklist and occasional trip-planning emails. I agree to the <a href="/privacy/#email-list">privacy policy</a>.</label>
+      <p class="field-error" id="home-signup-consent-error" hidden></p>
+    </div>
+    <button class="btn btn-yellow" type="submit">Send me the checklist</button>
+    <p class="signup-small">About one short email every two weeks. Unsubscribe any time.</p>
+    <p class="form-status" role="status" aria-live="polite" hidden></p>
+  </form>
+  <div class="signup-done" hidden tabindex="-1">
+    <h3>You're in. Here's your checklist.</h3>
+    <p>Download it below, print it, and tick things off as you go. Kit will also email you a confirm link. Tap it so my emails reach your inbox.</p>
+    <a class="btn btn-yellow" href="/downloads/first-disney-trip-checklist.pdf" download data-checklist-download>Download the checklist (PDF)</a>
+  </div>
+</section>
+<script src="/js/signup.js?v=43b7272d57" defer></script>
+
 </section>
 
 <section class="section wrap">

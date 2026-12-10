@@ -6,5 +6,10 @@
   "logo": "/images/logo-full.png",
   "ogImage": "/images/og-default.png",
   "comingSoon": false,
-  "factsChecked": "November 2026"
+  "factsChecked": "November 2026",
+  "newsletter": {
+    "provider": "kit",
+    "checklistPdf": "/downloads/first-disney-trip-checklist.pdf",
+    "web3formsKey": "4c61d1f9-4061-4d5d-8b19-73b1f6f54c4f"
+  }
 }
