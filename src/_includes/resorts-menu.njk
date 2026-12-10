@@ -7,6 +7,7 @@
         <div class="mega-list">
           {% for t in tiers %}<div class="mega-group"><p class="mega-tier">{{ t.plural or t.name }}</p><ul>{% for r in resorts | byTier(t.name) %}<li><a href="/resorts/{{ r.slug }}/">{{ r.short }}</a></li>{% endfor %}</ul></div>
           {% endfor %}
+          <div class="mega-group"><p class="mega-tier">Other hotels on Disney property</p><ul>{% for r in otherHotels %}<li><a href="/resorts/{{ r.slug }}/">{{ r.short }}</a></li>{% endfor %}</ul></div>
         </div>
       </div>
       {% for dest in [disneyland, universal] %}

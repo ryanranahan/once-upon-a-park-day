@@ -51,6 +51,10 @@ eleventyComputed:
     {% elif ship.overview %}<p class="firsthand-soon">First-hand notes coming soon. This ship guide is put together from research.</p>{% endif %}
     {% endif %}
 
+    {% if ship.photos and ship.photos.atrium %}
+    {% set photo = ship.photos.atrium %}
+    {% include "guide-responsive-photo.njk" %}
+    {% endif %}
     {% if ship.photos and (ship.photos.stern or ship.photos.palms) %}
     <div class="photo-row">
       {% if ship.photos and ship.photos.stern %}{% set photo = ship.photos.stern %}{% include "guide-responsive-photo.njk" %}{% endif %}
