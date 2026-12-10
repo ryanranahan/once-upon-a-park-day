@@ -1,5 +1,6 @@
 ---
 title: "Sleeping on the Bayou: What's New Inside Port Orleans Riverside's Refurbished Rooms"
+seoTitle: "Port Orleans Riverside Refurbished Rooms: What's New"
 headline: "Sleeping on the Bayou: What's New Inside Port Orleans Riverside's Refurbished Rooms"
 date: 2026-12-09
 author: Ryan

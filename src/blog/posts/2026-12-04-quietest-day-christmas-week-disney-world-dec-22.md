@@ -1,5 +1,6 @@
 ---
 title: "The Quietest Day of Christmas Week Might Be Dec 22: A Holiday-Week Game Plan"
+seoTitle: "Disney World Christmas Week: Why Dec 22 May Be Quietest"
 headline: "The Quietest Day of Christmas Week Might Be Dec 22: A Holiday-Week Game Plan"
 date: 2026-12-04
 category: Walt Disney World news

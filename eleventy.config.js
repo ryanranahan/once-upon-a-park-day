@@ -3,6 +3,7 @@ import { jsonLd, metaDescription, pageTitle, plainText, shareImage } from "./src
 import { execSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
+import { addResponsivePhotos } from "./src/_lib/responsive-photos.js";
 import { addPagePhotos } from "./src/_lib/page-photos.js";
 
 const PAGEFIND_EXCLUDE = "header, footer, .tabbar, .crumbs, .guide-side, .pair-nav, .fg-hero-actions";
@@ -32,6 +33,11 @@ export default function (eleventyConfig) {
     return (this.page.outputPath || "").endsWith(".html") ? addPagePhotos(content, this.page.url) : content;
   });
 
+  // Let browsers pick a smaller copy of large page photos (see src/_lib/responsive-photos.js).
+  eleventyConfig.addTransform("responsive-photos", function (content) {
+    return (this.page.outputPath || "").endsWith(".html") ? addResponsivePhotos(content) : content;
+  });
+
   // Version the stylesheet URL by its contents, so a deploy never pairs new pages with a cached old stylesheet.
   eleventyConfig.addGlobalData("cssVersion", () =>
     createHash("md5").update(readFileSync("src/css/site.css")).digest("hex").slice(0, 10)
@@ -53,6 +59,19 @@ export default function (eleventyConfig) {
     api.getFilteredByGlob("src/blog/posts/*.md").filter((p) => !p.data.draft).sort((a, b) => b.date - a.date)
   );
 
+  // "More news" on each post: up to n posts from the same destination, the ones
+  // published closest before and after it, so older posts keep getting links.
+  eleventyConfig.addFilter("morePosts", (posts, url, category, related, n = 4) => {
+    const group = (c) => (String(c || "").match(/^(Walt Disney World|Disneyland|Disney Cruise Line|Universal Orlando)/) || [])[1] || "";
+    const skip = new Set([url, ...(related || []).map((r) => r.url)]);
+    const all = (posts || []).filter((p) => !skip.has(p.url));
+    const mine = group(category);
+    const same = mine ? all.filter((p) => group(p.data.category) === mine) : [];
+    const pool = same.length >= 2 ? same : all;
+    const i = (posts || []).findIndex((p) => p.url === url);
+    const at = (p) => Math.abs((posts || []).indexOf(p) - i);
+    return pool.slice().sort((a, b) => at(a) - at(b)).slice(0, n).sort((a, b) => b.date - a.date);
+  });
   eleventyConfig.addFilter("byTier", (resorts, tier) => resorts.filter((r) => r.tier === tier));
   eleventyConfig.addFilter("byArea", (resorts, area, exceptSlug) => resorts.filter((r) => r.area === area && r.slug !== exceptSlug));
   eleventyConfig.addFilter("findTierByName", (tiers, name) => tiers.find((t) => t.name === name));

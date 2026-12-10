@@ -55,6 +55,14 @@ section: blog
         {% endfor %}
       </ul>
     </div>{% endif %}
+    {% set more = collections.post | morePosts(page.url, category, related) %}
+    {% if more.length %}<div class="card nearby">
+      <h2>More news</h2>
+      <ul>
+        {% for p in more %}<li><a href="{{ p.url }}">{{ p.data.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </div>{% endif %}
     <div class="card nearby">
       <h2>Find your resort</h2>
       <p>Every Walt Disney World resort hotel, explained in plain English.</p>

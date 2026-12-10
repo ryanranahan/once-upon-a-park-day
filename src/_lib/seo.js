@@ -89,10 +89,18 @@ export function shareImage(path, fallback) {
   return path;
 }
 
-// "November 2026" -> "2026-11" (ISO 8601), anything unparseable -> undefined.
+// "November 2026" -> "2026-11" and "November 29, 2026" -> "2026-11-29"
+// (ISO 8601), anything unparseable -> undefined. A full date must not get the
+// "1 " prefix: "1 November 29, 2026" parses as November 2029.
 function monthDate(text) {
   if (!text) return undefined;
-  const t = new Date("1 " + text + " UTC");
+  const s = String(text).trim();
+  if (/^\d{4}-\d{2}(-\d{2})?$/.test(s)) return s;
+  if (/\b\d{1,2},?\s+\d{4}$/.test(s)) {
+    const d = new Date(s + " UTC");
+    return isNaN(d) ? undefined : d.toISOString().slice(0, 10);
+  }
+  const t = new Date("1 " + s + " UTC");
   if (isNaN(t)) return undefined;
   return t.toISOString().slice(0, 7);
 }
