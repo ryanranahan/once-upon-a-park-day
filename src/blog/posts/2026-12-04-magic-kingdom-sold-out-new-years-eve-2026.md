@@ -1,5 +1,6 @@
 ---
 title: "Magic Kingdom Sold Out for New Year's Eve? Here's How to Still Ring In 2027 in Orlando"
+seoTitle: "Magic Kingdom NYE 2026 Sold Out? Where to Ring In 2027"
 headline: "Magic Kingdom Sold Out for New Year's Eve? Here's How to Still Ring In 2027 in Orlando"
 date: 2026-12-04
 category: Walt Disney World news

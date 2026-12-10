@@ -1,5 +1,6 @@
 ---
 title: "Booking Day Is Dec 7: Which Jonas Brothers Sailing Should You Pick?"
+seoTitle: "JonasCon at Sea: Which Jonas Brothers Sailing to Pick"
 headline: "Booking Day Is Dec 7: Which Jonas Brothers Sailing Should You Pick?"
 date: 2026-12-03
 category: Disney Cruise Line news
