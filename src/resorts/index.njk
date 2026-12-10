@@ -41,8 +41,8 @@ description: Guides to every on-site hotel at Walt Disney World, Disneyland Reso
         <strong>{{ r.short }}</strong>
         <small>{{ r.theme }}</small>
         <span class="resort-links">
-          <a class="pair-nav-btn" href="/resorts/{{ r.slug }}/">Quick facts</a>
           <a class="pair-nav-btn" href="{{ r.fullGuide }}">Full guide</a>
+          <a class="pair-nav-btn" href="/resorts/{{ r.slug }}/">Quick facts</a>
         </span>
       </div>
       {% else %}

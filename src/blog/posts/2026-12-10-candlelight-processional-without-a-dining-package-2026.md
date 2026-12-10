@@ -1,5 +1,6 @@
 ---
 title: "How to See the EPCOT Candlelight Processional Without a Dining Package"
+seoTitle: "EPCOT Candlelight Processional Without a Dining Package"
 headline: "How to See the EPCOT Candlelight Processional Without a Dining Package"
 date: 2026-12-10
 author: Ryan

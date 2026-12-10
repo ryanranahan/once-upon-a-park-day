@@ -1,5 +1,6 @@
 ---
 title: "Disney Cruise Line Adds ID.me Verification for Florida Resident and Military Offers"
+seoTitle: "Disney Cruise ID.me Check for Florida and Military Offers"
 headline: "Disney Cruise Line Adds ID.me Verification for Florida Resident and Military Offers"
 date: 2026-12-09
 author: Ryan

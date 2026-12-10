@@ -1,5 +1,6 @@
 ---
 title: "The Beignet Café Is Coming to Port Orleans French Quarter: What to Know"
+seoTitle: "The Beignet Café Comes to Port Orleans French Quarter"
 headline: "The Beignet Café Is Coming to Port Orleans French Quarter: What to Know"
 date: 2026-12-10
 author: Ryan

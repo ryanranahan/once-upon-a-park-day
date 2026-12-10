@@ -1,5 +1,6 @@
 ---
 title: "Twenty Years on the Forbidden Mountain: A Photo Tribute to Everest's Yeti Coaster"
+seoTitle: "Expedition Everest at 20: A Photo Tribute"
 headline: "Twenty Years on the Forbidden Mountain: A Photo Tribute to Everest's Yeti Coaster"
 date: 2026-12-04
 category: Walt Disney World news

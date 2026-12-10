@@ -9,7 +9,8 @@ pagination:
 permalink: "/resorts/{{ resort.slug }}/"
 eleventyComputed:
   title: "{{ resort.name if (resort.name.length + 14) <= 60 else resort.short }}: Quick facts"
-  description: "{{ resort.theme }} Quick facts on rooms, pools, dining and park transport."
+  seoTitle: "{{ resort.short }} Quick Facts{% if (resort.short.length + 44) <= 60 %}: Prices, Room Sizes, Transport{% elif (resort.short.length + 39) <= 60 %}: Prices, Rooms, Transport{% endif %}"
+  description: "Fast answers on {{ resort.name }}: nightly prices, room size and beds, getting to the parks, pools and food, on one short page."
 ---
 {% set tier = tiers | findTierByName(resort.tier) %}
 {% set g = resortGuides[resort.slug] or {} %}
@@ -18,7 +19,7 @@ eleventyComputed:
     <div class="page-hero-copy">
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/resorts/">Resorts</a> <span aria-hidden="true">›</span> <a href="/resorts/#walt-disney-world">Walt Disney World</a> <span aria-hidden="true">›</span> <a href="/resorts/#{{ tier.slug }}">{{ tier.plural or tier.name }}</a></nav>
       <p class="eyebrow">Quick facts · {{ resort.tier }} resort · Walt Disney World · {{ resort.area }}</p>
-      <h1>{{ resort.name }}</h1>
+      <h1>{{ resort.name }}: <em>Quick facts</em></h1>
       <p class="lead">{{ resort.theme }}</p>
       {% include "guide-byline.njk" %}
       {% set pairCurrent = "quick" %}{% set pairTone = "dark" %}{% include "pair-nav.njk" %}
@@ -34,15 +35,25 @@ eleventyComputed:
     {% if resort.dvc %}
     <div class="callout">
       <strong>This is a Disney Vacation Club resort.</strong>
-      <p>You don't need to be a member to stay here. Villas range from studios with a kitchenette to multi-bedroom villas with a full kitchen.{% if resort.host %}{% set host = resorts | findResort(resort.host) %} It shares grounds with <a href="/resorts/{{ host.slug }}/">{{ host.short }}</a>.{% endif %}</p>
+      <p>You don't need to be a member to stay here. Villas range from studios with a kitchenette to multi-bedroom villas with a full kitchen.{% if resort.host %}{% set host = resorts | findResort(resort.host) %} It shares grounds with <a href="{{ host | resortLink }}">{{ host.short }}</a>.{% endif %}</p>
     </div>
     {% endif %}
 
 {% if resort.fullGuide %}
     <div class="callout callout-soft">
-      <strong>Want more detail?</strong>
-      <p>Room-by-room notes, dining write-ups and stay tips are in the <a href="{{ resort.fullGuide }}">full {{ resort.short }} guide</a>.</p>
+      <strong>Deciding whether to book?</strong>
+      <p>This page is the fast version. The <a href="{{ resort.fullGuide }}">full {{ resort.short }} guide</a> has the in-depth review: who it suits, every room type, transport to each park, dining, pros and cons, and whether it's worth the price.</p>
     </div>
+{% endif %}
+{% if resort.quickFacts and resort.quickFacts.length %}
+    <section class="qf-section" aria-labelledby="qf-heading">
+      <h2 id="qf-heading">Quick facts</h2>
+      <ul class="qf-list">
+        {% for f in resort.quickFacts %}<li class="card qf-item"><h3>{{ f.label }}</h3><p>{{ f.value }}</p></li>
+        {% endfor %}
+      </ul>
+      {% if resort.heads %}<div class="card qf-heads"><strong>Heads up:</strong> {{ resort.heads }}</div>{% endif %}
+    </section>
 {% endif %}
 {% include "guide-body.njk" %}
 {% include "quick-answers.njk" %}
@@ -64,7 +75,7 @@ eleventyComputed:
     {% if nearby.length %}
     <div class="card nearby">
       <h2>Also in the {{ resort.area | replace(" area", "") }} area</h2>
-      <ul>{% for n in nearby %}<li><a href="/resorts/{{ n.slug }}/">{{ n.short }}</a> <small>{{ n.tier }}</small></li>{% endfor %}</ul>
+      <ul>{% for n in nearby %}<li><a href="{{ n | resortLink }}">{{ n.short }}</a> <small>{{ n.tier }}</small></li>{% endfor %}</ul>
     </div>
     {% endif %}
     {% include "checklist-side.njk" %}
