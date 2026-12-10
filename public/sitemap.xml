@@ -254,15 +254,6 @@
     <loc>https://onceuponaparkday.com/resorts/</loc>
   </url>
   <url>
-    <loc>https://onceuponaparkday.com/about/editorial-standards/</loc>
-  </url>
-  <url>
-    <loc>https://onceuponaparkday.com/about/how-we-research/</loc>
-  </url>
-  <url>
-    <loc>https://onceuponaparkday.com/blog/</loc>
-  </url>
-  <url>
     <loc>https://onceuponaparkday.com/cruises/disney-magic/</loc>
   </url>
   <url>
@@ -483,5 +474,14 @@
   </url>
   <url>
     <loc>https://onceuponaparkday.com/resorts/fort-wilderness/</loc>
+  </url>
+  <url>
+    <loc>https://onceuponaparkday.com/about/editorial-standards/</loc>
+  </url>
+  <url>
+    <loc>https://onceuponaparkday.com/about/how-we-research/</loc>
+  </url>
+  <url>
+    <loc>https://onceuponaparkday.com/blog/</loc>
   </url>
 </urlset>

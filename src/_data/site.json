@@ -6,5 +6,19 @@
   "logo": "/images/logo-full.png",
   "ogImage": "/images/og-default.png",
   "comingSoon": false,
-  "factsChecked": "November 2026"
+  "factsChecked": "November 2026",
+  "social": [
+    {
+      "name": "Pinterest",
+      "url": "https://www.pinterest.com/onceuponaparkdayblog/"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/onceuponaparkdayblog/"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/onceuponaparkdayblog"
+    }
+  ]
 }

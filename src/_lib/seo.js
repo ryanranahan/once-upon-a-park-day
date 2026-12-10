@@ -159,6 +159,7 @@ export function jsonLd(d) {
     url: site.url + "/",
     logo: { "@type": "ImageObject", url: site.url + site.logo },
     description: site.description,
+    ...(site.social && site.social.length ? { sameAs: site.social.map((s) => s.url) } : {}),
   });
   graph.push({
     "@type": "WebSite",
