@@ -590,7 +590,6 @@ ul.benefits li{margin:8px 0}
 .search-page-results .search-hit{border:2px solid var(--line);padding:16px 18px;border-radius:16px;background:var(--white)}
 .search-page-results .search-hit:hover,.search-page-results .search-hit.is-active,.search-page-results .search-hit:focus{border-color:var(--navy);background:var(--yellow-soft)}
 #search-status{max-width:44rem;margin:0 0 16px}
-<<<<<<< HEAD
 
 /* Checklist email signup (src/_includes/checklist-signup.njk) */
 .checklist-signup .signup-copy{display:flex;flex-direction:column;gap:8px}
@@ -645,7 +644,6 @@ ul.benefits li{margin:8px 0}
 }
 .prose .checklist-inside{padding-left:0}
 .prose .checklist-inside li{margin:0}
-=======
 /* News posts: author link, source credit, first-hand box, corrections and editorial note */
 .page-hero .byline a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 .page-hero .source-credit{margin-top:6px;font-size:15px}
@@ -654,4 +652,3 @@ ul.benefits li{margin:8px 0}
 .post-corrections{margin-top:36px;padding-top:8px;border-top:2px solid var(--line);font-size:15px}
 .post-corrections h2{font-size:22px;color:var(--navy)}
 .post-editorial-note{margin-top:36px;font-size:15px;color:var(--muted)}
->>>>>>> origin/main
