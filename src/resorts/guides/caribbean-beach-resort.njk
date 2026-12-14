@@ -28,6 +28,15 @@ description: "The full guide to Disney's Caribbean Beach Resort: Skyliner access
 
 <div class="wrap section guide-layout">
 <article class="guide-main">
+  <figure class="guide-photo">
+    <picture>
+      {% if resort.photos.hero.srcsetAvif %}<source type="image/avif" srcset="{{ resort.photos.hero.srcsetAvif }}" sizes="{{ resort.photos.hero.sizes or '(max-width: 820px) 100vw, 800px' }}">{% endif %}
+      {% if resort.photos.hero.srcsetWebp %}<source type="image/webp" srcset="{{ resort.photos.hero.srcsetWebp }}" sizes="{{ resort.photos.hero.sizes or '(max-width: 820px) 100vw, 800px' }}">{% endif %}
+      <img src="{{ resort.photos.hero.src }}" alt="{{ resort.photos.hero.alt }}" width="{{ resort.photos.hero.width }}" height="{{ resort.photos.hero.height }}" decoding="async">
+    </picture>
+    <figcaption>{{ resort.photos.hero.caption }}</figcaption>
+  </figure>
+
 <section class="card glance" id="glance" aria-labelledby="glance-h">
     <h2 id="glance-h">At a glance</h2>
     <dl>
@@ -57,6 +66,8 @@ description: "The full guide to Disney's Caribbean Beach Resort: Skyliner access
     </ul>
     <span class="ryan">I've walked through this resort, but I haven't stayed overnight.</span>
   </section>
+
+  {% set photo = resort.photos.buildings %}{% include "guide-responsive-photo.njk" %}
 
   <section id="rooms">
     <h2>Room types, sizes and beds</h2>
@@ -97,6 +108,8 @@ description: "The full guide to Disney's Caribbean Beach Resort: Skyliner access
     <p class="note"><strong>How we rate ease:</strong> 5 is door-to-gate with no change and little waiting. 4 is a direct ride that is slower or less frequent, or a gondola with a stop along the way. 3 is a transfer, or a bus whose wait we haven't timed yet. These ratings are provisional until we time each trip ourselves. Add walking time from a far village to the Skyliner station.</p>
   </section>
 
+  {% set photo = resort.photos.pinkBuildings %}{% include "guide-responsive-photo.njk" %}
+
   <section id="dining">
     <h2>Dining</h2>
     <ul>
@@ -109,6 +122,15 @@ description: "The full guide to Disney's Caribbean Beach Resort: Skyliner access
     </ul>
   </section>
 
+  <div class="photo-row">
+    {% set photo = resort.photos.hallway %}{% include "guide-responsive-photo.njk" %}
+    {% set photo = resort.photos.lounge %}{% include "guide-responsive-photo.njk" %}
+  </div>
+  <div class="photo-row">
+    {% set photo = resort.photos.tree %}{% include "guide-responsive-photo.njk" %}
+    {% set photo = resort.photos.fountain %}{% include "guide-responsive-photo.njk" %}
+  </div>
+
   <section id="pools">
     <h2>Pools and things to do</h2>
     <ul>
@@ -117,6 +139,12 @@ description: "The full guide to Disney's Caribbean Beach Resort: Skyliner access
       <li>Towels are free at the pools. Hours and lifeguard coverage vary and can change.</li>
     </ul>
 </section>
+
+  {% set photo = resort.photos.fortSign %}{% include "guide-responsive-photo.njk" %}
+  <div class="photo-row">
+    {% set photo = resort.photos.fortTurrets %}{% include "guide-responsive-photo.njk" %}
+    {% set photo = resort.photos.pirateShip %}{% include "guide-responsive-photo.njk" %}
+  </div>
 <section id="pros-cons">
     <h2>Pros and cons</h2>
     <div class="procon">

@@ -1081,7 +1081,121 @@
         "value": "Fuentes del Morro Pool is the main pool, with two slides (including one 102 feet long) and a 12-person spa. There are also 5 leisure pools, one in each village."
       }
     ],
-    "heads": "Official pages say the Skyliner will be closed for routine refurbishment January 24 through 30, 2027, and January 24 through February 2, 2028. Complimentary bus service will be available."
+    "heads": "Official pages say the Skyliner will be closed for routine refurbishment January 24 through 30, 2027, and January 24 through February 2, 2028. Complimentary bus service will be available.",
+    "photo": {
+      "src": "/images/resorts/caribbean-beach/caribbean-beach-skyliner-lake-1200.webp",
+      "small": "/images/resorts/caribbean-beach/caribbean-beach-skyliner-lake-800.webp",
+      "srcsetAvif": "/images/resorts/caribbean-beach/caribbean-beach-skyliner-lake-800.avif 800w, /images/resorts/caribbean-beach/caribbean-beach-skyliner-lake-1200.avif 1200w",
+      "srcsetWebp": "/images/resorts/caribbean-beach/caribbean-beach-skyliner-lake-800.webp 800w, /images/resorts/caribbean-beach/caribbean-beach-skyliner-lake-1200.webp 1200w",
+      "sizes": "(max-width: 820px) 100vw, 540px",
+      "width": 1200,
+      "height": 900,
+      "alt": "Disney Skyliner gondolas crossing above the lake at Disney's Caribbean Beach Resort, with pink and teal resort buildings and palm trees reflected in the still water.",
+      "caption": "Skyliner gondolas over the lake at Disney's Caribbean Beach Resort. Photo: Ryan Ranahan"
+    },
+    "photos": {
+      "hero": {
+        "src": "/images/resorts/caribbean-beach/caribbean-beach-skyliner-lake-1200.webp",
+        "srcsetAvif": "/images/resorts/caribbean-beach/caribbean-beach-skyliner-lake-800.avif 800w, /images/resorts/caribbean-beach/caribbean-beach-skyliner-lake-1200.avif 1200w",
+        "srcsetWebp": "/images/resorts/caribbean-beach/caribbean-beach-skyliner-lake-800.webp 800w, /images/resorts/caribbean-beach/caribbean-beach-skyliner-lake-1200.webp 1200w",
+        "sizes": "(max-width: 820px) 100vw, 800px",
+        "width": 1200,
+        "height": 900,
+        "alt": "Disney Skyliner gondolas crossing above the lake at Disney's Caribbean Beach Resort, with pink and teal resort buildings and palm trees reflected in the still water.",
+        "caption": "Skyliner gondolas over the lake at Disney's Caribbean Beach Resort. Photo: Ryan Ranahan",
+        "fallback": "/images/resorts/caribbean-beach/og-1200.webp"
+      },
+      "pinkBuildings": {
+        "src": "/images/resorts/caribbean-beach/caribbean-beach-pink-buildings-skyliner-1200.webp",
+        "srcsetAvif": "/images/resorts/caribbean-beach/caribbean-beach-pink-buildings-skyliner-800.avif 800w, /images/resorts/caribbean-beach/caribbean-beach-pink-buildings-skyliner-1200.avif 1200w",
+        "srcsetWebp": "/images/resorts/caribbean-beach/caribbean-beach-pink-buildings-skyliner-800.webp 800w, /images/resorts/caribbean-beach/caribbean-beach-pink-buildings-skyliner-1200.webp 1200w",
+        "sizes": "(max-width: 820px) 100vw, 800px",
+        "width": 1200,
+        "height": 900,
+        "alt": "Pink guest buildings with teal roofs and white balconies at Disney's Caribbean Beach Resort, with palm trees, a green lawn and two Skyliner gondolas overhead.",
+        "caption": "Pink guest buildings at Caribbean Beach, with Skyliner gondolas overhead. Photo: Ryan Ranahan"
+      },
+      "buildings": {
+        "src": "/images/resorts/caribbean-beach/caribbean-beach-colorful-buildings-lily-pond-1200.webp",
+        "srcsetAvif": "/images/resorts/caribbean-beach/caribbean-beach-colorful-buildings-lily-pond-800.avif 800w, /images/resorts/caribbean-beach/caribbean-beach-colorful-buildings-lily-pond-1200.avif 1200w",
+        "srcsetWebp": "/images/resorts/caribbean-beach/caribbean-beach-colorful-buildings-lily-pond-800.webp 800w, /images/resorts/caribbean-beach/caribbean-beach-colorful-buildings-lily-pond-1200.webp 1200w",
+        "sizes": "(max-width: 820px) 100vw, 800px",
+        "width": 1200,
+        "height": 900,
+        "alt": "Colorful teal, blue, yellow and red buildings at Disney's Caribbean Beach Resort, reflected in a pond with lily pads beside a wooden boardwalk.",
+        "caption": "Colorful buildings reflected in a lily pad pond, beside a boardwalk. Photo: Ryan Ranahan"
+      },
+      "fountain": {
+        "src": "/images/resorts/caribbean-beach/caribbean-beach-pineapple-fountain-1200.webp",
+        "srcsetAvif": "/images/resorts/caribbean-beach/caribbean-beach-pineapple-fountain-800.avif 800w, /images/resorts/caribbean-beach/caribbean-beach-pineapple-fountain-1200.avif 1200w",
+        "srcsetWebp": "/images/resorts/caribbean-beach/caribbean-beach-pineapple-fountain-800.webp 800w, /images/resorts/caribbean-beach/caribbean-beach-pineapple-fountain-1200.webp 1200w",
+        "sizes": "(max-width: 820px) 100vw, 800px",
+        "width": 1200,
+        "height": 900,
+        "alt": "A three-tier pineapple fountain in front of a blue mosaic wave wall set into a yellow building with green awnings at Disney's Caribbean Beach Resort.",
+        "caption": "The pineapple fountain and mosaic wall. Photo: Ryan Ranahan"
+      },
+      "fortSign": {
+        "src": "/images/resorts/caribbean-beach/caribbean-beach-fort-pool-sign-1200.webp",
+        "srcsetAvif": "/images/resorts/caribbean-beach/caribbean-beach-fort-pool-sign-800.avif 800w, /images/resorts/caribbean-beach/caribbean-beach-fort-pool-sign-1200.avif 1200w",
+        "srcsetWebp": "/images/resorts/caribbean-beach/caribbean-beach-fort-pool-sign-800.webp 800w, /images/resorts/caribbean-beach/caribbean-beach-fort-pool-sign-1200.webp 1200w",
+        "sizes": "(max-width: 820px) 100vw, 800px",
+        "width": 1200,
+        "height": 900,
+        "alt": "The fort-themed pool area at Disney's Caribbean Beach Resort, with tan domed turrets, a Caribbean Beach sign, closed green umbrellas and poolside tables.",
+        "caption": "The fort-themed pool area, with the Caribbean Beach sign and green umbrellas. Photo: Ryan Ranahan"
+      },
+      "fortTurrets": {
+        "src": "/images/resorts/caribbean-beach/caribbean-beach-fort-pool-domed-turrets-1200.webp",
+        "srcsetAvif": "/images/resorts/caribbean-beach/caribbean-beach-fort-pool-domed-turrets-800.avif 800w, /images/resorts/caribbean-beach/caribbean-beach-fort-pool-domed-turrets-1200.avif 1200w",
+        "srcsetWebp": "/images/resorts/caribbean-beach/caribbean-beach-fort-pool-domed-turrets-800.webp 800w, /images/resorts/caribbean-beach/caribbean-beach-fort-pool-domed-turrets-1200.webp 1200w",
+        "sizes": "(max-width: 820px) 100vw, 800px",
+        "width": 1200,
+        "height": 900,
+        "alt": "Domed turrets and tan fort walls beside the turquoise pool at Disney's Caribbean Beach Resort, with a closed green umbrella in the foreground.",
+        "caption": "Domed turrets beside the fort-themed pool. Photo: Ryan Ranahan"
+      },
+      "pirateShip": {
+        "src": "/images/resorts/caribbean-beach/caribbean-beach-pirate-ship-splash-area-1000.webp",
+        "srcsetAvif": "/images/resorts/caribbean-beach/caribbean-beach-pirate-ship-splash-area-600.avif 600w, /images/resorts/caribbean-beach/caribbean-beach-pirate-ship-splash-area-1000.avif 1000w",
+        "srcsetWebp": "/images/resorts/caribbean-beach/caribbean-beach-pirate-ship-splash-area-600.webp 600w, /images/resorts/caribbean-beach/caribbean-beach-pirate-ship-splash-area-1000.webp 1000w",
+        "sizes": "(max-width: 820px) 92vw, 392px",
+        "width": 1000,
+        "height": 1333,
+        "alt": "A pirate ship splash area with a slide, water cannons, a barrel and a skull flag in a shallow pool at Disney's Caribbean Beach Resort, with palm trees and lounge chairs nearby.",
+        "caption": "The pirate ship splash area at the Caribbean Beach pool. Photo: Ryan Ranahan"
+      },
+      "hallway": {
+        "src": "/images/resorts/caribbean-beach/caribbean-beach-lantern-hallway-holiday-garlands-v2-1000.webp",
+        "srcsetAvif": "/images/resorts/caribbean-beach/caribbean-beach-lantern-hallway-holiday-garlands-v2-600.avif 600w, /images/resorts/caribbean-beach/caribbean-beach-lantern-hallway-holiday-garlands-v2-1000.avif 1000w",
+        "srcsetWebp": "/images/resorts/caribbean-beach/caribbean-beach-lantern-hallway-holiday-garlands-v2-600.webp 600w, /images/resorts/caribbean-beach/caribbean-beach-lantern-hallway-holiday-garlands-v2-1000.webp 1000w",
+        "sizes": "(max-width: 820px) 92vw, 392px",
+        "width": 1000,
+        "height": 1333,
+        "alt": "A long hallway lined with white columns and hanging lanterns, decorated with holiday garlands and lit wreaths, in Old Port Royale at Disney's Caribbean Beach Resort.",
+        "caption": "The lantern-lined hallway in Old Port Royale, decorated for the holidays. Photo: Ryan Ranahan"
+      },
+      "lounge": {
+        "src": "/images/resorts/caribbean-beach/caribbean-beach-lounge-coral-carpet-1000.webp",
+        "srcsetAvif": "/images/resorts/caribbean-beach/caribbean-beach-lounge-coral-carpet-600.avif 600w, /images/resorts/caribbean-beach/caribbean-beach-lounge-coral-carpet-1000.avif 1000w",
+        "srcsetWebp": "/images/resorts/caribbean-beach/caribbean-beach-lounge-coral-carpet-600.webp 600w, /images/resorts/caribbean-beach/caribbean-beach-lounge-coral-carpet-1000.webp 1000w",
+        "sizes": "(max-width: 820px) 92vw, 392px",
+        "width": 1000,
+        "height": 1333,
+        "alt": "A lounge in Old Port Royale at Disney's Caribbean Beach Resort, with a teal carpet patterned with coral and sea life, green tables, pendant lights and a small decorated Christmas tree.",
+        "caption": "A lounge in Old Port Royale, with a coral-pattern carpet and green tables. Photo: Ryan Ranahan"
+      },
+      "tree": {
+        "src": "/images/resorts/caribbean-beach/caribbean-beach-coral-fish-christmas-tree-1000.webp",
+        "srcsetAvif": "/images/resorts/caribbean-beach/caribbean-beach-coral-fish-christmas-tree-600.avif 600w, /images/resorts/caribbean-beach/caribbean-beach-coral-fish-christmas-tree-1000.avif 1000w",
+        "srcsetWebp": "/images/resorts/caribbean-beach/caribbean-beach-coral-fish-christmas-tree-600.webp 600w, /images/resorts/caribbean-beach/caribbean-beach-coral-fish-christmas-tree-1000.webp 1000w",
+        "sizes": "(max-width: 820px) 92vw, 392px",
+        "width": 1000,
+        "height": 1333,
+        "alt": "A Christmas tree decorated with colorful fish, coral, starfish and bright ornaments, standing in front of tall windows at Disney's Caribbean Beach Resort.",
+        "caption": "A Christmas tree decorated with coral, fish and starfish. Photo: Ryan Ranahan"
+      }
+    }
   },
   {
     "slug": "coronado-springs",
