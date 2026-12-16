@@ -2179,7 +2179,142 @@
         "value": "High Rock Spring Pool (128-foot slide) and the Paddock Pool (146-foot slide), plus three leisure pools at the Treehouse Villas, Congress Park and The Grandstand."
       }
     ],
-    "heads": "No unique official closure for Saratoga Springs turned up when we checked in November 2026. Confirm current notices on Disney's official pages before you travel."
+    "heads": "No unique official closure for Saratoga Springs turned up when we checked in November 2026. Confirm current notices on Disney's official pages before you travel.",
+
+    "photo": {
+      "src": "/images/resorts/saratoga-springs/saratoga-springs-lake-view-1200.webp",
+      "small": "/images/resorts/saratoga-springs/saratoga-springs-lake-view-800.webp",
+      "srcsetAvif": "/images/resorts/saratoga-springs/saratoga-springs-lake-view-800.avif 800w, /images/resorts/saratoga-springs/saratoga-springs-lake-view-1200.avif 1200w",
+      "srcsetWebp": "/images/resorts/saratoga-springs/saratoga-springs-lake-view-800.webp 800w, /images/resorts/saratoga-springs/saratoga-springs-lake-view-1200.webp 1200w",
+      "sizes": "(max-width: 820px) 100vw, 540px",
+      "width": 1200,
+      "height": 900,
+      "alt": "Pastel pink and yellow Victorian-style guest buildings with a white cupola at Disney's Saratoga Springs Resort & Spa, seen across the lake on a clear day.",
+      "caption": "Saratoga Springs from across the lake. Photo: Ryan Ranahan"
+    },
+    "photos": {
+      "hero": {
+        "src": "/images/resorts/saratoga-springs/saratoga-springs-lake-view-1200.webp",
+        "srcsetAvif": "/images/resorts/saratoga-springs/saratoga-springs-lake-view-800.avif 800w, /images/resorts/saratoga-springs/saratoga-springs-lake-view-1200.avif 1200w",
+        "srcsetWebp": "/images/resorts/saratoga-springs/saratoga-springs-lake-view-800.webp 800w, /images/resorts/saratoga-springs/saratoga-springs-lake-view-1200.webp 1200w",
+        "sizes": "(max-width: 820px) 100vw, 800px",
+        "width": 1200,
+        "height": 900,
+        "alt": "Pastel pink and yellow Victorian-style guest buildings with a white cupola at Disney's Saratoga Springs Resort & Spa, seen across the lake on a clear day.",
+        "caption": "Saratoga Springs from across the lake. Photo: Ryan Ranahan",
+        "fallback": "/images/resorts/saratoga-springs/og-1200.webp"
+      },
+      "lawn": {
+        "src": "/images/resorts/saratoga-springs/saratoga-springs-lawn-guest-buildings-1200.webp",
+        "srcsetAvif": "/images/resorts/saratoga-springs/saratoga-springs-lawn-guest-buildings-800.avif 800w, /images/resorts/saratoga-springs/saratoga-springs-lawn-guest-buildings-1200.avif 1200w",
+        "srcsetWebp": "/images/resorts/saratoga-springs/saratoga-springs-lawn-guest-buildings-800.webp 800w, /images/resorts/saratoga-springs/saratoga-springs-lawn-guest-buildings-1200.webp 1200w",
+        "sizes": "(max-width: 820px) 100vw, 800px",
+        "width": 1200,
+        "height": 900,
+        "alt": "A wide green lawn in front of cream, pink and yellow guest buildings with a cupola at Disney's Saratoga Springs Resort, under a blue sky streaked with clouds.",
+        "caption": "Guest buildings around one of the big lawns. Photo: Ryan Ranahan"
+      },
+      "pinkPines": {
+        "src": "/images/resorts/saratoga-springs/saratoga-springs-pink-building-pines-1000.webp",
+        "srcsetAvif": "/images/resorts/saratoga-springs/saratoga-springs-pink-building-pines-600.avif 600w, /images/resorts/saratoga-springs/saratoga-springs-pink-building-pines-1000.avif 1000w",
+        "srcsetWebp": "/images/resorts/saratoga-springs/saratoga-springs-pink-building-pines-600.webp 600w, /images/resorts/saratoga-springs/saratoga-springs-pink-building-pines-1000.webp 1000w",
+        "sizes": "(max-width: 820px) 92vw, 392px",
+        "width": 1000,
+        "height": 1333,
+        "alt": "A pink and cream guest building with white balconies behind a tall pine tree and landscaped beds at Disney's Saratoga Springs Resort.",
+        "caption": "A pink guest building behind the pines. Photo: Ryan Ranahan"
+      },
+      "yellowBalconies": {
+        "src": "/images/resorts/saratoga-springs/saratoga-springs-yellow-building-balconies-1000.webp",
+        "srcsetAvif": "/images/resorts/saratoga-springs/saratoga-springs-yellow-building-balconies-600.avif 600w, /images/resorts/saratoga-springs/saratoga-springs-yellow-building-balconies-1000.avif 1000w",
+        "srcsetWebp": "/images/resorts/saratoga-springs/saratoga-springs-yellow-building-balconies-600.webp 600w, /images/resorts/saratoga-springs/saratoga-springs-yellow-building-balconies-1000.webp 1000w",
+        "sizes": "(max-width: 820px) 92vw, 392px",
+        "width": 1000,
+        "height": 1333,
+        "alt": "A four-story yellow guest building with white balconies and brick arches at Disney's Saratoga Springs Resort, with a lamppost and hedges in front.",
+        "caption": "A yellow guest building with stacked balconies. Photo: Ryan Ranahan"
+      },
+      "walkway": {
+        "src": "/images/resorts/saratoga-springs/saratoga-springs-walkway-disney-springs-1000.webp",
+        "srcsetAvif": "/images/resorts/saratoga-springs/saratoga-springs-walkway-disney-springs-600.avif 600w, /images/resorts/saratoga-springs/saratoga-springs-walkway-disney-springs-1000.avif 1000w",
+        "srcsetWebp": "/images/resorts/saratoga-springs/saratoga-springs-walkway-disney-springs-600.webp 600w, /images/resorts/saratoga-springs/saratoga-springs-walkway-disney-springs-1000.webp 1000w",
+        "sizes": "(max-width: 820px) 92vw, 392px",
+        "width": 1000,
+        "height": 1333,
+        "alt": "A shaded concrete walking path along the water at Disney's Saratoga Springs Resort, with Disney Springs visible across the lake.",
+        "caption": "The walking path along the water, with Disney Springs across the lake. Photo: Ryan Ranahan"
+      },
+      "courtyardPath": {
+        "src": "/images/resorts/saratoga-springs/saratoga-springs-courtyard-path-1000.webp",
+        "srcsetAvif": "/images/resorts/saratoga-springs/saratoga-springs-courtyard-path-600.avif 600w, /images/resorts/saratoga-springs/saratoga-springs-courtyard-path-1000.avif 1000w",
+        "srcsetWebp": "/images/resorts/saratoga-springs/saratoga-springs-courtyard-path-600.webp 600w, /images/resorts/saratoga-springs/saratoga-springs-courtyard-path-1000.webp 1000w",
+        "sizes": "(max-width: 820px) 92vw, 392px",
+        "width": 1000,
+        "height": 1333,
+        "alt": "A paved path curving around a round planted bed under shade trees in a courtyard between guest buildings at Disney's Saratoga Springs Resort.",
+        "caption": "A shaded courtyard path between guest buildings. Photo: Ryan Ranahan"
+      },
+      "disneySprings": {
+        "src": "/images/resorts/saratoga-springs/saratoga-springs-jaleo-disney-springs-view-1200.webp",
+        "srcsetAvif": "/images/resorts/saratoga-springs/saratoga-springs-jaleo-disney-springs-view-800.avif 800w, /images/resorts/saratoga-springs/saratoga-springs-jaleo-disney-springs-view-1200.avif 1200w",
+        "srcsetWebp": "/images/resorts/saratoga-springs/saratoga-springs-jaleo-disney-springs-view-800.webp 800w, /images/resorts/saratoga-springs/saratoga-springs-jaleo-disney-springs-view-1200.webp 1200w",
+        "sizes": "(max-width: 820px) 100vw, 800px",
+        "width": 1200,
+        "height": 900,
+        "alt": "The view across the water from Disney's Saratoga Springs Resort to Disney Springs, with Jaleo's copper roof and the M&M's store, framed by an oak with Spanish moss.",
+        "caption": "Looking across the water at Disney Springs, with Jaleo in the middle. Photo: Ryan Ranahan"
+      },
+      "pinkLampposts": {
+        "src": "/images/resorts/saratoga-springs/saratoga-springs-pink-building-lampposts-1200.webp",
+        "srcsetAvif": "/images/resorts/saratoga-springs/saratoga-springs-pink-building-lampposts-800.avif 800w, /images/resorts/saratoga-springs/saratoga-springs-pink-building-lampposts-1200.avif 1200w",
+        "srcsetWebp": "/images/resorts/saratoga-springs/saratoga-springs-pink-building-lampposts-800.webp 800w, /images/resorts/saratoga-springs/saratoga-springs-pink-building-lampposts-1200.webp 1200w",
+        "sizes": "(max-width: 820px) 100vw, 800px",
+        "width": 1200,
+        "height": 900,
+        "alt": "A pink guest building with white balconies and green lampposts along a curving path at Disney's Saratoga Springs Resort.",
+        "caption": "Lampposts along a path to a pink guest building. Photo: Ryan Ranahan"
+      },
+      "yellowGarden": {
+        "src": "/images/resorts/saratoga-springs/saratoga-springs-yellow-buildings-garden-1200.webp",
+        "srcsetAvif": "/images/resorts/saratoga-springs/saratoga-springs-yellow-buildings-garden-800.avif 800w, /images/resorts/saratoga-springs/saratoga-springs-yellow-buildings-garden-1200.avif 1200w",
+        "srcsetWebp": "/images/resorts/saratoga-springs/saratoga-springs-yellow-buildings-garden-800.webp 800w, /images/resorts/saratoga-springs/saratoga-springs-yellow-buildings-garden-1200.webp 1200w",
+        "sizes": "(max-width: 820px) 100vw, 800px",
+        "width": 1200,
+        "height": 900,
+        "alt": "Yellow and pale green guest buildings with white balconies behind hedges and a lawn at Disney's Saratoga Springs Resort.",
+        "caption": "Yellow and green guest buildings behind the gardens. Photo: Ryan Ranahan"
+      },
+      "pool": {
+        "src": "/images/resorts/saratoga-springs/saratoga-springs-pool-birdhouses-1200.webp",
+        "srcsetAvif": "/images/resorts/saratoga-springs/saratoga-springs-pool-birdhouses-800.avif 800w, /images/resorts/saratoga-springs/saratoga-springs-pool-birdhouses-1200.avif 1200w",
+        "srcsetWebp": "/images/resorts/saratoga-springs/saratoga-springs-pool-birdhouses-800.webp 800w, /images/resorts/saratoga-springs/saratoga-springs-pool-birdhouses-1200.webp 1200w",
+        "sizes": "(max-width: 820px) 100vw, 800px",
+        "width": 1200,
+        "height": 900,
+        "alt": "A quiet pool with lounge chairs, umbrellas and two white birdhouse towers at Disney's Saratoga Springs Resort, with guest buildings and pines behind it.",
+        "caption": "One of the quieter pools, with white birdhouse towers. Photo: Ryan Ranahan"
+      },
+      "playground": {
+        "src": "/images/resorts/saratoga-springs/saratoga-springs-playground-slide-1200.webp",
+        "srcsetAvif": "/images/resorts/saratoga-springs/saratoga-springs-playground-slide-800.avif 800w, /images/resorts/saratoga-springs/saratoga-springs-playground-slide-1200.avif 1200w",
+        "srcsetWebp": "/images/resorts/saratoga-springs/saratoga-springs-playground-slide-800.webp 800w, /images/resorts/saratoga-springs/saratoga-springs-playground-slide-1200.webp 1200w",
+        "sizes": "(max-width: 820px) 100vw, 800px",
+        "width": 1200,
+        "height": 900,
+        "alt": "A gray and white playground tower with a blue spiral slide behind a hedge at Disney's Saratoga Springs Resort, under large oak trees.",
+        "caption": "A playground with a blue spiral slide. Photo: Ryan Ranahan"
+      },
+      "greenBuildings": {
+        "src": "/images/resorts/saratoga-springs/saratoga-springs-green-buildings-pines-1200.webp",
+        "srcsetAvif": "/images/resorts/saratoga-springs/saratoga-springs-green-buildings-pines-800.avif 800w, /images/resorts/saratoga-springs/saratoga-springs-green-buildings-pines-1200.avif 1200w",
+        "srcsetWebp": "/images/resorts/saratoga-springs/saratoga-springs-green-buildings-pines-800.webp 800w, /images/resorts/saratoga-springs/saratoga-springs-green-buildings-pines-1200.webp 1200w",
+        "sizes": "(max-width: 820px) 100vw, 800px",
+        "width": 1200,
+        "height": 900,
+        "alt": "Two pale green guest buildings with white balconies facing a lawn and tall pines at Disney's Saratoga Springs Resort.",
+        "caption": "Pale green guest buildings set among tall pines. Photo: Ryan Ranahan"
+      }
+    }
   },
   {
     "slug": "riviera",
