@@ -1441,6 +1441,14 @@
     ],
     "dvc": false,
     "host": null,
+    "photo": {
+      "src": "/images/resorts/beach-club/hero.webp",
+      "small": "/images/resorts/beach-club/hero-800.webp",
+      "width": 1086,
+      "height": 724,
+      "alt": "Blue clapboard guest wing with white balconies and arches at Disney's Beach Club Resort, with pink petunias on the lawn in front.",
+      "caption": "Photo: Ryan Ranahan"
+    },
     "fullGuide": "/resorts/beach-club-resort/",
     "author": "Ryan",
     "lastVerified": "Nov 2026",
