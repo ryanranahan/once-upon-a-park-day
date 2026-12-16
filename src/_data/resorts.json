@@ -2135,7 +2135,182 @@
         "value": "Sandcastle Pool near Hospitality House, with a 125-foot slide and 149,600 gallons, plus three leisure pools at Old Turtle Pond, South Point and Miller's Road."
       }
     ],
-    "heads": "No unique official closure for Old Key West turned up when we checked in November 2026. Confirm current notices on Disney's official pages before you travel."
+    "heads": "No unique official closure for Old Key West turned up when we checked in November 2026. Confirm current notices on Disney's official pages before you travel.",
+
+    "photo": {
+      "src": "/images/resorts/old-key-west/old-key-west-olivias-marina-1200.webp",
+      "small": "/images/resorts/old-key-west/old-key-west-olivias-marina-800.webp",
+      "srcsetAvif": "/images/resorts/old-key-west/old-key-west-olivias-marina-800.avif 800w, /images/resorts/old-key-west/old-key-west-olivias-marina-1200.avif 1200w",
+      "srcsetWebp": "/images/resorts/old-key-west/old-key-west-olivias-marina-800.webp 800w, /images/resorts/old-key-west/old-key-west-olivias-marina-1200.webp 1200w",
+      "sizes": "(max-width: 820px) 100vw, 540px",
+      "width": 1200,
+      "height": 900,
+      "alt": "Olivia's Cafe and its pastel neighbors at Disney's Old Key West Resort, seen across the marina with palms and a flagpole under a clear blue sky.",
+      "caption": "Olivia's Cafe and the buildings around it, seen across the marina. Photo: Ryan Ranahan"
+    },
+    "photos": {
+      "hero": {
+        "src": "/images/resorts/old-key-west/old-key-west-olivias-marina-1200.webp",
+        "srcsetAvif": "/images/resorts/old-key-west/old-key-west-olivias-marina-800.avif 800w, /images/resorts/old-key-west/old-key-west-olivias-marina-1200.avif 1200w",
+        "srcsetWebp": "/images/resorts/old-key-west/old-key-west-olivias-marina-800.webp 800w, /images/resorts/old-key-west/old-key-west-olivias-marina-1200.webp 1200w",
+        "sizes": "(max-width: 820px) 100vw, 800px",
+        "width": 1200,
+        "height": 900,
+        "alt": "Olivia's Cafe and its pastel neighbors at Disney's Old Key West Resort, seen across the marina with palms and a flagpole under a clear blue sky.",
+        "caption": "Olivia's Cafe and the buildings around it, seen across the marina. Photo: Ryan Ranahan",
+        "fallback": "/images/resorts/old-key-west/og-1200.webp"
+      },
+      "reflection": {
+        "src": "/images/resorts/old-key-west/old-key-west-pastel-villas-reflection-1200.webp",
+        "srcsetAvif": "/images/resorts/old-key-west/old-key-west-pastel-villas-reflection-800.avif 800w, /images/resorts/old-key-west/old-key-west-pastel-villas-reflection-1200.avif 1200w",
+        "srcsetWebp": "/images/resorts/old-key-west/old-key-west-pastel-villas-reflection-800.webp 800w, /images/resorts/old-key-west/old-key-west-pastel-villas-reflection-1200.webp 1200w",
+        "sizes": "(max-width: 820px) 100vw, 800px",
+        "width": 1200,
+        "height": 900,
+        "alt": "Pink, mint and white Key West-style villa buildings with white balconies reflected in the water at Disney's Old Key West Resort.",
+        "caption": "Pastel villa buildings reflected in the waterway. Photo: Ryan Ranahan"
+      },
+      "pinkYellow": {
+        "src": "/images/resorts/old-key-west/old-key-west-pink-yellow-villa-building-1000.webp",
+        "srcsetAvif": "/images/resorts/old-key-west/old-key-west-pink-yellow-villa-building-600.avif 600w, /images/resorts/old-key-west/old-key-west-pink-yellow-villa-building-1000.avif 1000w",
+        "srcsetWebp": "/images/resorts/old-key-west/old-key-west-pink-yellow-villa-building-600.webp 600w, /images/resorts/old-key-west/old-key-west-pink-yellow-villa-building-1000.webp 1000w",
+        "sizes": "(max-width: 820px) 92vw, 392px",
+        "width": 1000,
+        "height": 1333,
+        "alt": "A coral pink and yellow two-story villa building with white staircases and a palm tree, framed by oak branches at Disney's Old Key West Resort.",
+        "caption": "A coral and yellow villa building with outdoor staircases. Photo: Ryan Ranahan"
+      },
+      "blueBuilding": {
+        "src": "/images/resorts/old-key-west/old-key-west-blue-villa-building-1000.webp",
+        "srcsetAvif": "/images/resorts/old-key-west/old-key-west-blue-villa-building-600.avif 600w, /images/resorts/old-key-west/old-key-west-blue-villa-building-1000.avif 1000w",
+        "srcsetWebp": "/images/resorts/old-key-west/old-key-west-blue-villa-building-600.webp 600w, /images/resorts/old-key-west/old-key-west-blue-villa-building-1000.webp 1000w",
+        "sizes": "(max-width: 820px) 92vw, 392px",
+        "width": 1000,
+        "height": 1333,
+        "alt": "A sky blue villa building with white railings, a metal roof and a lamppost at Disney's Old Key West Resort.",
+        "caption": "A sky blue villa building. Photo: Ryan Ranahan"
+      },
+      "fairway": {
+        "src": "/images/resorts/old-key-west/old-key-west-villas-across-fairway-1200.webp",
+        "srcsetAvif": "/images/resorts/old-key-west/old-key-west-villas-across-fairway-800.avif 800w, /images/resorts/old-key-west/old-key-west-villas-across-fairway-1200.avif 1200w",
+        "srcsetWebp": "/images/resorts/old-key-west/old-key-west-villas-across-fairway-800.webp 800w, /images/resorts/old-key-west/old-key-west-villas-across-fairway-1200.webp 1200w",
+        "sizes": "(max-width: 820px) 100vw, 800px",
+        "width": 1200,
+        "height": 900,
+        "alt": "Mint green villa buildings beyond a golf fairway and a pond at Disney's Old Key West Resort.",
+        "caption": "Villa buildings across a fairway and a pond. Photo: Ryan Ranahan"
+      },
+      "boat": {
+        "src": "/images/resorts/old-key-west/old-key-west-sassagoula-boat-canal-1200.webp",
+        "srcsetAvif": "/images/resorts/old-key-west/old-key-west-sassagoula-boat-canal-800.avif 800w, /images/resorts/old-key-west/old-key-west-sassagoula-boat-canal-1200.avif 1200w",
+        "srcsetWebp": "/images/resorts/old-key-west/old-key-west-sassagoula-boat-canal-800.webp 800w, /images/resorts/old-key-west/old-key-west-sassagoula-boat-canal-1200.webp 1200w",
+        "sizes": "(max-width: 820px) 100vw, 800px",
+        "width": 1200,
+        "height": 900,
+        "alt": "A blue and white Sassagoula River Cruise boat heading along the canal past palms and pines at Disney's Old Key West Resort.",
+        "caption": "A Sassagoula River Cruise boat on the canal. Photo: Ryan Ranahan"
+      },
+      "busBridge": {
+        "src": "/images/resorts/old-key-west/old-key-west-bus-crossing-bridge-1200.webp",
+        "srcsetAvif": "/images/resorts/old-key-west/old-key-west-bus-crossing-bridge-800.avif 800w, /images/resorts/old-key-west/old-key-west-bus-crossing-bridge-1200.avif 1200w",
+        "srcsetWebp": "/images/resorts/old-key-west/old-key-west-bus-crossing-bridge-800.webp 800w, /images/resorts/old-key-west/old-key-west-bus-crossing-bridge-1200.webp 1200w",
+        "sizes": "(max-width: 820px) 100vw, 800px",
+        "width": 1200,
+        "height": 900,
+        "alt": "A Disney bus crossing an arched stone bridge over the water at Disney's Old Key West Resort, with villa buildings behind it.",
+        "caption": "A resort bus crossing one of the bridges. Photo: Ryan Ranahan"
+      },
+      "palmsCanal": {
+        "src": "/images/resorts/old-key-west/old-key-west-palms-along-canal-1200.webp",
+        "srcsetAvif": "/images/resorts/old-key-west/old-key-west-palms-along-canal-800.avif 800w, /images/resorts/old-key-west/old-key-west-palms-along-canal-1200.avif 1200w",
+        "srcsetWebp": "/images/resorts/old-key-west/old-key-west-palms-along-canal-800.webp 800w, /images/resorts/old-key-west/old-key-west-palms-along-canal-1200.webp 1200w",
+        "sizes": "(max-width: 820px) 100vw, 800px",
+        "width": 1200,
+        "height": 900,
+        "alt": "Tall palms lining a resort road beside the canal at Disney's Old Key West Resort.",
+        "caption": "Palms along the road beside the canal. Photo: Ryan Ranahan"
+      },
+      "palmVillas": {
+        "src": "/images/resorts/old-key-west/old-key-west-villas-behind-palms-1200.webp",
+        "srcsetAvif": "/images/resorts/old-key-west/old-key-west-villas-behind-palms-800.avif 800w, /images/resorts/old-key-west/old-key-west-villas-behind-palms-1200.avif 1200w",
+        "srcsetWebp": "/images/resorts/old-key-west/old-key-west-villas-behind-palms-800.webp 800w, /images/resorts/old-key-west/old-key-west-villas-behind-palms-1200.webp 1200w",
+        "sizes": "(max-width: 820px) 100vw, 800px",
+        "width": 1200,
+        "height": 900,
+        "alt": "Mint and white villa buildings behind palm trees and a curving resort road at Disney's Old Key West Resort.",
+        "caption": "Villa buildings behind the palms. Photo: Ryan Ranahan"
+      },
+      "poolLighthouse": {
+        "src": "/images/resorts/old-key-west/old-key-west-pool-lighthouse-1000.webp",
+        "srcsetAvif": "/images/resorts/old-key-west/old-key-west-pool-lighthouse-600.avif 600w, /images/resorts/old-key-west/old-key-west-pool-lighthouse-1000.avif 1000w",
+        "srcsetWebp": "/images/resorts/old-key-west/old-key-west-pool-lighthouse-600.webp 600w, /images/resorts/old-key-west/old-key-west-pool-lighthouse-1000.webp 1000w",
+        "sizes": "(max-width: 820px) 92vw, 392px",
+        "width": 1000,
+        "height": 1333,
+        "alt": "A red and white lighthouse beside a pool with lounge chairs and palm trees at Disney's Old Key West Resort.",
+        "caption": "The lighthouse on the Sandcastle Pool deck. Photo: Ryan Ranahan"
+      },
+      "playground": {
+        "src": "/images/resorts/old-key-west/old-key-west-playground-1000.webp",
+        "srcsetAvif": "/images/resorts/old-key-west/old-key-west-playground-600.avif 600w, /images/resorts/old-key-west/old-key-west-playground-1000.avif 1000w",
+        "srcsetWebp": "/images/resorts/old-key-west/old-key-west-playground-600.webp 600w, /images/resorts/old-key-west/old-key-west-playground-1000.webp 1000w",
+        "sizes": "(max-width: 820px) 92vw, 392px",
+        "width": 1000,
+        "height": 1333,
+        "alt": "A playground with blue roofs and a tan slide behind a blue railing, between palm trunks, at Disney's Old Key West Resort.",
+        "caption": "A playground tucked between the palms. Photo: Ryan Ranahan"
+      },
+      "poolDeck": {
+        "src": "/images/resorts/old-key-west/old-key-west-pool-deck-1200.webp",
+        "srcsetAvif": "/images/resorts/old-key-west/old-key-west-pool-deck-800.avif 800w, /images/resorts/old-key-west/old-key-west-pool-deck-1200.avif 1200w",
+        "srcsetWebp": "/images/resorts/old-key-west/old-key-west-pool-deck-800.webp 800w, /images/resorts/old-key-west/old-key-west-pool-deck-1200.webp 1200w",
+        "sizes": "(max-width: 820px) 100vw, 800px",
+        "width": 1200,
+        "height": 900,
+        "alt": "A pool deck with rows of lounge chairs, red umbrellas and palms under a sky full of wispy clouds at Disney's Old Key West Resort.",
+        "caption": "Lounge chairs around the pool. Photo: Ryan Ranahan"
+      },
+      "conchFlats": {
+        "src": "/images/resorts/old-key-west/old-key-west-conch-flats-community-hall-1000.webp",
+        "srcsetAvif": "/images/resorts/old-key-west/old-key-west-conch-flats-community-hall-600.avif 600w, /images/resorts/old-key-west/old-key-west-conch-flats-community-hall-1000.avif 1000w",
+        "srcsetWebp": "/images/resorts/old-key-west/old-key-west-conch-flats-community-hall-600.webp 600w, /images/resorts/old-key-west/old-key-west-conch-flats-community-hall-1000.webp 1000w",
+        "sizes": "(max-width: 820px) 92vw, 392px",
+        "width": 1000,
+        "height": 1333,
+        "alt": "The lime green Conch Flats Community Hall at Disney's Old Key West Resort, with yellow shutters and holiday garlands and wreaths.",
+        "caption": "Conch Flats Community Hall, dressed for the holidays. Photo: Ryan Ranahan"
+      },
+      "lighthouseRocks": {
+        "src": "/images/resorts/old-key-west/old-key-west-lighthouse-on-the-water-1000.webp",
+        "srcsetAvif": "/images/resorts/old-key-west/old-key-west-lighthouse-on-the-water-600.avif 600w, /images/resorts/old-key-west/old-key-west-lighthouse-on-the-water-1000.avif 1000w",
+        "srcsetWebp": "/images/resorts/old-key-west/old-key-west-lighthouse-on-the-water-600.webp 600w, /images/resorts/old-key-west/old-key-west-lighthouse-on-the-water-1000.webp 1000w",
+        "sizes": "(max-width: 820px) 92vw, 392px",
+        "width": 1000,
+        "height": 1333,
+        "alt": "A red and white lighthouse on a rocky bank by the water, among palms, at Disney's Old Key West Resort.",
+        "caption": "A lighthouse on the rocks at the water's edge. Photo: Ryan Ranahan"
+      },
+      "golfers": {
+        "src": "/images/resorts/old-key-west/old-key-west-villas-golf-green-1200.webp",
+        "srcsetAvif": "/images/resorts/old-key-west/old-key-west-villas-golf-green-800.avif 800w, /images/resorts/old-key-west/old-key-west-villas-golf-green-1200.avif 1200w",
+        "srcsetWebp": "/images/resorts/old-key-west/old-key-west-villas-golf-green-800.webp 800w, /images/resorts/old-key-west/old-key-west-villas-golf-green-1200.webp 1200w",
+        "sizes": "(max-width: 820px) 100vw, 800px",
+        "width": 1200,
+        "height": 900,
+        "alt": "Golfers on a green beside the water, with white villa buildings and palms behind them, at Disney's Old Key West Resort.",
+        "caption": "Golfers on a green, with villas behind. Photo: Ryan Ranahan"
+      },
+      "fountainPond": {
+        "src": "/images/resorts/old-key-west/old-key-west-fountain-pond-1200.webp",
+        "srcsetAvif": "/images/resorts/old-key-west/old-key-west-fountain-pond-800.avif 800w, /images/resorts/old-key-west/old-key-west-fountain-pond-1200.avif 1200w",
+        "srcsetWebp": "/images/resorts/old-key-west/old-key-west-fountain-pond-800.webp 800w, /images/resorts/old-key-west/old-key-west-fountain-pond-1200.webp 1200w",
+        "sizes": "(max-width: 820px) 100vw, 800px",
+        "width": 1200,
+        "height": 900,
+        "alt": "A wide pond with a fountain at Disney's Old Key West Resort, with villa buildings along the far bank under a clear sky.",
+        "caption": "The fountain pond on the golf course. Photo: Ryan Ranahan"
+      }
+    }
   },
   {
     "slug": "saratoga-springs",
