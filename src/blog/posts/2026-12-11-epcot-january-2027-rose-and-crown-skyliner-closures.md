@@ -60,6 +60,11 @@ If you are planning an EPCOT trip in January 2027, two closures are worth knowin
 
 Here is what Disney's official pages say, and how to plan around both. The photo at the top of this post is mine, showing a monorail passing over the flower beds at EPCOT.
 
+<figure class="post-photo post-photo-portrait">
+  <img src="/images/blog/epcot-january-2027-rose-and-crown-skyliner-closures/spaceship-earth-moon-1200.webp" srcset="/images/blog/epcot-january-2027-rose-and-crown-skyliner-closures/spaceship-earth-moon-800.webp 800w, /images/blog/epcot-january-2027-rose-and-crown-skyliner-closures/spaceship-earth-moon-1200.webp 1200w" sizes="(max-width: 820px) 100vw, 800px" width="1932" height="2576" alt="Spaceship Earth at EPCOT in evening light, with a half moon in a blue sky above it." loading="lazy">
+  <figcaption>Spaceship Earth in the evening light, with the moon overhead. Photo: Ryan Ranahan</figcaption>
+</figure>
+
 ## Rose & Crown: closed starting January 11, 2027
 
 Disney's [Rose & Crown Pub page](https://disneyworld.disney.go.com/dining/epcot/rose-and-crown-pub/) says:

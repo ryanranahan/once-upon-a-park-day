@@ -130,6 +130,11 @@ Disney says its holiday season at Walt Disney World runs from November 13, 2026 
 4. **Plan a lower-key evening.** Disney Springs and the Disney Resort hotels have holiday decor and restaurants. Disney's holiday guide lists Disney Springs holiday events, including the Christmas Tree Stroll. Check hours and dining reservations early for the 31st.
 5. **Keep a Plan B for the 1st.** If you cannot do Magic Kingdom on the 31st, you may be able to start 2027 there. Check the January 1 hours and the ticket calendar.
 
+<figure class="post-photo">
+  <img src="/images/blog/magic-kingdom-sold-out-new-years-eve-2026/disney-springs-tree-palms-1200.webp" srcset="/images/blog/magic-kingdom-sold-out-new-years-eve-2026/disney-springs-tree-palms-800.webp 800w, /images/blog/magic-kingdom-sold-out-new-years-eve-2026/disney-springs-tree-palms-1200.webp 1200w" sizes="(max-width: 820px) 100vw, 800px" width="2576" height="1932" alt="A tall Christmas tree lit with white lights and gold garland beside palm trees and a Spanish-style building under a starry night sky." loading="lazy">
+  <figcaption>A big Christmas tree among the palms at Disney Springs. Photo: Ryan Ranahan</figcaption>
+</figure>
+
 For a deeper look at December at Magic Kingdom, see my guide to [Magic Kingdom December closures and reopenings](/blog/magic-kingdom-december-refurbishments/) and the [EPCOT Festival of the Holidays guide](/blog/epcot-festival-of-the-holidays-2026/).
 
 ## What I could not confirm

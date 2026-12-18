@@ -67,6 +67,12 @@ EPCOT's Santa starts **November 27**, the same day the [Festival of the Holidays
 
 Disney Springs works differently. Santa's workshop near Disney's Pin Traders uses a **virtual queue in the My Disney Experience app**, and there's no standby line. Disney says there are several times to join, so check the app on the day you go.
 
+<div class="photo-grid">
+  <figure><img src="/images/blog/where-to-meet-santa-disney-world-2026/disney-springs-mickey-tree-portrait-1200.webp" srcset="/images/blog/where-to-meet-santa-disney-world-2026/disney-springs-mickey-tree-portrait-800.webp 800w, /images/blog/where-to-meet-santa-disney-world-2026/disney-springs-mickey-tree-portrait-1200.webp 1200w" sizes="(max-width: 820px) 100vw, 800px" width="1512" height="2016" alt="A green Christmas tree covered in clear globes holding red, blue and green Mickey-head shapes, inside a brick shopping hall." loading="lazy"><figcaption>The tree, up close.</figcaption></figure>
+  <figure><img src="/images/blog/where-to-meet-santa-disney-world-2026/disney-springs-mickey-tree-1200.webp" srcset="/images/blog/where-to-meet-santa-disney-world-2026/disney-springs-mickey-tree-800.webp 800w, /images/blog/where-to-meet-santa-disney-world-2026/disney-springs-mickey-tree-1200.webp 1200w" sizes="(max-width: 820px) 100vw, 800px" width="1932" height="2576" alt="A tall Christmas tree with Mickey-head ornaments in clear globes, ringed by poinsettias, in a brick hall at Disney Springs." loading="lazy"><figcaption>And with its poinsettia bed.</figcaption></figure>
+</div>
+<p class="photo-grid-caption">The Mickey-ornament Christmas tree at Disney Springs. Photos: Ryan Ranahan</p>
+
 ## How do you keep the Santa line short?
 
 Disney doesn't publish wait times ahead of time, so here's what we'd do as first-timers:

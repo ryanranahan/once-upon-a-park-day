@@ -74,6 +74,16 @@ There's also a new PhotoPass Magic Shot. Look for the photographer holding a coo
   <figcaption>A monorail glides over the flower beds at EPCOT. Photo: Ryan Ranahan</figcaption>
 </figure>
 
+<div class="photo-grid">
+  <figure><img src="/images/blog/epcot-festival-of-the-holidays-2026/american-adventure-sign-1200.webp" srcset="/images/blog/epcot-festival-of-the-holidays-2026/american-adventure-sign-800.webp 800w, /images/blog/epcot-festival-of-the-holidays-2026/american-adventure-sign-1200.webp 1200w" sizes="(max-width: 820px) 100vw, 800px" width="1932" height="2576" alt="The American Adventure sign at EPCOT at night, a white sign between brick pillars with an eagle on top and red poinsettias beside it." loading="lazy"><figcaption>The American Adventure sign, with poinsettias alongside.</figcaption></figure>
+  <figure><img src="/images/blog/epcot-festival-of-the-holidays-2026/liberty-theatre-night-1200.webp" srcset="/images/blog/epcot-festival-of-the-holidays-2026/liberty-theatre-night-800.webp 800w, /images/blog/epcot-festival-of-the-holidays-2026/liberty-theatre-night-1200.webp 1200w" sizes="(max-width: 820px) 100vw, 800px" width="1932" height="2576" alt="Liberty Theatre at The American Adventure at night, lit in blue and purple with garland on the balcony and a clock tower above." loading="lazy"><figcaption>Liberty Theatre after dark, with garland on the balcony.</figcaption></figure>
+</div>
+
+<figure class="post-photo post-photo-portrait">
+  <img src="/images/blog/epcot-festival-of-the-holidays-2026/spaceship-earth-green-lights-1200.webp" srcset="/images/blog/epcot-festival-of-the-holidays-2026/spaceship-earth-green-lights-800.webp 800w, /images/blog/epcot-festival-of-the-holidays-2026/spaceship-earth-green-lights-1200.webp 1200w" sizes="(max-width: 820px) 100vw, 800px" width="1512" height="2016" alt="Spaceship Earth at EPCOT at night, its dome lit in green and white and seen through trees and rocks." loading="lazy">
+  <figcaption>Spaceship Earth glowing green and white after dark. Photo: Ryan Ranahan</figcaption>
+</figure>
+
 ## How should a first-timer plan an EPCOT holiday day?
 
 Here's the simple plan we'd suggest:

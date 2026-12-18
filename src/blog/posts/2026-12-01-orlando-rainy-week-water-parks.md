@@ -80,6 +80,11 @@ A rain day is also a reasonable time to use a table-service reservation you migh
 
 Disney Springs is the other obvious indoor-leaning backup: shopping, dining, and a lot of cover once you are in the district, with no theme park ticket required. It can be busy on a rainy afternoon, especially during the holiday season, so go with a dining plan if you can, and treat it as a few good hours rather than a full substitute for a park.
 
+<div class="photo-grid">
+  <figure><img src="/images/blog/orlando-rainy-week-water-parks/disney-springs-covered-shops-1200.webp" srcset="/images/blog/orlando-rainy-week-water-parks/disney-springs-covered-shops-800.webp 800w, /images/blog/orlando-rainy-week-water-parks/disney-springs-covered-shops-1200.webp 1200w" sizes="(max-width: 820px) 100vw, 800px" width="2576" height="1932" alt="A covered brick shopping hall at Disney Springs with garland on the walls, big holiday ornaments hanging from the roof and crowds walking through." loading="lazy"><figcaption>A covered stretch of Disney Springs shops in holiday decor.</figcaption></figure>
+  <figure><img src="/images/blog/orlando-rainy-week-water-parks/cirque-du-soleil-sign-1200.webp" srcset="/images/blog/orlando-rainy-week-water-parks/cirque-du-soleil-sign-800.webp 800w, /images/blog/orlando-rainy-week-water-parks/cirque-du-soleil-sign-1200.webp 1200w" sizes="(max-width: 820px) 100vw, 800px" width="2576" height="1932" alt="The white Cirque du Soleil theater at night with its name glowing in yellow lettering." loading="lazy"><figcaption>The Cirque du Soleil theater at night.</figcaption></figure>
+</div>
+
 ## Before you head out
 
 1. Check official water park and theme park hours the morning of your visit. A calendar that looked open overnight can still change.

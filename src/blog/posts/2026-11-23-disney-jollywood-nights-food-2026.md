@@ -78,6 +78,25 @@ It depends on what you want from your trip. Here's how we'd think about it:
 
 **Our tip:** make a short list of three or four must-try items before you go, and map them by location. Hollywood Studios is spread out, and walking back and forth for snacks eats up a short evening fast.
 
+## Holiday scenes around Hollywood Studios
+
+A few of my own photos from the park during the holiday season.
+
+<div class="photo-grid">
+  <figure><img src="/images/blog/disney-jollywood-nights-food-2026/echo-lake-ornaments-1200.webp" srcset="/images/blog/disney-jollywood-nights-food-2026/echo-lake-ornaments-800.webp 800w, /images/blog/disney-jollywood-nights-food-2026/echo-lake-ornaments-1200.webp 1200w" sizes="(max-width: 820px) 100vw, 800px" width="2576" height="1932" alt="Echo Lake at Hollywood Studios with giant red, blue, green, yellow and purple ornaments floating in the water, a green dinosaur statue wearing a Santa hat, and a tall Christmas tree." loading="lazy"><figcaption>Giant ornaments float on Echo Lake.</figcaption></figure>
+  <figure><img src="/images/blog/disney-jollywood-nights-food-2026/echo-lake-gertie-tree-1200.webp" srcset="/images/blog/disney-jollywood-nights-food-2026/echo-lake-gertie-tree-800.webp 800w, /images/blog/disney-jollywood-nights-food-2026/echo-lake-gertie-tree-1200.webp 1200w" sizes="(max-width: 820px) 100vw, 800px" width="2576" height="1932" alt="Echo Lake at Hollywood Studios with floating ornaments, a fountain, a green dinosaur statue in a Santa hat and a tall decorated Christmas tree." loading="lazy"><figcaption>The Echo Lake tree and fountain.</figcaption></figure>
+</div>
+
+<figure class="post-photo post-photo-portrait">
+  <img src="/images/blog/disney-jollywood-nights-food-2026/minnies-holiday-dine-sign-1200.webp" srcset="/images/blog/disney-jollywood-nights-food-2026/minnies-holiday-dine-sign-800.webp 800w, /images/blog/disney-jollywood-nights-food-2026/minnies-holiday-dine-sign-1200.webp 1200w" sizes="(max-width: 820px) 100vw, 800px" width="1932" height="2576" alt="A red and white candy-cane striped banner reading Minnie's Holiday Dine at Hollywood &amp; Vine." loading="lazy">
+  <figcaption>The Minnie's Holiday Dine banner at Hollywood &amp; Vine. Photo: Ryan Ranahan</figcaption>
+</figure>
+
+<figure class="post-photo">
+  <img src="/images/blog/disney-jollywood-nights-food-2026/hollywood-and-vine-dining-room-1200.webp" srcset="/images/blog/disney-jollywood-nights-food-2026/hollywood-and-vine-dining-room-800.webp 800w, /images/blog/disney-jollywood-nights-food-2026/hollywood-and-vine-dining-room-1200.webp 1200w" sizes="(max-width: 820px) 100vw, 800px" width="2576" height="1932" alt="The busy Hollywood &amp; Vine dining room with booths, black tables and a buffet in the background." loading="lazy">
+  <figcaption>Inside Hollywood &amp; Vine. Photo: Ryan Ranahan</figcaption>
+</figure>
+
 ## Where should you stay for Hollywood Studios?
 
 If you'll be at Hollywood Studios late, staying close makes the trip back easy. The [BoardWalk Inn](/resorts/boardwalk-inn/) area has a walking path and boats to the park, and the [Riviera](/resorts/riviera/) sits on the Skyliner gondola line. Our [resort list](/resorts/) covers the rest.
