@@ -53,6 +53,11 @@ That means, in a normal week right now, Blizzard Beach would be the only Disney 
 
 Water parks can also close for capacity or other operational reasons. If your ticket includes a water-park option, such as Park Hopper Plus, review Disney's ticket terms for what happens when a water park is closed. This post is not a refund guide.
 
+<figure class="post-photo post-photo-portrait">
+  <img src="/images/blog/orlando-rainy-week-water-parks/typhoon-lagoon-sign-1200.webp" srcset="/images/blog/orlando-rainy-week-water-parks/typhoon-lagoon-sign-800.webp 800w, /images/blog/orlando-rainy-week-water-parks/typhoon-lagoon-sign-1200.webp 1200w" sizes="(max-width: 820px) 100vw, 420px" width="1512" height="2016" alt="The Disney's Typhoon Lagoon Water Park entrance sign on a tall tower topped with a small boat, seen from a car along the road." loading="lazy">
+  <figcaption>The Typhoon Lagoon entrance sign from the road. Photo: Ryan Ranahan</figcaption>
+</figure>
+
 ## A dry-day plan that still feels like a park day
 
 Start with a theme park, and lean toward attractions, shows and restaurants that are indoors or mostly covered. Hours and temporary closures still belong in the My Disney Experience app that morning. I am not listing assumed wait times or promising that any one attraction will be operating.
