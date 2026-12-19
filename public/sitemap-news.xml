@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://onceuponaparkday.com/blog/basin-on-the-boardwalk-soap-shop-epcot-evening/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Once Upon A Park Day</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19</news:publication_date>
+      <news:title>Visiting the BoardWalk&#39;s New Apothecary Soap Shop: What&#39;s Inside and How to Pair It With an EPCOT Evening</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onceuponaparkday.com/blog/disney-starlight-christmas-extra-parade-times/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Once Upon A Park Day</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19</news:publication_date>
+      <news:title>Disney Starlight at Christmas: The Extra Parade Times for Dec 21 and Dec 23 Through 26</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onceuponaparkday.com/blog/kilimanjaro-safaris-after-dark-twilight-tales/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Once Upon A Park Day</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19</news:publication_date>
+      <news:title>Kilimanjaro Safaris After Dark: How to Catch Twilight Tales</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://onceuponaparkday.com/blog/disney-cruise-fireworks-dessert-party-worth-it/</loc>
     <lastmod>2026-12-17</lastmod>
     <news:news>
@@ -34,18 +70,6 @@
       </news:publication>
       <news:publication_date>2026-12-17</news:publication_date>
       <news:title>Collecting the Star Wars 50th Anniversary Coins: Where to Start on Jan 8</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onceuponaparkday.com/blog/beach-club-construction-entrance-detour/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <news:news>
-      <news:publication>
-        <news:name>Once Upon A Park Day</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>Staying at Beach Club During the Construction: How to Get In and What&#39;s Affected</news:title>
     </news:news>
   </url>
 </urlset>
