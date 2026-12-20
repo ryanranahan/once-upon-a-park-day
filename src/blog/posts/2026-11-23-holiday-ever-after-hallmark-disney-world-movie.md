@@ -1,8 +1,10 @@
 ---
 title: "Hallmark's Disney World movie: when to watch and how to plan"
+seoTitle: "Holiday Ever After: Where to Stream the Disney World Movie"
 date: 2026-11-23
 category: Walt Disney World news
 summary: "Holiday Ever After: A Disney World Wish Come True premieres Nov. 28 on Hallmark Channel. Here's where to watch and how to plan your own holiday trip."
+description: "Holiday Ever After: A Disney World Wish Come True streams on Disney+ and Hulu after its Nov 28 Hallmark premiere. Where to watch and holiday trip ideas."
 tldr: "Holiday Ever After: A Disney World Wish Come True is Hallmark's first holiday movie set at Walt Disney World. It premieres Saturday, November 28, 2026, on Hallmark Channel and streams from November 29 on Disney+ and Hulu. It stars Lacey Chabert. If it inspires a trip, the Walt Disney World holiday season includes EPCOT's Festival of the Holidays (November 27 to December 30) and Santa in every park through December 24."
 keywords: [Holiday Ever After A Disney World Wish Come True, Hallmark Disney World movie, Lacey Chabert Disney World, Hallmark movie Disney+ Hulu, Disney World Christmas trip]
 about: [Holiday Ever After: A Disney World Wish Come True, Walt Disney World Resort, Hallmark Channel]

@@ -1,10 +1,11 @@
 ---
 title: "The $109 Ticket That Skips Magic Kingdom"
+seoTitle: "Disney+ Perks $109 Ticket: 3 Parks, No Magic Kingdom"
 headline: "The $109-a-Day Orlando Ticket That Skips the Castle Park: Who It's Actually For"
 date: 2026-12-02
 category: Walt Disney World news
 summary: "Disney+ Perks members can buy a 3-day ticket for EPCOT, Hollywood Studios and Animal Kingdom from $109 a day. Here is when that deal works, and when skipping Magic Kingdom is a dealbreaker."
-description: "Disney+ Perks 3-day, 3-park tickets start at $109 a day ($325 plus tax) for Jan. 11 to May 21, 2027, with no Magic Kingdom. Who it is for, the membership rules, and when skipping the castle park is a dealbreaker."
+description: "Disney+ Perks members can buy a 3-day ticket for EPCOT, Hollywood Studios and Animal Kingdom from $109 a day for Jan 11 to May 21, 2027. Who it suits."
 image: /images/blog/109-ticket-skips-magic-kingdom/card-800.webp
 imageAlt: "The Tree of Life at Disney's Animal Kingdom, rising above the foliage and reflected in the water under a blue sky."
 ogImage: /images/blog/109-ticket-skips-magic-kingdom/og-1200.webp

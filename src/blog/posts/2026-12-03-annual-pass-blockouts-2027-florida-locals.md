@@ -1,10 +1,11 @@
 ---
 title: "2027 Annual Pass Blockouts, Explained for Florida Locals"
+seoTitle: "2027 Disney Annual Pass Blockouts: Pixie Dust to Sorcerer"
 headline: "2027 Annual Pass Blockouts, Explained for Florida Locals"
 date: 2026-12-03
 category: Walt Disney World news
 summary: "Disney's official Annual Pass page lists four Walt Disney World passes and how each handles weekends and holidays. Here is what the official rules and prices say, and how a Florida resident can check the calendars for 2027 dates."
-description: "Walt Disney World Annual Pass blockouts explained for Florida residents. Official prices and rules for the Pixie Dust, Pirate, Sorcerer and Incredi-Pass, and how to check Disney's calendars for your 2027 dates."
+description: "How Disney's four Walt Disney World Annual Passes handle weekends and holidays, with official prices, and how Florida residents can check 2027 blockouts."
 image: /images/blog/annual-pass-blockouts-2027-florida-locals/card-800.webp
 imageAlt: "A Hollywood Boulevard building at Disney's Hollywood Studios at dusk, with a lit tower, palms and a theater marquee."
 imageSrcsetAvif: "/images/blog/annual-pass-blockouts-2027-florida-locals/card-400.avif 400w, /images/blog/annual-pass-blockouts-2027-florida-locals/card-800.avif 800w"

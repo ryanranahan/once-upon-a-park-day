@@ -109,4 +109,6 @@ A short walk around Crescent Lake, **Beaches & Cream Soda Shop** at Beach Club i
 
 The BoardWalk itself is also the reason I like staying here: you can walk or take a Friendship boat to EPCOT and Hollywood Studios, and the boats do not go to Magic Kingdom or Animal Kingdom. I have stayed in Inn rooms and in a one-bedroom villa. The villa kitchen was helpful after a Publix stop, so we did not have to go out every night. Even in a room right on the BoardWalk, shutting the balcony door cut the evening noise, and things do not run too late, which is good with small kids.
 
+While you're on the BoardWalk, the new [Basin soap shop](/blog/basin-on-the-boardwalk-soap-shop-epcot-evening/) is open until 10:00 p.m.
+
 If you're new here, I write these guides on [Once Upon a Park Day](/about/). The site is independent and is not affiliated with The Walt Disney Company.

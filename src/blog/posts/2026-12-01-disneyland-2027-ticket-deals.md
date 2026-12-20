@@ -1,10 +1,10 @@
 ---
 title: "The $249 Southern California Disneyland Ticket, and How to Check Other Offers"
-seoTitle: "$249 SoCal Resident Disneyland Ticket and Other Offers"
+seoTitle: "$249 SoCal Resident Disneyland Ticket 2027: Dates and Rules"
 date: 2026-12-01
 category: Disneyland news
 summary: "Eligible Southern California residents can buy a 3-day Park Hopper for $249 for visits beginning January 4, 2027. Here is the official fine print, and how to check Disneyland.com for any other offers."
-description: "The $249 Southern California resident 3-day Park Hopper at Disneyland, including official fine print as of December 1, 2026, and how to check other ticket offers."
+description: "Eligible Southern California residents can buy a 3-day Park Hopper for $249, valid Jan 4 to May 27, 2027. See the official fine print and reservation rules."
 image: /images/blog/disneyland-2027-ticket-deals/card-800.webp
 imageAlt: "Sleeping Beauty Castle at Disneyland, seen from the hub on a clear day."
 imageSrcsetAvif: "/images/blog/disneyland-2027-ticket-deals/card-400.avif 400w, /images/blog/disneyland-2027-ticket-deals/card-800.avif 800w"

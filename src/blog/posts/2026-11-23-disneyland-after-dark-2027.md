@@ -1,8 +1,10 @@
 ---
 title: "Disneyland After Dark 2027: dates, tickets, and what's in it"
+seoTitle: "Sweethearts' Nite 2027: Dates, Tickets and What to Expect"
 date: 2026-11-23
 category: Disneyland news
 summary: "Disneyland After Dark returns January to June 2027 with four nights, including the new Disneylandia Nite. Here are the dates, ticket sale days and tips."
+description: "Sweethearts' Nite 2027 runs 10 nights from Jan 24 to Feb 16 at Disneyland. See all Disneyland After Dark 2027 dates, tickets and what each night includes."
 image: /images/blog/disneyland-after-dark-2027/card-800.webp
 imageAlt: "The plaza between Disneyland and Disney California Adventure at night, with tall cypress trees and glowing green sculptural lamps over an empty walkway."
 ogImage: /images/blog/disneyland-after-dark-2027/og-1200.webp

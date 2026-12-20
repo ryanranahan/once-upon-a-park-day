@@ -1,6 +1,6 @@
 ---
 title: "Canadian Resident Deals for 2027: What You Get and When to Go"
-seoTitle: "Canadian Resident Deals for 2027 at Walt Disney World"
+seoTitle: "Canadian Resident Deals 2027: Walt Disney World Ticket Offer"
 headline: "Canadian Resident Deals for 2027: What You Get and When to Go"
 date: 2026-12-10
 author: Ryan

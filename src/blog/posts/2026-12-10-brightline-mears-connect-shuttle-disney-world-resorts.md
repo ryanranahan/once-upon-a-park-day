@@ -1,12 +1,12 @@
 ---
 title: "Brightline Plus Shuttle to a Disney Resort Without a Car: Priced Out for a Family of Four"
-seoTitle: "Brightline and Mears Connect Shuttle to Disney Resorts, Priced Out"
+seoTitle: "Brightline to Disney World: Shuttle to 3 Disney Resorts"
 headline: "Brightline Plus Shuttle to a Disney Resort Without a Car: Priced Out for a Family of Four"
 date: 2026-12-10
 author: Ryan
 category: Walt Disney World news
 summary: "Brightline now lets you book a Mears Connect shuttle to three Walt Disney World Resort hotels with your train ticket. The shuttle is $17 per guest each way. Here is how it works and what it costs a family of four."
-description: "Brightline now sells a Mears Connect shuttle to three Disney resorts for $17 per guest each way. How it works, and the shuttle math for a family of four."
+description: "Brightline now books a Mears Connect shuttle to Pop Century, Art of Animation and Port Orleans Riverside for $17 per guest each way. How it works."
 image: /images/blog/brightline-mears-connect-shuttle-disney-world-resorts/card-800.webp
 imageAlt: "The giant green Duncan Imperial yo-yo icon in front of a guest-room building at Disney's Pop Century Resort."
 imageSrcsetAvif: "/images/blog/brightline-mears-connect-shuttle-disney-world-resorts/card-400.avif 400w, /images/blog/brightline-mears-connect-shuttle-disney-world-resorts/card-800.avif 800w"

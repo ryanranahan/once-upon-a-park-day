@@ -103,4 +103,6 @@ Scat Cat's Club Lounge is also being refurbished. Disney says it will welcome gu
 
 My [Port Orleans Riverside guide](/resorts/port-orleans-riverside-resort/) covers the rooms, pools, dining and getting around, and my [Port Orleans French Quarter guide](/resorts/port-orleans-french-quarter-resort/) covers the sister resort.
 
+Arriving by train from South Florida? Brightline now books a [Mears Connect shuttle to Port Orleans Riverside](/blog/brightline-mears-connect-shuttle-disney-world-resorts/).
+
 If you're new here, I write these guides on [Once Upon a Park Day](/about/).

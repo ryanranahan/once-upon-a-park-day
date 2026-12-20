@@ -87,4 +87,4 @@ If you've been on the fence about a December trip, this is the window. Our [Disn
 - **Graze the festival for lunch.** The Festival of Holidays booths are an easy way to try a lot without a sit-down meal.
 - **Book character dining as soon as it opens.** Holiday reservations go quickly.
 
-Thinking about a trip early next year instead? Here are the dates for [Disneyland After Dark in 2027](/blog/disneyland-after-dark-2027/).
+Thinking about a trip early next year instead? Here are the dates for [Sweethearts' Nite and the other Disneyland After Dark 2027 events](/blog/disneyland-after-dark-2027/).
