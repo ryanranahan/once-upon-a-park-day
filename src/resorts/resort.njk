@@ -11,6 +11,8 @@ eleventyComputed:
   title: "{{ resort.name if (resort.name.length + 14) <= 60 else resort.short }}: Quick facts"
   seoTitle: "{{ resort.short }} Quick Facts{% if (resort.short.length + 44) <= 60 %}: Prices, Room Sizes, Transport{% elif (resort.short.length + 39) <= 60 %}: Prices, Rooms, Transport{% endif %}"
   description: "Fast answers on {{ resort.name }}: nightly prices, room size and beds, getting to the parks, pools and food, on one short page."
+  canonicalPath: "{{ resort.fullGuide if resort.fullGuide else '' }}"
+  excludeFromSitemap: "{{ 'yes' if resort.fullGuide else '' }}"
 ---
 {% set tier = tiers | findTierByName(resort.tier) %}
 {% set g = resortGuides[resort.slug] or {} %}
