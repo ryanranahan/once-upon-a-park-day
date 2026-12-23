@@ -51,7 +51,7 @@ This is the headliner for a lot of people. Broadway performers sing Disney music
 
 - **It's included with your EPCOT ticket.** Seats are first-come, first-served.
 - **Want a guaranteed seat?** Disney sells dining packages that pair a meal at certain EPCOT restaurants with reserved seating. Disney says they go on sale **December 3**.
-- **The performers change every two weeks.** Opening night (January 15) features Michael James Scott and Marisha Wallace. Later pairs include Ashley Brown and Josh Strickland, Adam Pascal and Sherie Rene Scott, Sierra Boggess and Norm Lewis, Kara Lindsay and Mason Reeves, and Caissie Levy and Ryan McCartan. Disney's site has the full schedule by date.
+- **The performers change every two weeks.** Opening night (January 15) features Michael James Scott and Marisha Wallace. Later pairs include Ashley Brown and Josh Strickland, Adam Pascal and Sherie Rene Scott, Sierra Boggess and Norm Lewis, Kara Lindsay and Mason Reeves, and Caissie Levy and Ryan McCartan. Disney's site has the full schedule by date. My guide to the [Disney on Broadway 2027 lineup and dining packages](/blog/epcot-disney-on-broadway-2027-lineup-offerings/) lists every performance date and the new offerings Disney shared on December 21.
 
 **Our tip:** if there's a performer you really want to see, check their dates first and plan your EPCOT day around it. If you don't want to pay for a dining package, plan to get in line well before the show time you want, especially on weekends.
 
@@ -64,7 +64,7 @@ This year's festival is presented by the **Disney Lorcana** trading card game, s
 - **A limited six-card collector set** sold only at the festival, and a gift with purchase at select shops while supplies last.
 - **New Lorcana photo spots**, chalk art, a paint-by-number mural, and card artists signing on select days.
 
-You don't need to play Lorcana to enjoy the festival. The art, the food and the concerts work just fine on their own.
+You don't need to play Lorcana to enjoy the festival. The art, the food and the concerts work just fine on their own. For a step-by-step look at the free quest, see [how the Disney Lorcana Quest works](/blog/disney-lorcana-quest-festival-of-the-arts-2027/).
 
 ## What about the food?
 
