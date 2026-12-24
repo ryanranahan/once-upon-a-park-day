@@ -1470,7 +1470,15 @@
         "value": "Stormalong Bay is the shared main pool. There are also 3 leisure pools, including one at Beach Club Villas."
       }
     ],
-    "heads": "Official pages say Beach Club will have visible exterior maintenance through late 2027, which may impact some views and, at times, require alternate paths during daytime hours. The Skyliner is also closed January 24\u201330, 2027, and January 24\u2013February 2, 2028, with buses filling in."
+    "heads": "Official pages say Beach Club will have visible exterior maintenance through late 2027, which may impact some views and, at times, require alternate paths during daytime hours. The Skyliner is also closed January 24\u201330, 2027, and January 24\u2013February 2, 2028, with buses filling in.",
+    "photo": {
+      "src": "/images/resorts/beach-club/hero-1086.jpg",
+      "small": "/images/resorts/beach-club/hero-800.jpg",
+      "width": 1086,
+      "height": 724,
+      "alt": "The blue exterior of Disney's Beach Club Resort, with white balconies and arched windows above a lawn and pink flowers",
+      "caption": "Photo: Ryan Ranahan"
+    }
   },
   {
     "slug": "boardwalk-inn",
