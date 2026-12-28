@@ -504,10 +504,11 @@ ul.benefits li{margin:8px 0}
 .guide-photo, .hero-photo-real{margin:0 0 18px;border-radius:16px;overflow:hidden;background:#0E1A33}
 .guide-photo picture, .hero-photo-real picture{display:block}
 .guide-photo img, .hero-photo-real img{display:block;width:100%;height:auto}
-.guide-photo figcaption, .hero-photo-real figcaption{font-size:14px;color:var(--muted);padding:10px 4px 0;background:transparent}
+.guide-photo figcaption, .hero-photo-real figcaption{font-size:14px;color:#DCE3F0;padding:10px 14px;background:transparent}
 .hero-photo-real{flex:1 1 360px;min-height:240px;margin:0;border:0}
 .hero-photo-real img{height:100%;min-height:240px;max-height:340px;object-fit:cover}
 .photo-row .guide-photo{margin:0}
+.guide .guide-photo{margin:16px 0 26px;max-width:480px}
 @media (max-width:820px){
   .hero-photo-real{flex-basis:100%}
   .hero-photo-real img{max-height:220px;min-height:180px}
