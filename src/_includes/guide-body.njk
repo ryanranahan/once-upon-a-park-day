@@ -23,11 +23,13 @@
 {% if g.pools %}
     <h2>Pools and things to do</h2>
     {{ g.pools | safe }}
+    {% if resort.quickPhotos and resort.quickPhotos.pools %}{% set photo = resort.photos[resort.quickPhotos.pools] %}{% include "guide-responsive-photo.njk" %}{% endif %}
 {% endif %}
 
 {% if g.dining %}
     <h2>Where to eat</h2>
     {{ g.dining | safe }}
+    {% if resort.quickPhotos and resort.quickPhotos.dining %}{% set photo = resort.photos[resort.quickPhotos.dining] %}{% include "guide-responsive-photo.njk" %}{% endif %}
 {% endif %}
 
     <h2 id="getting-around">Getting to the parks</h2>

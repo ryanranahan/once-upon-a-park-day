@@ -2496,7 +2496,101 @@
         "height": 900,
         "alt": "Two pale green guest buildings with white balconies facing a lawn and tall pines at Disney's Saratoga Springs Resort.",
         "caption": "Pale green guest buildings set among tall pines. Photo: Ryan Ranahan"
+      },
+      "resortSign": {
+        "src": "/images/resorts/saratoga-springs/saratoga-springs-resort-sign-building-1200.webp",
+        "srcsetAvif": "/images/resorts/saratoga-springs/saratoga-springs-resort-sign-building-800.avif 800w, /images/resorts/saratoga-springs/saratoga-springs-resort-sign-building-1200.avif 1200w",
+        "srcsetWebp": "/images/resorts/saratoga-springs/saratoga-springs-resort-sign-building-800.webp 800w, /images/resorts/saratoga-springs/saratoga-springs-resort-sign-building-1200.webp 1200w",
+        "sizes": "(max-width: 820px) 92vw, 392px",
+        "width": 1200,
+        "height": 900,
+        "alt": "A gray-blue building with white columns, a cupola and the Disney's Saratoga Springs Resort racehorse logo on its front, under a blue sky.",
+        "caption": "The racehorse sign on one of the main buildings. Photo: Ryan Ranahan"
+      },
+      "lobby": {
+        "src": "/images/resorts/saratoga-springs/saratoga-springs-lobby-horse-mural-1200.webp",
+        "srcsetAvif": "/images/resorts/saratoga-springs/saratoga-springs-lobby-horse-mural-800.avif 800w, /images/resorts/saratoga-springs/saratoga-springs-lobby-horse-mural-1200.avif 1200w",
+        "srcsetWebp": "/images/resorts/saratoga-springs/saratoga-springs-lobby-horse-mural-800.webp 800w, /images/resorts/saratoga-springs/saratoga-springs-lobby-horse-mural-1200.webp 1200w",
+        "sizes": "(max-width: 820px) 92vw, 392px",
+        "width": 1200,
+        "height": 900,
+        "alt": "A floor-to-ceiling mural of a white horse between two decorated Christmas trees in the lobby at Disney's Saratoga Springs Resort.",
+        "caption": "The horse mural in the lobby, dressed up for Christmas. Photo: Ryan Ranahan"
+      },
+      "turfSign": {
+        "src": "/images/resorts/saratoga-springs/saratoga-springs-turf-club-sign-1000.webp",
+        "srcsetAvif": "/images/resorts/saratoga-springs/saratoga-springs-turf-club-sign-600.avif 600w, /images/resorts/saratoga-springs/saratoga-springs-turf-club-sign-1000.avif 1000w",
+        "srcsetWebp": "/images/resorts/saratoga-springs/saratoga-springs-turf-club-sign-600.webp 600w, /images/resorts/saratoga-springs/saratoga-springs-turf-club-sign-1000.webp 1000w",
+        "sizes": "(max-width: 820px) 92vw, 392px",
+        "width": 1000,
+        "height": 1333,
+        "alt": "The Turf Club Bar and Grill sign hanging over a covered porch with ceiling fans and pale green doors at Disney's Saratoga Springs Resort.",
+        "caption": "The Turf Club Bar and Grill sign. Photo: Ryan Ranahan"
+      },
+      "turfPorch": {
+        "src": "/images/resorts/saratoga-springs/saratoga-springs-turf-club-porch-1000.webp",
+        "srcsetAvif": "/images/resorts/saratoga-springs/saratoga-springs-turf-club-porch-600.avif 600w, /images/resorts/saratoga-springs/saratoga-springs-turf-club-porch-1000.avif 1000w",
+        "srcsetWebp": "/images/resorts/saratoga-springs/saratoga-springs-turf-club-porch-600.webp 600w, /images/resorts/saratoga-springs/saratoga-springs-turf-club-porch-1000.webp 1000w",
+        "sizes": "(max-width: 820px) 92vw, 392px",
+        "width": 1000,
+        "height": 1333,
+        "alt": "Wrought-iron tables and red poinsettias on the covered porch outside the Turf Club Bar and Grill at Disney's Saratoga Springs Resort.",
+        "caption": "Porch tables outside the Turf Club. Photo: Ryan Ranahan"
+      },
+      "highRockPool": {
+        "src": "/images/resorts/saratoga-springs/saratoga-springs-high-rock-spring-pool-1200.webp",
+        "srcsetAvif": "/images/resorts/saratoga-springs/saratoga-springs-high-rock-spring-pool-800.avif 800w, /images/resorts/saratoga-springs/saratoga-springs-high-rock-spring-pool-1200.avif 1200w",
+        "srcsetWebp": "/images/resorts/saratoga-springs/saratoga-springs-high-rock-spring-pool-800.webp 800w, /images/resorts/saratoga-springs/saratoga-springs-high-rock-spring-pool-1200.webp 1200w",
+        "sizes": "(max-width: 820px) 92vw, 392px",
+        "width": 1200,
+        "height": 900,
+        "alt": "Two lounge chairs facing the sloped, zero-depth entry of the turquoise High Rock Spring Pool, with boulders behind it, at Disney's Saratoga Springs Resort.",
+        "caption": "The zero-depth entry at High Rock Spring Pool. Photo: Ryan Ranahan"
+      },
+      "highRockSign": {
+        "src": "/images/resorts/saratoga-springs/saratoga-springs-high-rock-spring-sign-1200.webp",
+        "srcsetAvif": "/images/resorts/saratoga-springs/saratoga-springs-high-rock-spring-sign-800.avif 800w, /images/resorts/saratoga-springs/saratoga-springs-high-rock-spring-sign-1200.avif 1200w",
+        "srcsetWebp": "/images/resorts/saratoga-springs/saratoga-springs-high-rock-spring-sign-800.webp 800w, /images/resorts/saratoga-springs/saratoga-springs-high-rock-spring-sign-1200.webp 1200w",
+        "sizes": "(max-width: 820px) 92vw, 392px",
+        "width": 1200,
+        "height": 900,
+        "alt": "A green High Rock Spring sign in front of boulders, running water and the pool at Disney's Saratoga Springs Resort.",
+        "caption": "The High Rock Spring sign, with the pool behind the rocks. Photo: Ryan Ranahan"
+      },
+      "communityHall": {
+        "src": "/images/resorts/saratoga-springs/saratoga-springs-community-hall-1200.webp",
+        "srcsetAvif": "/images/resorts/saratoga-springs/saratoga-springs-community-hall-800.avif 800w, /images/resorts/saratoga-springs/saratoga-springs-community-hall-1200.avif 1200w",
+        "srcsetWebp": "/images/resorts/saratoga-springs/saratoga-springs-community-hall-800.webp 800w, /images/resorts/saratoga-springs/saratoga-springs-community-hall-1200.webp 1200w",
+        "sizes": "(max-width: 820px) 92vw, 392px",
+        "width": 1200,
+        "height": 900,
+        "alt": "A pale yellow clapboard building with hanging signs for Guest Laundry, Community Hall and Horsing Around Rentals at Disney's Saratoga Springs Resort.",
+        "caption": "Guest laundry, Community Hall and Horsing Around Rentals, all in a row. Photo: Ryan Ranahan"
+      },
+      "golf": {
+        "src": "/images/resorts/saratoga-springs/saratoga-springs-golf-course-1200.webp",
+        "srcsetAvif": "/images/resorts/saratoga-springs/saratoga-springs-golf-course-800.avif 800w, /images/resorts/saratoga-springs/saratoga-springs-golf-course-1200.avif 1200w",
+        "srcsetWebp": "/images/resorts/saratoga-springs/saratoga-springs-golf-course-800.webp 800w, /images/resorts/saratoga-springs/saratoga-springs-golf-course-1200.webp 1200w",
+        "sizes": "(max-width: 820px) 92vw, 392px",
+        "width": 1200,
+        "height": 900,
+        "alt": "A wide green golf fairway edged with pines and oaks beside Disney's Saratoga Springs Resort, under a clear blue sky.",
+        "caption": "The golf course that borders the resort. Photo: Ryan Ranahan"
+      },
+      "fountain": {
+        "src": "/images/resorts/saratoga-springs/saratoga-springs-lake-fountain-1200.webp",
+        "srcsetAvif": "/images/resorts/saratoga-springs/saratoga-springs-lake-fountain-800.avif 800w, /images/resorts/saratoga-springs/saratoga-springs-lake-fountain-1200.avif 1200w",
+        "srcsetWebp": "/images/resorts/saratoga-springs/saratoga-springs-lake-fountain-800.webp 800w, /images/resorts/saratoga-springs/saratoga-springs-lake-fountain-1200.webp 1200w",
+        "sizes": "(max-width: 820px) 92vw, 392px",
+        "width": 1200,
+        "height": 900,
+        "alt": "A tall fountain spraying in the lake in front of pale green and pink guest buildings and fall-colored trees at Disney's Saratoga Springs Resort.",
+        "caption": "The lake fountain and guest buildings. Photo: Ryan Ranahan"
       }
+    },
+    "quickPhotos": {
+      "pools": "highRockPool",
+      "dining": "turfSign"
     }
   },
   {

@@ -51,6 +51,12 @@ description: "The full guide to Disney's Saratoga Springs Resort & Spa: Deluxe V
 </dd>
     </dl>
   </section>
+
+  <div class="photo-row">
+    {% set photo = resort.photos.resortSign %}{% include "guide-responsive-photo.njk" %}
+    {% set photo = resort.photos.lobby %}{% include "guide-responsive-photo.njk" %}
+  </div>
+
 <section id="best-for">
     <h2>Who Saratoga Springs is best for</h2>
     <ul>
@@ -91,6 +97,10 @@ description: "The full guide to Disney's Saratoga Springs Resort & Spa: Deluxe V
     {% set photo = resort.photos.pinkPines %}{% include "guide-responsive-photo.njk" %}
     {% set photo = resort.photos.yellowBalconies %}{% include "guide-responsive-photo.njk" %}
   </div>
+  <div class="photo-row">
+    {% set photo = resort.photos.pinkLampposts %}{% include "guide-responsive-photo.njk" %}
+    {% set photo = resort.photos.yellowGarden %}{% include "guide-responsive-photo.njk" %}
+  </div>
 
   <section id="transport">
     <h2>Getting to the parks</h2>
@@ -127,8 +137,8 @@ description: "The full guide to Disney's Saratoga Springs Resort & Spa: Deluxe V
   </section>
 
   <div class="photo-row">
-    {% set photo = resort.photos.pinkLampposts %}{% include "guide-responsive-photo.njk" %}
-    {% set photo = resort.photos.yellowGarden %}{% include "guide-responsive-photo.njk" %}
+    {% set photo = resort.photos.turfSign %}{% include "guide-responsive-photo.njk" %}
+    {% set photo = resort.photos.turfPorch %}{% include "guide-responsive-photo.njk" %}
   </div>
 
   <section id="pools">
@@ -141,8 +151,16 @@ description: "The full guide to Disney's Saratoga Springs Resort & Spa: Deluxe V
 </section>
 
   <div class="photo-row">
+    {% set photo = resort.photos.highRockPool %}{% include "guide-responsive-photo.njk" %}
+    {% set photo = resort.photos.highRockSign %}{% include "guide-responsive-photo.njk" %}
+  </div>
+  <div class="photo-row">
     {% set photo = resort.photos.pool %}{% include "guide-responsive-photo.njk" %}
     {% set photo = resort.photos.playground %}{% include "guide-responsive-photo.njk" %}
+  </div>
+  <div class="photo-row">
+    {% set photo = resort.photos.communityHall %}{% include "guide-responsive-photo.njk" %}
+    {% set photo = resort.photos.golf %}{% include "guide-responsive-photo.njk" %}
   </div>
 
   <section class="procon" id="pros-cons">
@@ -166,7 +184,10 @@ description: "The full guide to Disney's Saratoga Springs Resort & Spa: Deluxe V
     </div>
   </section>
 
-  {% set photo = resort.photos.greenBuildings %}{% include "guide-responsive-photo.njk" %}
+  <div class="photo-row">
+    {% set photo = resort.photos.fountain %}{% include "guide-responsive-photo.njk" %}
+    {% set photo = resort.photos.greenBuildings %}{% include "guide-responsive-photo.njk" %}
+  </div>
 
   <section id="booking">
     <h2>Booking and value tips</h2>
