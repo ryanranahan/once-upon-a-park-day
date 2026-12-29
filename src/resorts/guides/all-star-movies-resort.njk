@@ -17,7 +17,7 @@ description: "The full guide to Disney's All-Star Movies Resort: standard and Pr
       <h1>{{ resort.short }} Resort: <em>The Full Guide</em></h1>
       <p class="lead">This is a Value resort in the Animal Kingdom area, with giant movie icons outside the buildings and a food court instead of a sit-down restaurant. Buses are the way to every park.</p>
       <p class="byline">By {{ resort.author }}</p>
-      <p class="guide-status"><span class="gs-badge gs-tour">Toured, not a stay</span> I've walked through this resort, but I haven't stayed overnight. Any first-person notes below are from that visit, not from a stay.</p>
+      <p class="guide-status"><span class="gs-badge gs-stay">First-hand stay</span> I've stayed at this resort, and I've now stayed at all three All-Star resorts. Notes in the coral boxes are from my own time here. The rest of the page is researched.</p>
       <div class="fg-hero-actions">
         <span class="verified"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Last verified: {{ resort.lastVerified }}</span>
         {% set pairCurrent = "full" %}{% set pairTone = "dark" %}{% include "pair-nav.njk" %}
@@ -45,7 +45,7 @@ description: "The full guide to Disney's All-Star Movies Resort: standard and Pr
       <dt>Getting around</dt><dd>Buses to all four theme parks, the water parks and Disney Springs</dd>
       <dt>Food</dt><dd>World Premiere Food Court and Silver Screen Spirits Pool Bar. No table-service restaurant on site</dd>
       <dt>Pools</dt><dd>Fantasia Pool (main pool) and Duck Pond Pool, plus a kiddie pool near Fantasia</dd>
-      <dt>Our take</dt><dd><span class="ryan" style="margin:0">I've toured All-Star Movies but I haven't stayed. The theming is fun, and it feels similar to the other All-Stars. I do think Movies might want to update some of the movies: a few aren't as relevant among today's Disney films.</span></dd>
+      <dt>Our take</dt><dd><span class="ryan" style="margin:0">I've stayed at All-Star Movies. The theming is fun, and it feels similar to the other All-Stars. I do think Movies might want to update some of the movies: a few aren't as relevant among today's Disney films.</span></dd>
     </dl>
   </section>
 <section id="best-for">
@@ -62,7 +62,7 @@ description: "The full guide to Disney's All-Star Movies Resort: standard and Pr
       <li><strong>You're staying through January 2027 and you're sensitive to construction.</strong> Official pages say guest rooms are under planned refurbishment through January 2027. You may see or hear work, and alternate walkways may be in place. The resort stays open.</li>
       <li><strong>You don't want to walk.</strong> Book a Preferred room, which sits closer to Cinema Hall. Standard rooms can be a longer walk with a stroller or tired kids.</li>
     </ul>
-    <span class="ryan">I walked through but didn't stay overnight. From that visit, the theming is fun and it feels in line with All-Star Sports and All-Star Music. Like the other All-Star resorts, if you don't have a car you're at the mercy of the buses.</span>
+    <span class="ryan">I've now stayed at all three All-Star resorts: Movies, Music and Sports. The theming here is fun and it feels in line with the other two. Like the other All-Star resorts, if you don't have a car you're at the mercy of the buses.</span>
   </section>
     <div class="photo-row">
       <figure class="guide-photo">
@@ -203,6 +203,20 @@ description: "The full guide to Disney's All-Star Movies Resort: standard and Pr
     </div>
     <p class="note">Categories, beds, occupancy and the Preferred-location note come from Disney's official room listings. The 260 sq ft figure comes from a Disney travel-agent overview. Sq ft per guest is our math, using 260 divided by 4. Official amenity listings for these rooms include free Wi-Fi, a beverage cooler, a coffee machine, an in-room safe, a hairdryer and an iron.</p>
     <h3>What's in the room</h3>
+    <figure class="guide-photo">
+      <img src="{{ resort.photos.room.src }}" alt="{{ resort.photos.room.alt }}" width="{{ resort.photos.room.width }}" height="{{ resort.photos.room.height }}" loading="lazy">
+      <figcaption>My room, with the table down and the second bed folded up behind it. Photo: Ryan Ranahan</figcaption>
+    </figure>
+    <div class="photo-row">
+      <figure class="guide-photo">
+        <img src="{{ resort.photos.roomBed.src }}" alt="{{ resort.photos.roomBed.alt }}" width="{{ resort.photos.roomBed.width }}" height="{{ resort.photos.roomBed.height }}" loading="lazy">
+        <figcaption>Minnie, Mickey and Donald above the bed, with the sink through the sliding door. Photo: Ryan Ranahan</figcaption>
+      </figure>
+      <figure class="guide-photo">
+        <img src="{{ resort.photos.roomFloor.src }}" alt="{{ resort.photos.roomFloor.alt }}" width="{{ resort.photos.roomFloor.width }}" height="{{ resort.photos.roomFloor.height }}" loading="lazy">
+        <figcaption>A film strip runs down the floor to the bathroom. Photo: Ryan Ranahan</figcaption>
+      </figure>
+    </div>
     <p>The queen-size table bed folds down from a table, which frees floor space during the day if you put it back up. A king room will not sleep four the same way. Rooms are under refurbishment through January 2027, so the finishes you get may depend on when you stay <!-- [verify current in-room look] -->.</p>
     <p>Accessible rooms exist, but we haven't confirmed their layouts or bed options yet <!-- [verify] -->.</p>
 </section>

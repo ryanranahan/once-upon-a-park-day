@@ -82,6 +82,30 @@
         "alt": "A giant yellow fire hydrant on a grassy mound in front of a 101 Dalmatians building",
         "caption": "Photo: Ryan Ranahan"
       },
+      "room": {
+        "src": "/images/resorts/all-star-movies/room.webp",
+        "small": "/images/resorts/all-star-movies/room-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "A room with a white queen bed under framed Minnie, Mickey and Donald art on an orange wall, with a table, two yellow chairs and a tall folded-up table bed beside it",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "roomBed": {
+        "src": "/images/resorts/all-star-movies/room-bed.webp",
+        "small": "/images/resorts/all-star-movies/room-bed-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "A white bed under lit Minnie, Mickey and Donald art, with a film-strip pattern on the floor leading to an open sliding door and the sink",
+        "caption": "Photo: Ryan Ranahan"
+      },
+      "roomFloor": {
+        "src": "/images/resorts/all-star-movies/room-floor.webp",
+        "small": "/images/resorts/all-star-movies/room-floor-800.webp",
+        "width": 1200,
+        "height": 1600,
+        "alt": "A film strip with colorful frames and stars printed down the wood-look floor, running between the bed and a dresser toward the bathroom",
+        "caption": "Photo: Ryan Ranahan"
+      },
       "fantasiaPool": {
         "src": "/images/resorts/all-star-movies/fantasia-pool.webp",
         "small": "/images/resorts/all-star-movies/fantasia-pool-800.webp",
