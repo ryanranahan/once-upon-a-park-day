@@ -3,6 +3,7 @@ title: "The Disney Lorcana Quest at Festival of the Arts: How It Works"
 seoTitle: "Disney Lorcana Quest at Festival of the Arts 2027: How It Works"
 headline: "The Disney Lorcana Quest at Festival of the Arts: How It Works"
 date: 2026-12-22
+updated: 2026-12-30
 author: Ryan
 category: Walt Disney World news
 summary: "Disney is bringing back free Disney Lorcana activities at the 2027 EPCOT International Festival of the Arts. Here is how the Quest Booklet, the Collection Quest and the Ink & Find Scavenger Hunt work, and where to pick up the rewards."
@@ -42,6 +43,9 @@ sources:
     site: Walt Disney World
   - title: "New and Returning Artists Coming to the 2027 EPCOT International Festival of the Arts"
     url: "https://disneyparksblog.com/wdw/artists-coming-to-2027-epcot-international-festival-of-the-arts/"
+    site: Disney Parks Blog
+  - title: "EPCOT Festival of the Arts Menus: Complete Foodie Guide"
+    url: "https://disneyparksblog.com/wdw/disney-eats-epcot-international-festival-of-the-arts-foodie-guide/"
     site: Disney Parks Blog
 related:
   - title: "Disney on Broadway 2027 at EPCOT: Full Lineup, Dining Packages, and New Festival Offerings"
@@ -91,6 +95,8 @@ Once an activity is complete, Disney says to pick up the Magical Places promo ca
 - **Figment's Inspiration Station** in The Odyssey
 
 Disney says the activities are available with EPCOT park admission, while supplies last, from January 15 to March 1, and are subject to cancellation or change without notice.
+
+Both reward locations are near festival food as well. Disney published its 2027 menus on December 29, 2026. Figment's Inspiration Station at The Odyssey is the only place selling the new Figment Popcorn Bucket, which comes with rainbow popcorn and is available by mobile order only. In the Morocco Pavilion, Tangierine Café: Flavors of the Medina has the new Batbout Ma'amar, a spiced lamb pita. See the [Festival of the Arts food highlights by area](/blog/epcot-festival-of-the-arts-2027/#festival-food) for more menus and how the food stroll works.
 
 ## Quick checklist
 

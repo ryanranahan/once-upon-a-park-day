@@ -3,6 +3,7 @@ title: "Disney on Broadway 2027 at EPCOT: Full Lineup, Dining Packages, and New 
 seoTitle: "Disney on Broadway 2027 at EPCOT: Lineup and Dining Packages"
 headline: "Disney on Broadway 2027 at EPCOT: Full Lineup, Dining Packages, and New Festival Offerings"
 date: 2026-12-22
+updated: 2026-12-30
 author: Ryan
 category: Walt Disney World news
 summary: "The Disney on Broadway Concert Series returns to EPCOT from January 15 through March 1, 2027. Here is the full lineup by date, show times, how dining packages and seating work, and the new Festival of the Arts offerings Disney shared on December 21."
@@ -19,7 +20,7 @@ heroSrcsetAvif: "/images/blog/epcot-disney-on-broadway-2027-lineup-offerings/her
 heroWidth: 1200
 heroHeight: 800
 photoCredit: "Photo: Ryan Ranahan"
-tldr: "The 2027 EPCOT International Festival of the Arts, presented by Disney Lorcana Trading Card Game, runs January 15 through March 1, 2027. The Disney on Broadway Concert Series performs nightly at the America Gardens Theatre at 5:15, 6:30 and 7:45 p.m., with a new pair of performers roughly every two weeks and a Special Finale Concert, Seize the Day! A Newsies Celebration, on February 27, 28 and March 1. Concerts are included with EPCOT admission, seating is first-come, first-served, and dining packages include a guaranteed seat. Disney lists 19 Food Studios for 2027 but has not yet published the 2027 menus. Figment appears throughout the festival merchandise collection, and two new Disney Lorcana photo ops on the bridge to World Showcase celebrate the festival's 10th anniversary."
+tldr: "The 2027 EPCOT International Festival of the Arts, presented by Disney Lorcana Trading Card Game, runs January 15 through March 1, 2027. The Disney on Broadway Concert Series performs nightly at the America Gardens Theatre at 5:15, 6:30 and 7:45 p.m., with a new pair of performers roughly every two weeks and a Special Finale Concert, Seize the Day! A Newsies Celebration, on February 27, 28 and March 1. Concerts are included with EPCOT admission, seating is first-come, first-served, and dining packages include a guaranteed seat. Disney lists 19 Food Studios for 2027. On December 29, 2026, Disney published the 2027 menus, with more than 145 food and drink offerings, nearly 80 of them new. Figment appears throughout the festival merchandise collection, and two new Disney Lorcana photo ops on the bridge to World Showcase celebrate the festival's 10th anniversary."
 keywords: ["Disney on Broadway 2027", "Disney on Broadway Concert Series schedule 2027", "Disney on Broadway dining package", "EPCOT Festival of the Arts 2027 offerings", "America Gardens Theatre concerts"]
 about: ["EPCOT International Festival of the Arts", "Disney on Broadway Concert Series", "EPCOT"]
 faq:
@@ -30,7 +31,7 @@ faq:
   - q: "Are the Disney on Broadway concerts included with EPCOT admission?"
     a: "Yes. Admission is included with EPCOT park entry, and seating is first-come, first-served. A dining package includes a guaranteed seat at a same-day concert."
   - q: "How many Food Studios are at Festival of the Arts 2027?"
-    a: "Disney says there will be 19 Food Studios located throughout the park. As of December 22, 2026, Disney had not published the 2027 Food Studio menus."
+    a: "Disney says there will be 19 Food Studios located throughout the park. On December 29, 2026, Disney published the 2027 menus, with more than 145 food and drink offerings, nearly 80 of them new."
   - q: "Who performs in the Disney on Broadway finale in 2027?"
     a: "Disney lists a Special Finale Concert called Seize the Day! A Newsies Celebration on February 27, 28 and March 1, 2027. Disney's schedule does not name the performers for the finale."
 sources:
@@ -52,6 +53,9 @@ sources:
   - title: "DISNEY ON BROADWAY Concert Series Dining Packages"
     url: "https://disneyworld.disney.go.com/dining/epcot/broadway-concert-series-dining-package/"
     site: Walt Disney World
+  - title: "EPCOT Festival of the Arts Menus: Complete Foodie Guide"
+    url: "https://disneyparksblog.com/wdw/disney-eats-epcot-international-festival-of-the-arts-foodie-guide/"
+    site: Disney Parks Blog
 related:
   - title: "The Disney Lorcana Quest at Festival of the Arts: How It Works"
     url: "/blog/disney-lorcana-quest-festival-of-the-arts-2027/"
@@ -116,7 +120,7 @@ Disney has also announced **Once Upon A Stage: The Music of Disney on Broadway**
 
 Disney says the 2027 festival will have **19 Food Studios** located throughout the park. Disney describes the Food Studios as showcasing culinary creativity, "blending the artistry of flavor with picture-perfect presentation."
 
-As of December 22, 2026, Disney's December 21 announcement did not list the individual 2027 Food Studios or their menus. Disney's festival page notes that offerings are subject to change in 2027 and shows highlights from the 2026 event. I'll update this section when Disney publishes the 2027 menus.
+On December 29, 2026, Disney published its [2027 foodie guide](https://disneyparksblog.com/wdw/disney-eats-epcot-international-festival-of-the-arts-foodie-guide/), with **more than 145 food and drink offerings**, nearly 80 of them new. At The American Adventure, where the concerts are held, The Artist's Table lists peppercorn-crusted striploin and a dark chocolate torte. You can also join the Wonderful Walk of Colorful Cuisine food stroll by buying five participating items to collect stamps in a Festival Passport. See the [Festival of the Arts food highlights by area](/blog/epcot-festival-of-the-arts-2027/#festival-food) for more. Disney says offerings are subject to change and availability.
 
 ## Artists and hands-on art
 
