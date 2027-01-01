@@ -1860,6 +1860,36 @@
         "src": "/images/resorts/polynesian-village/pool.webp",
         "alt": "The Lava Pool at Disney's Polynesian Village Resort, with its rock volcano, waterfall, and umbrellas along the deck.",
         "caption": "Photo: Ryan Ranahan"
+      },
+      "konaSign": {
+        "src": "/images/resorts/polynesian-village/kona-cafe-sign-entrance-1000.webp",
+        "srcsetAvif": "/images/resorts/polynesian-village/kona-cafe-sign-entrance-600.avif 600w, /images/resorts/polynesian-village/kona-cafe-sign-entrance-1000.avif 1000w",
+        "srcsetWebp": "/images/resorts/polynesian-village/kona-cafe-sign-entrance-600.webp 600w, /images/resorts/polynesian-village/kona-cafe-sign-entrance-1000.webp 1000w",
+        "sizes": "(max-width: 820px) 92vw, 392px",
+        "width": 1000,
+        "height": 1333,
+        "alt": "The glowing Kona Cafe sign hanging from wooden beams, with a painted ceiling and woven lanterns beyond it, at Disney's Polynesian Village Resort.",
+        "caption": "The Kona Cafe sign and the painted ceiling behind it. Photo: Ryan Ranahan"
+      },
+      "konaMenuCover": {
+        "src": "/images/resorts/polynesian-village/kona-cafe-menu-cover-1000.webp",
+        "srcsetAvif": "/images/resorts/polynesian-village/kona-cafe-menu-cover-600.avif 600w, /images/resorts/polynesian-village/kona-cafe-menu-cover-1000.avif 1000w",
+        "srcsetWebp": "/images/resorts/polynesian-village/kona-cafe-menu-cover-600.webp 600w, /images/resorts/polynesian-village/kona-cafe-menu-cover-1000.webp 1000w",
+        "sizes": "(max-width: 820px) 92vw, 392px",
+        "width": 1000,
+        "height": 1333,
+        "alt": "The Kona Cafe menu cover, with an orange tiki face on a dark woven pattern, on a table set with white plates.",
+        "caption": "The Kona Cafe menu cover. Photo: Ryan Ranahan"
+      },
+      "konaAllergyMenu": {
+        "src": "/images/resorts/polynesian-village/kona-cafe-allergy-friendly-dinner-menu-1600.webp",
+        "srcsetAvif": "/images/resorts/polynesian-village/kona-cafe-allergy-friendly-dinner-menu-800.avif 800w, /images/resorts/polynesian-village/kona-cafe-allergy-friendly-dinner-menu-1600.avif 1600w",
+        "srcsetWebp": "/images/resorts/polynesian-village/kona-cafe-allergy-friendly-dinner-menu-800.webp 800w, /images/resorts/polynesian-village/kona-cafe-allergy-friendly-dinner-menu-1600.webp 1600w",
+        "sizes": "(max-width: 820px) 100vw, 800px",
+        "width": 1600,
+        "height": 1200,
+        "alt": "The appetizers on Kona Cafe's allergy-friendly dinner menu: octopus, pork-vegetable pot stickers, glazed chicken wings, bao buns and edamame hummus, each with the allergies it is listed for.",
+        "caption": "The appetizers on Kona Cafe's allergy-friendly dinner menu when I visited. Dishes, prices and allergy listings can change. Photo: Ryan Ranahan"
       }
     }
   },
@@ -2652,6 +2682,16 @@
         "height": 1600,
         "alt": "An over-water bungalow with a patterned gable and a deck on stilts, framed by a palm trunk and red leaves, with beach chairs on the sand below",
         "caption": "Photo: Ryan Ranahan"
+      },
+      "konaSign": {
+        "src": "/images/resorts/polynesian-village/kona-cafe-sign-1200.webp",
+        "srcsetAvif": "/images/resorts/polynesian-village/kona-cafe-sign-800.avif 800w, /images/resorts/polynesian-village/kona-cafe-sign-1200.avif 1200w",
+        "srcsetWebp": "/images/resorts/polynesian-village/kona-cafe-sign-800.webp 800w, /images/resorts/polynesian-village/kona-cafe-sign-1200.webp 1200w",
+        "sizes": "(max-width: 820px) 100vw, 800px",
+        "width": 1200,
+        "height": 900,
+        "alt": "The glowing Kona Cafe sign hanging from wooden beams under a skylight at Disney's Polynesian Village Resort.",
+        "caption": "The Kona Cafe sign at the Polynesian Village. Photo: Ryan Ranahan"
       }
     }
   },
