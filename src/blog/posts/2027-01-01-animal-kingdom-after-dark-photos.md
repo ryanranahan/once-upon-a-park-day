@@ -1,13 +1,13 @@
 ---
-title: "Animal Kingdom After Dark: The Tree of Life and More in My Photos"
+title: "Animal Kingdom After Dark: The Tree of Life, a Night Safari and More"
 seoTitle: "Animal Kingdom at Night: A Photo Tour"
-headline: "Animal Kingdom After Dark: The Tree of Life and More in My Photos"
+headline: "Animal Kingdom After Dark: The Tree of Life, a Night Safari and More"
 date: 2027-01-01
 category: Walt Disney World photos
-summary: "My own photos from Disney's Animal Kingdom, from Expedition Everest in the last sun to the Tree of Life lit up at night, with a little Hello 2027 surprise on the path."
-description: "A photo tour of Disney's Animal Kingdom from late-day sun to after dark: Expedition Everest's reflection, a Hello 2027 message and the Tree of Life at night."
+summary: "My own photos from Disney's Animal Kingdom, from Expedition Everest in the last sun to the Tree of Life, the safari and Harambe at night, with a little Hello 2027 surprise on the path."
+description: "A photo tour of Disney's Animal Kingdom from late-day sun to after dark: Expedition Everest's reflection, the Tree of Life, a night safari, Harambe and holiday lights."
 image: /images/blog/animal-kingdom-after-dark-photos/card-800.webp
-imageAlt: "The Tree of Life at Disney's Animal Kingdom at night, its trunk and leaves lit in purple, blue, green and orange."
+imageAlt: "The Tree of Life at Disney's Animal Kingdom at night, glowing blue and purple between trees lit in gold."
 imageSrcsetWebp: "/images/blog/animal-kingdom-after-dark-photos/card-400.webp 400w, /images/blog/animal-kingdom-after-dark-photos/card-800.webp 800w"
 imageSizes: "(max-width: 820px) 92px, 170px"
 ogImage: /images/blog/animal-kingdom-after-dark-photos/og-1200.webp
@@ -16,14 +16,17 @@ heroSrcset: "/images/blog/animal-kingdom-after-dark-photos/hero-800.webp 800w, /
 heroWidth: 1200
 heroHeight: 800
 photoCredit: "Photo: Ryan Ranahan"
-keywords: [Animal Kingdom at night, Tree of Life at night, Tree of Life Awakenings, Animal Kingdom photos, Expedition Everest reflection]
-about: [Disney's Animal Kingdom, Tree of Life, Expedition Everest]
+keywords: [Animal Kingdom at night, Tree of Life at night, Tree of Life Awakenings, Animal Kingdom night safari, Harambe Market, Animal Kingdom photos, Expedition Everest reflection]
+about: [Disney's Animal Kingdom, Tree of Life, Expedition Everest, Kilimanjaro Safaris]
 sources:
   - title: "Tree of Life Nighttime Awakenings"
     url: "https://disneyworld.disney.go.com/entertainment/animal-kingdom/tree-of-life-nighttime-awakenings/"
     site: Walt Disney World
   - title: "Zootopia: Better Zoogether!"
     url: "https://disneyworld.disney.go.com/attractions/animal-kingdom/zootopia-better-zoogether/"
+    site: Walt Disney World
+  - title: "Kilimanjaro Safaris: Twilight Tales"
+    url: "https://disneyworld.disney.go.com/attractions/animal-kingdom/kilimanjaro-safaris-twilight-tales/"
     site: Walt Disney World
 related:
   - title: "Twenty Years on the Forbidden Mountain: A Photo Tribute to Everest's Yeti Coaster"
@@ -34,7 +37,7 @@ related:
     url: "/about/"
 ---
 
-If you usually leave Disney's Animal Kingdom before dark, these photos are my case for staying. They start with Expedition Everest in low, golden sun and end with the Tree of Life glowing purple, blue and green.
+If you usually leave Disney's Animal Kingdom before dark, these photos are my case for staying. They start with Expedition Everest in low, golden sun, then move to the Tree of Life in full color, hippos on a night safari and the lanterns of Harambe.
 
 ## Expedition Everest in the last of the sun
 
@@ -79,7 +82,7 @@ Disney describes [Zootopia: Better Zoogether!](https://disneyworld.disney.go.com
   <figcaption>The whole tree, framed by branches. Photo: Ryan Ranahan</figcaption>
 </figure>
 
-This is the reason to stay. In daylight you notice the animals carved into the trunk. At night, colored light picks out the trunk, the roots and the leaves.
+This is the first reason to stay. In daylight you notice the animals carved into the trunk. At night, colored light picks out the trunk, the roots and the leaves.
 
 <div class="photo-grid">
   <figure>
@@ -99,9 +102,71 @@ The light moves and changes, which a photo can't show, so here is a short clip.
   <figcaption>Color shifting across the tree: 16 seconds, no sound. Video: Ryan Ranahan</figcaption>
 </figure>
 
+## The safari after dark
+
+<figure class="post-photo">
+  <img src="/images/blog/animal-kingdom-after-dark-photos/safari-hippos-1200.webp" srcset="/images/blog/animal-kingdom-after-dark-photos/safari-hippos-800.webp 800w, /images/blog/animal-kingdom-after-dark-photos/safari-hippos-1200.webp 1200w" sizes="(max-width: 820px) 100vw, 800px" width="1200" height="900" alt="Two hippos lying nose to nose on a sandy bank below a rock wall at night, with still water in front of them." loading="lazy">
+  <figcaption>Two hippos, nose to nose on the bank. Photo: Ryan Ranahan</figcaption>
+</figure>
+
+The animals were still out after dark. These two hippos were stretched out beside the water, face to face.
+
+<figure class="post-photo">
+  <img src="/images/blog/animal-kingdom-after-dark-photos/safari-cattle-1200.webp" srcset="/images/blog/animal-kingdom-after-dark-photos/safari-cattle-800.webp 800w, /images/blog/animal-kingdom-after-dark-photos/safari-cattle-1200.webp 1200w" sizes="(max-width: 820px) 100vw, 800px" width="1200" height="900" alt="Brown cattle with large pale horns resting under a tree in golden light at night, with part of the safari vehicle in the frame." loading="lazy">
+  <figcaption>Long-horned cattle resting under a tree, seen from the safari vehicle. Photo: Ryan Ranahan</figcaption>
+</figure>
+
+<figure class="post-photo">
+  <img src="/images/blog/animal-kingdom-after-dark-photos/safari-baobab-1200.webp" srcset="/images/blog/animal-kingdom-after-dark-photos/safari-baobab-800.webp 800w, /images/blog/animal-kingdom-after-dark-photos/safari-baobab-1200.webp 1200w" sizes="(max-width: 820px) 100vw, 800px" width="1200" height="900" alt="A large baobab-style tree glowing orange at night on a golden, lit hill, beside a small lantern and a sign pointing to Boma." loading="lazy">
+  <figcaption>A baobab lit up against the night sky. Photo: Ryan Ranahan</figcaption>
+</figure>
+
+Warm light on the grass and trees gives the whole ride a different look from the daytime. Disney lists its evening safari, Kilimanjaro Safaris: Twilight Tales, through January 3, 2027. My [guide to Twilight Tales](/blog/kilimanjaro-safaris-after-dark-twilight-tales/) covers how to plan for it.
+
+## Harambe at night
+
+<figure class="post-photo">
+  <img src="/images/blog/animal-kingdom-after-dark-photos/harambe-market-1200.webp" srcset="/images/blog/animal-kingdom-after-dark-photos/harambe-market-800.webp 800w, /images/blog/animal-kingdom-after-dark-photos/harambe-market-1200.webp 1200w" sizes="(max-width: 820px) 100vw, 800px" width="1200" height="900" alt="The Harambe Market entrance at night, with weathered buildings, hanging lanterns and pools of light on an empty street." loading="lazy">
+  <figcaption>Harambe Market and a quiet, empty street. Photo: Ryan Ranahan</figcaption>
+</figure>
+
+The hanging lanterns make pools of light on the pavement, and the buildings look even more weathered at night.
+
+<figure class="post-photo post-photo-portrait">
+  <img src="/images/blog/animal-kingdom-after-dark-photos/fichwa-mickey-wall-1000.webp" srcset="/images/blog/animal-kingdom-after-dark-photos/fichwa-mickey-wall-600.webp 600w, /images/blog/animal-kingdom-after-dark-photos/fichwa-mickey-wall-1000.webp 1000w" sizes="(max-width: 820px) 92vw, 420px" width="1000" height="1333" alt="A weathered corner wall under a lantern with a painted Mickey Mouse waving above the words Fichwa! Fellow." loading="lazy">
+  <figcaption>Mickey on a Harambe wall. Photo: Ryan Ranahan</figcaption>
+</figure>
+
+Don't miss this wall. It's a painted Mickey labeled "Fichwa! Fellow," and *fichwa* is a Swahili word for hidden. So he's a hidden Mickey who isn't hiding at all.
+
+<figure class="post-photo">
+  <img src="/images/blog/animal-kingdom-after-dark-photos/zuris-sweets-1200.webp" srcset="/images/blog/animal-kingdom-after-dark-photos/zuris-sweets-800.webp 800w, /images/blog/animal-kingdom-after-dark-photos/zuris-sweets-1200.webp 1200w" sizes="(max-width: 820px) 100vw, 800px" width="1200" height="900" alt="Zuri's Sweets shop at night with patterned walls, wreaths in the windows and purple-lit trees in the background." loading="lazy">
+  <figcaption>Zuri's Sweets, with wreaths in the windows. Photo: Ryan Ranahan</figcaption>
+</figure>
+
+## Holiday lights before heading out
+
+<figure class="post-photo">
+  <img src="/images/blog/animal-kingdom-after-dark-photos/lanterns-plaza-1200.webp" srcset="/images/blog/animal-kingdom-after-dark-photos/lanterns-plaza-800.webp 800w, /images/blog/animal-kingdom-after-dark-photos/lanterns-plaza-1200.webp 1200w" sizes="(max-width: 820px) 100vw, 800px" width="1200" height="900" alt="A plaza at night strung with paper-style lanterns, garlands and multicolored lights in front of an ornate building." loading="lazy">
+  <figcaption>Lanterns and colored lights strung over the walkway. Photo: Ryan Ranahan</figcaption>
+</figure>
+
+<div class="photo-grid">
+  <figure>
+    <img src="/images/blog/animal-kingdom-after-dark-photos/tree-of-life-blue-pink-1000.webp" srcset="/images/blog/animal-kingdom-after-dark-photos/tree-of-life-blue-pink-600.webp 600w, /images/blog/animal-kingdom-after-dark-photos/tree-of-life-blue-pink-1000.webp 1000w" sizes="(max-width: 820px) 46vw, 380px" width="1000" height="1333" alt="The Tree of Life at night glowing blue and pink, framed by golden-lit trees and dark plants." loading="lazy">
+    <figcaption>The Tree of Life again, now blue and pink. Photo: Ryan Ranahan</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/blog/animal-kingdom-after-dark-photos/christmas-tree-1000.webp" srcset="/images/blog/animal-kingdom-after-dark-photos/christmas-tree-600.webp 600w, /images/blog/animal-kingdom-after-dark-photos/christmas-tree-1000.webp 1000w" sizes="(max-width: 820px) 46vw, 380px" width="1000" height="1333" alt="A tall Christmas tree covered in white and red lights and ornaments at night, behind a decorative metal fence." loading="lazy">
+    <figcaption>The park's Christmas tree, all lit up. Photo: Ryan Ranahan</figcaption>
+  </figure>
+</div>
+
+One more look at the Tree of Life, this time in blue and pink, and then the Christmas tree. That's a good way to end a park day.
+
 ## If you want to see it yourself
 
 - **What to look for:** Disney calls its nighttime show on the tree [Tree of Life Nighttime Awakenings](https://disneyworld.disney.go.com/entertainment/animal-kingdom/tree-of-life-nighttime-awakenings/). It says the show begins after dusk and repeats about every 10 minutes.
 - **Holiday version:** Disney lists holiday-themed projections through January 3, 2027.
 - **Check your date:** Disney says the show is offered seasonally, so look up the times and the park's closing hour in the app before you plan your evening around it.
-- **Go before sunset:** you get Everest in the golden light first, then the tree once it's dark.
+- **Go before sunset:** you get Everest in the golden light first, then the tree and the rest of the park once it's dark.
